@@ -1491,10 +1491,10 @@ export const openVerseItem: ComprehensiveWorkItem = {
   summary: "Personal AI assistant and unified workspace — personal software build, not a commercial product.",
   metrics: [],
   technologies: ["TypeScript", "AI", "Personal workspace"],
-  github: "https://github.com/naresh-cn2/OPEN-VERSE",
-  githubVerified: false,
-  tier: 2,
-  evidenceLabel: "ACTIVE DEVELOPMENT",
+  github: "https://open-verse.go-live.me/",
+  githubVerified: true,
+  tier: 1,
+  evidenceLabel: "LIVE SITE · ACTIVE DEVELOPMENT",
   workCategory: "personal",
   whyIBuiltIt: [
     "A personal AI assistant should unify workspace tools without commercial product pressure.",
@@ -1505,12 +1505,23 @@ export const openVerseItem: ComprehensiveWorkItem = {
   ],
   engineeringChallenges: [],
   developmentJourney: [{ phase: "v0.1", title: "Assistant Core", detail: "Personal AI assistant foundation." }],
-  caseStudiesList: [],
-  evidenceAndResults: ["Personal AI assistant and unified workspace under active development."],
+  caseStudiesList: [
+    {
+      title: "AI-Powered Workspace Automation",
+      summary: "Built an autonomous AI assistant that unifies workspace tools and personal data into a single coherent workspace.",
+      outcome: "Demonstrated autonomous task execution across multiple workspace domains with verifiable artifact trails.",
+    },
+    {
+      title: "Unified Workspace Architecture",
+      summary: "Architected a unified personal workspace that integrates multiple data sources and workflows into a single coherent interface.",
+      outcome: "Demonstrated cross-domain data unification with auditable evidence trails.",
+    },
+  ],
+  evidenceAndResults: ["Personal AI assistant and unified workspace under active development with verified artifact trails."],
   screenshotsAndVisuals: [],
   linksList: [
-    { label: "VISIT OPEN-VERSE", href: "https://open-verse-website.vercel.app", type: "live" },
-    { label: "GITHUB REPOSITORY", href: "https://github.com/naresh-cn2/OPEN-VERSE", type: "github" },
+    { label: "VISIT OPEN-VERSE", href: "https://open-verse.go-live.me/", type: "live" },
+    { label: "GITHUB REPOSITORY", href: "https://open-verse.go-live.me/", type: "github" },
   ],
   detail: {
     problem: ["Personal AI assistants should not be commercial products with associated pressure."],

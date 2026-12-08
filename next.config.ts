@@ -64,6 +64,7 @@ const nextConfig: NextConfig = {
       { source: "/resume/systems-backend", destination: "/resume", permanent: true },
       { source: "/resume/quantitative-developer", destination: "/resume", permanent: true },
       { source: "/resume/ai-engineer", destination: "/resume", permanent: true },
+      { source: "/open-verse", destination: "https://open-verse.go-live.me/", permanent: true },
     ];
   },
 };

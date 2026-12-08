@@ -4,6 +4,7 @@ import { apexQuantEngine } from "./apex-quant-engine";
 import { automatedTradingOs } from "./automated-trading-os";
 import { marketDataReplay } from "./market-data-replay";
 import { qrsip } from "./qrsip";
+import { openVerse } from "./open-verse";
 
 export type {
   FlagshipProject,
@@ -21,6 +22,7 @@ export const flagshipProjects: FlagshipProject[] = [
   automatedTradingOs,
   marketDataReplay,
   qrsip,
+  openVerse,
 ];
 
 export function getProject(id: string): FlagshipProject | undefined {

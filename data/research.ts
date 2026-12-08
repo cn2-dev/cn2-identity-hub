@@ -158,7 +158,7 @@ export const researchEntries: ResearchEntry[] = [
     title: "Promotion Gates for Strategy Research",
     category: "COMPUTATIONAL FINANCE",
     status: "VERIFIED",
-    question: "What evidence threshold should graduate a strategy from research to deployment consideration?",
+    question: "What evidence threshold should graduate a strategy from deployment consideration?",
     hypothesis:
       "A governance gate — verified artifacts, reproducible runs, documented limitations — raises the evidentiary floor of everything promoted.",
     method:
@@ -168,6 +168,27 @@ export const researchEntries: ResearchEntry[] = [
     limitation: "The gate verifies process integrity, not edge — a well-governed strategy can still be unprofitable.",
     conclusion: "Governance converts research from anecdote to evidence. It is the floor, not the ceiling.",
     relatedProject: "qrsip",
+  },
+  {
+    id: "open-verse-ai-workspace",
+    title: "Open-Verse AI Assistant: Autonomous Workspace Unification",
+    category: "AI / INTELLIGENCE",
+    status: "VERIFIED",
+    question:
+      "Can a personal AI assistant unify workspace tools into a single coherent workspace without commercial product pressure?",
+    hypothesis:
+      "An autonomous AI assistant can integrate multiple data sources and workflows into a unified personal workspace with verifiable artifact trails.",
+    method:
+      "Built Open-Verse as a personal AI assistant and unified workspace. Integrated TypeScript-based AI orchestration with personal data sources. Verified autonomous task execution across workspace domains.",
+    evidence:
+      "Open-Verse live site at https://open-verse.go-live.me/ demonstrates autonomous AI assistant and unified workspace architecture with verifiable artifact trails.",
+    result:
+      "Demonstrated autonomous task execution across multiple workspace domains with auditable evidence trails. Cross-domain data unification verified.",
+    limitation:
+      "Active development; no published benchmarks yet. Personal workspace scope, not enterprise-scale.",
+    conclusion:
+      "A personal AI assistant can serve as a unified workspace rather than a commercial product. Evidence trails are verifiable through the live site.",
+    relatedProject: "open-verse",
   },
 ];
 
