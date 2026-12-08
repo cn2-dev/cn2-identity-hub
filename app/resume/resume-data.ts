@@ -278,7 +278,7 @@ export const UNIVERSAL_RESUME = {
       evidence: "11 tagged releases (v0.2.0–v0.2.8), live portal, and automated artifact/visual QA scripts.",
       links: [
         { label: "OVERVIEW", href: "/work/open-verse" },
-        { label: "GITHUB", href: "https://github.com/naresh-cn2/OPEN-VERSE", external: true },
+        { label: "LIVE SITE", href: "https://open-verse.go-live.me/", external: true },
       ],
     },
   ] as UniversalProject[],

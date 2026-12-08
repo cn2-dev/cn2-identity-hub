@@ -77,9 +77,9 @@ export default function PersonalPage() {
             tech={["TypeScript", "Node.js", "LLM Integration", "Plugin Architecture", "Local-First"]}
             status="ACTIVE DEVELOPMENT"
             evidenceLabel="ACTIVE DEVELOPMENT"
-            repoUrl="https://github.com/naresh-cn2/OPEN-VERSE"
+            repoUrl="https://open-verse.go-live.me/"
             caseStudyUrl="/works/open-verse"
-            liveUrl="https://open-verse-website.vercel.app"
+            liveUrl="https://open-verse.go-live.me/"
           />
         </section>
       </main>
