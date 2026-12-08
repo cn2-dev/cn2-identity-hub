@@ -75,5 +75,5 @@
     <text x="666" y="448" fill="#64748b" font-family="Consolas, monospace" font-size="10">softmax(QKᵀ/√dₖ)V — scaled dot-product</text>
   </g>
 
-  <text x="32" y="524" fill="#475569" font-family="Consolas, monospace" font-size="10" letter-spacing="1">SOURCE: github.com/naresh-cn2/harvard-cs50-ai · DOCUMENTATION/algorithms-reference.md</text>
+  <text x="32" y="524" fill="#475569" font-family="Consolas, monospace" font-size="10" letter-spacing="1">SOURCE: github.com/cn2-dev/harvard-cs50-ai · DOCUMENTATION/algorithms-reference.md</text>
 </svg>

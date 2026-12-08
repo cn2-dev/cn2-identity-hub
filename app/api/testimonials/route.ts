@@ -16,7 +16,7 @@ import type { Testimonial } from "@/data/testimonials";
  *
  * Requirements (see .env.example):
  *   REVIEWS_GH_TOKEN      fine-grained PAT, Contents: Read+Write on this repo
- *   REVIEWS_REPO           optional, defaults to naresh-cn2/cn2-identity-hub
+ *   REVIEWS_REPO           optional, defaults to cn2-dev/cn2-identity-hub
  *   REVIEWS_PUBLISH_MODE   auto (default) | queue
  *
  * Publication rules:
@@ -81,7 +81,7 @@ function isDuplicate(feedback: string, name: string): boolean {
 async function commitEntry(entry: Testimonial): Promise<{ committed: boolean }> {
     const token = process.env.REVIEWS_GH_TOKEN;
     if (!token) return { committed: false };
-    const repo = process.env.REVIEWS_REPO || "naresh-cn2/cn2-identity-hub";
+    const repo = process.env.REVIEWS_REPO || "cn2-dev/cn2-identity-hub";
     const apiUrl = `https://api.github.com/repos/${repo}/contents/data/testimonials.json`;
     const headers: Record<string, string> = {
         Authorization: `Bearer ${token}`,
@@ -223,3 +223,4 @@ export async function POST(req: NextRequest) {
             : "Thank you — your feedback has been received.",
     });
 }
+

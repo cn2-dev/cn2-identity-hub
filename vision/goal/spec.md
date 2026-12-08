@@ -239,8 +239,8 @@ The site targets WCAG 2.1 AA compliance:
 
 **Bukya Naresh** — Quantitative Developer  
 Email: bukyanaresh2003@gmail.com  
-GitHub: https://github.com/naresh-cn2  
-LinkedIn: https://www.linkedin.com/in/bukya-naresh-cn2  
+GitHub: https://github.com/cn2-dev  
+LinkedIn: https://www.linkedin.com/in/bukya-cn2-dev  
 ORCID: https://orcid.org/0009-0007-7269-1583  
 Portfolio: https://cn2.is-a.dev  
 CV: https://cn2.is-a.dev/cv
@@ -248,3 +248,4 @@ CV: https://cn2.is-a.dev/cv
 ---
 
 **CN2.DEV — Quantitative Developer. Every claim backed by real artifacts.**
+

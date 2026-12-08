@@ -21,7 +21,7 @@
  */
 
 /** The repository. All six labs live inside this one tree. */
-export const CE_LABS_REPO = "https://github.com/naresh-cn2/context-engineering-labs";
+export const CE_LABS_REPO = "https://github.com/cn2-dev/context-engineering-labs";
 
 /** Path helper — a directory inside the repository. */
 export const repoTree = (path: string) => `${CE_LABS_REPO}/tree/main/${path}`;
@@ -388,3 +388,4 @@ export const CE_LAB_LAYERS: { id: CeLabLayer; label: string; role: string }[] = 
     role: "What the agent is allowed to touch when it runs code.",
   },
 ];
+

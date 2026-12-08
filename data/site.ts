@@ -13,8 +13,8 @@ export const site = {
   url: "https://cn2-identity-hub.vercel.app",
   email: "bukyanaresh2003@gmail.com",
   links: {
-    github: "https://github.com/naresh-cn2",
-    linkedin: "https://www.linkedin.com/in/bukya-naresh-cn2",
+    github: "https://github.com/cn2-dev",
+    linkedin: "https://www.linkedin.com/in/bukya-cn2-dev",
     orcid: "https://orcid.org/0009-0007-7269-1583",
     contra: "https://contra.com/naresh_cn2",
     twitter: "https://x.com/mr_cn2",
@@ -23,10 +23,10 @@ export const site = {
     whatsapp: "https://wa.me/919490004978",
   },
   repos: {
-    apex: "https://github.com/naresh-cn2/apex-quant-engine",
-    atos: "https://github.com/naresh-cn2/automated_trading_os",
-    qmdr: "https://github.com/naresh-cn2/quant-market-data-replay",
-    qrsip: "https://github.com/naresh-cn2/quant-research-strategy-intelligence-platform",
+    apex: "https://github.com/cn2-dev/apex-quant-engine",
+    atos: "https://github.com/cn2-dev/automated_trading_os",
+    qmdr: "https://github.com/cn2-dev/quant-market-data-replay",
+    qrsip: "https://github.com/cn2-dev/quant-research-strategy-intelligence-platform",
     billingGateway: "https://github.com/CloudOps-Financial-Platform/billing-data-gateway",
   },
 } as const;
@@ -167,3 +167,4 @@ export function isActiveNavItem(pathname: string, item: NavItem): boolean {
   if (isActiveRoute(pathname, item.href)) return true;
   return item.children?.some((c) => isActiveRoute(pathname, c.href)) ?? false;
 }
+

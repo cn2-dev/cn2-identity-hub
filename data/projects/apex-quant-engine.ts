@@ -145,13 +145,13 @@ export const apexQuantEngine: FlagshipProject = {
     {
       label: "REPOSITORY",
       detail: "Full source, strategies and simulation harness on GitHub",
-      href: "https://github.com/naresh-cn2/apex-quant-engine",
+      href: "https://github.com/cn2-dev/apex-quant-engine",
     },
     {
       label: "BACKTEST ARTIFACTS",
       detail:
         "Equity curves, trade logs and run configurations reproducible from the repository",
-      href: "https://github.com/naresh-cn2/apex-quant-engine/blob/main/README.md",
+      href: "https://github.com/cn2-dev/apex-quant-engine/blob/main/README.md",
     },
     { label: "PAPER MODE", detail: "Forward paper-execution mode runs the identical code path" },
   ],
@@ -169,5 +169,6 @@ export const apexQuantEngine: FlagshipProject = {
       href: "/lab/risk",
     },
   ],
-  github: "https://github.com/naresh-cn2/apex-quant-engine",
+  github: "https://github.com/cn2-dev/apex-quant-engine",
 };
+

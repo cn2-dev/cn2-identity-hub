@@ -65,12 +65,12 @@ export default function ResumePage() {
               <div>{site.email}</div>
               <div>
                 <a href={site.links.github} target="_blank" rel="noopener noreferrer">
-                  github.com/naresh-cn2
+                  github.com/cn2-dev
                 </a>
               </div>
               <div>
                 <a href={site.links.linkedin} target="_blank" rel="noopener noreferrer">
-                  linkedin.com/in/bukya-naresh-cn2
+                  linkedin.com/in/bukya-cn2-dev
                 </a>
               </div>
               <div>
@@ -249,3 +249,4 @@ export default function ResumePage() {
     </div>
   );
 }
+

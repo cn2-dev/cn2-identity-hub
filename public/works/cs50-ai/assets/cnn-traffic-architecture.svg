@@ -74,5 +74,5 @@
     <text x="32" y="412" fill="#a855f7" font-weight="700">REGULARIZATION</text>
     <text x="200" y="412">dropout p = 0.5 at training — breaks neuron co-adaptation, mitigates overfitting</text>
   </g>
-  <text x="32" y="442" fill="#475569" font-family="Consolas, monospace" font-size="10" letter-spacing="1">ARCHITECTURE AS SPECIFIED IN PROJECTS/traffic.md — github.com/naresh-cn2/harvard-cs50-ai</text>
+  <text x="32" y="442" fill="#475569" font-family="Consolas, monospace" font-size="10" letter-spacing="1">ARCHITECTURE AS SPECIFIED IN PROJECTS/traffic.md — github.com/cn2-dev/harvard-cs50-ai</text>
 </svg>

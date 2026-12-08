@@ -128,12 +128,12 @@ export const qrsip: FlagshipProject = {
     {
       label: "REPOSITORY",
       detail: "Platform source on GitHub",
-      href: "https://github.com/naresh-cn2/quant-research-strategy-intelligence-platform",
+      href: "https://github.com/cn2-dev/quant-research-strategy-intelligence-platform",
     },
     {
       label: "TEST SUITE",
       detail: "352 tests on deterministic fixtures",
-      href: "https://github.com/naresh-cn2/quant-research-strategy-intelligence-platform/tree/main/tests",
+      href: "https://github.com/cn2-dev/quant-research-strategy-intelligence-platform/tree/main/tests",
     },
     {
       label: "STATUS",
@@ -149,11 +149,12 @@ export const qrsip: FlagshipProject = {
       href: "/lab/experiments",
     },
   ],
-  github: "https://github.com/naresh-cn2/quant-research-strategy-intelligence-platform",
+  github: "https://github.com/cn2-dev/quant-research-strategy-intelligence-platform",
   verified: {
     date: "2026-09-25",
     method: "pytest 8.4.2 (Python 3.12): 352 passed; CI and Security workflow runs passed",
     baseline: "8fc4590",
-    href: "https://github.com/naresh-cn2/quant-research-strategy-intelligence-platform/actions/runs/36135583631",
+    href: "https://github.com/cn2-dev/quant-research-strategy-intelligence-platform/actions/runs/36135583631",
   },
 };
+

@@ -228,7 +228,7 @@ export const bustubEngine: FlagshipProject = {
       href: "/works/bustub/WORK_PROOF.md",
     },
   ],
-  github: "https://github.com/naresh-cn2/bustub-engine",
+  github: "https://github.com/cn2-dev/bustub-engine",
   // Held private under CMU 15-445/645 academic-integrity compliance: the repo
   // resolves only for people with access, so it is never shown as public.
   githubPrivate: true,
@@ -239,4 +239,5 @@ export const bustubEngine: FlagshipProject = {
     href: "/works/bustub/WORK_PROOF.md",
   },
 };
+
 

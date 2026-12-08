@@ -243,7 +243,7 @@ const ifmCostIntel: ArchiveProject = {
     "An intelligence layer that ingests and processes large enterprise cost datasets, transforming raw multi-cloud expenditure into structured intermediate financial models built for querying, anomaly detection and optimization decisions.",
   metrics: [],
   technologies: ["C11", "Intermediate financial model (IFM NDJSON)", "Anomaly detection", "Reconciliation invariants"],
-  github: "https://github.com/naresh-cn2/ifm-costintel",
+  github: "https://github.com/cn2-dev/ifm-costintel",
   githubVerified: true,
   tier: 2,
   evidenceLabel: "IN DEVELOPMENT · NO PUBLISHED BENCHMARK",
@@ -293,7 +293,7 @@ const ifmCostIntel: ArchiveProject = {
     artifacts: [
       "Intermediate financial model definition for enterprise cost data.",
       "Ingestion pipeline for multi-cloud expenditure datasets.",
-      "Public repository at github.com/naresh-cn2/ifm-costintel.",
+      "Public repository at github.com/cn2-dev/ifm-costintel.",
     ],
     currentState: [
       "ACTIVE DEVELOPMENT — no published benchmark; repository public but not independently verified.",
@@ -668,3 +668,4 @@ export function getArchiveProject(id: string): ArchiveProject | undefined {
 export function getFlagship(id: string): FlagshipProject | undefined {
   return flagshipProjects.find((p) => p.id === id);
 }
+

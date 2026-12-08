@@ -68,7 +68,7 @@ Before writing code for any page, component, or subsystem in this roadmap, follo
 
 | Item | Description & Scope | Reference OSS / Upstream Base | Status |
 |------|---------------------|-------------------------------|--------|
-| **CI/CD Status Aggregator** | Aggregate build and `pytest` status across public `naresh-cn2` repos with explicit refresh cadence and missing-data handling | GitHub REST/GraphQL API + `shields.io` patterns | `Planned` |
+| **CI/CD Status Aggregator** | Aggregate build and `pytest` status across public `cn2-dev` repos with explicit refresh cadence and missing-data handling | GitHub REST/GraphQL API + `shields.io` patterns | `Planned` |
 | **PWA & Offline Reading** | Installable Progressive Web App for mobile portfolio and dossier browsing (replaces separate native mobile app) | `@serwist/next` / `shadowwalker/next-pwa` | `Planned` |
 | **Internationalization (i18n)** | Localized routing for key overview and universal résumé pages | `amannn/next-intl` | `Deferred` |
 | **Client & Deliverable Portal** | Authenticated read-only milestone/artifact tracker for freelance engagements | NextAuth / Google OAuth + Supabase RLS | `Planned` |
@@ -128,9 +128,10 @@ Before writing code for any page, component, or subsystem in this roadmap, follo
 
 **Bukya Naresh** — CN2 (Quantitative Developer · Systems & AI Engineering)  
 Email: bukyanaresh2003@gmail.com  
-GitHub: https://github.com/naresh-cn2  
-LinkedIn: https://www.linkedin.com/in/bukya-naresh-cn2  
+GitHub: https://github.com/cn2-dev  
+LinkedIn: https://www.linkedin.com/in/bukya-cn2-dev  
 ORCID: https://orcid.org/0009-0007-7269-1583  
 Portfolio: https://cn2.is-a.dev  
 CV: https://cn2.is-a.dev/cv  
 Résumé: https://cn2.is-a.dev/resume
+

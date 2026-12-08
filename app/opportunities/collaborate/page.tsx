@@ -52,7 +52,7 @@ const BUILD_IDS = ["apex-quant-engine", "automated-trading-os", "market-data-rep
 /** Resolve a related-systems slug to its real destination; null keeps a plain chip. */
 function relatedHref(slug: string): { href: string; external: boolean } | null {
   if (slug === "quant-market-data-replay") {
-    return { href: "https://github.com/naresh-cn2/quant-market-data-replay", external: true };
+    return { href: "https://github.com/cn2-dev/quant-market-data-replay", external: true };
   }
   if (slug === "research" || slug === "articles") {
     return { href: `/${slug}`, external: false };
@@ -238,3 +238,4 @@ export default function CollaboratePage() {
     </>
   );
 }
+

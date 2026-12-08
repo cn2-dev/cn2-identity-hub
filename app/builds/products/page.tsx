@@ -155,7 +155,7 @@ export default function ProductsPage() {
             tech={["C11", "Zero Dependencies", "Custom Memory Pool", "Lock-Free Queues"]}
             status="RELEASED v1.0.0"
             evidenceLabel="SELF-BENCHMARK · RELEASED"
-            repoUrl="https://github.com/naresh-cn2/billing-data-gateway"
+            repoUrl="https://github.com/cn2-dev/billing-data-gateway"
             category="PRODUCT"
           />
           <ProductEntry
@@ -165,7 +165,7 @@ export default function ProductsPage() {
             tech={["C", "Zero Dependencies", "Streaming Parser", "SIMD Optimized"]}
             status="ACTIVE DEVELOPMENT"
             evidenceLabel="IN DEVELOPMENT · NO PUBLISHED BENCHMARK"
-            repoUrl="https://github.com/naresh-cn2/Axiom-JSON"
+            repoUrl="https://github.com/cn2-dev/Axiom-JSON"
             category="PRODUCT"
           />
           <ProductEntry
@@ -175,7 +175,7 @@ export default function ProductsPage() {
             tech={["Python", "PostgreSQL", "Event Sourcing", "Immutable Log"]}
             status="ACTIVE DEVELOPMENT"
             evidenceLabel="IN DEVELOPMENT · NO PUBLISHED BENCHMARK"
-            repoUrl="https://github.com/naresh-cn2/omniledger-engine"
+            repoUrl="https://github.com/cn2-dev/omniledger-engine"
             category="PRODUCT"
           />
           <ProductEntry
@@ -185,7 +185,7 @@ export default function ProductsPage() {
             tech={["C11", "Zero Dependencies", "Stream Processing", "Multi-Cloud"]}
             status="ACTIVE DEVELOPMENT"
             evidenceLabel="IN DEVELOPMENT · NO PUBLISHED BENCHMARK"
-            repoUrl="https://github.com/naresh-cn2/cloud-cost-engine"
+            repoUrl="https://github.com/cn2-dev/cloud-cost-engine"
             category="PRODUCT"
           />
           <ProductEntry
@@ -195,7 +195,7 @@ export default function ProductsPage() {
             tech={["Python", "Financial reconciliation", "Investigation reporting"]}
             status="ACTIVE DEVELOPMENT"
             evidenceLabel="ACTIVE DEVELOPMENT"
-            repoUrl="https://github.com/naresh-cn2/settleiq"
+            repoUrl="https://github.com/cn2-dev/settleiq"
             caseStudyUrl="/works/settleiq"
             category="PRODUCT"
           />
@@ -206,7 +206,7 @@ export default function ProductsPage() {
             tech={["Python", "Apify", "Web scraping", "Contact enrichment"]}
             status="PRODUCTION"
             evidenceLabel="PRODUCTION"
-            repoUrl="https://github.com/naresh-cn2/b2b-lead-prospector"
+            repoUrl="https://github.com/cn2-dev/b2b-lead-prospector"
             caseStudyUrl="/works/b2b-lead-prospector"
             category="PRODUCT"
           />
@@ -217,7 +217,7 @@ export default function ProductsPage() {
             tech={["C", "Systems programming", "CSV parsing", "Data ingestion"]}
             status="ACTIVE DEVELOPMENT"
             evidenceLabel="ACTIVE DEVELOPMENT"
-            repoUrl="https://github.com/naresh-cn2/forge-stream"
+            repoUrl="https://github.com/cn2-dev/forge-stream"
             caseStudyUrl="/works/forge-stream"
             category="PRODUCT"
           />
@@ -228,7 +228,7 @@ export default function ProductsPage() {
             tech={["C11", "mmap", "Custom parsing", "CSV processing"]}
             status="ACTIVE DEVELOPMENT"
             evidenceLabel="ACTIVE DEVELOPMENT"
-            repoUrl="https://github.com/naresh-cn2/Zero-Latency-Engine"
+            repoUrl="https://github.com/cn2-dev/Zero-Latency-Engine"
             caseStudyUrl="/works/zero-latency-engine"
             category="PRODUCT"
           />
@@ -239,7 +239,7 @@ export default function ProductsPage() {
             tech={["C11", "POSIX shared memory", "IPC", "Core pinning"]}
             status="ACTIVE DEVELOPMENT"
             evidenceLabel="ACTIVE DEVELOPMENT"
-            repoUrl="https://github.com/naresh-cn2/forge-core"
+            repoUrl="https://github.com/cn2-dev/forge-core"
             caseStudyUrl="/works/forge-core"
             category="PRODUCT"
           />

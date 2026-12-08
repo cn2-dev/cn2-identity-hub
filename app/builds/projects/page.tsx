@@ -65,7 +65,7 @@ export default function ProjectsPage() {
             tech={["C++20", "CMake", "GoogleTest", "SQLLogicTest", "ASan/UBSan", "POSIX Threads"]}
             status="100% VERIFIED · 56/56 SUITES"
             evidenceLabel="TEST SUITE · DETERMINISM"
-            repoUrl="https://github.com/naresh-cn2/bustub-engine"
+            repoUrl="https://github.com/cn2-dev/bustub-engine"
             caseStudyUrl="/works/bustub"
             category="PROJECT"
           />
@@ -76,7 +76,7 @@ export default function ProjectsPage() {
             tech={["Python", "FastAPI", "PostgreSQL", "NumPy/Pandas", "React", "TypeScript", "Docker"]}
             status="HARVARD ONLINE VERIFIED · CAPSTONE"
             evidenceLabel="CAPSTONE · DEPLOYED"
-            repoUrl="https://github.com/naresh-cn2/stratlab"
+            repoUrl="https://github.com/cn2-dev/stratlab"
             caseStudyUrl="/works/stratlab"
             category="PROJECT"
           />
@@ -87,7 +87,7 @@ export default function ProjectsPage() {
             tech={["Python", "Search Algorithms", "Knowledge Representation", "Probabilistic Reasoning", "Optimization", "Machine Learning", "Reinforcement Learning", "Neural Networks", "NLP", "Computer Vision"]}
             status="CS50 · VERIFIED · 12/12 PROJECTS"
             evidenceLabel="HARVARD CS50AI · CERTIFICATE VERIFIED"
-            repoUrl="https://github.com/naresh-cn2/harvard-cs50-ai"
+            repoUrl="https://github.com/cn2-dev/harvard-cs50-ai"
             caseStudyUrl="/works/cs50-ai"
             category="PROJECT"
           />
@@ -98,7 +98,7 @@ export default function ProjectsPage() {
             tech={["Python 3.12", "Model Context Protocol", "Agent Skills", "FastAPI", "Gradio", "JavaScript ESM", "pytest"]}
             status="72 / 72 TESTS REPRODUCED"
             evidenceLabel="TEST SUITE RE-RUN LOCALLY · ONE REPOSITORY · NO CERTIFICATE CLAIMED"
-            repoUrl="https://github.com/naresh-cn2/context-engineering-labs"
+            repoUrl="https://github.com/cn2-dev/context-engineering-labs"
             caseStudyUrl="/works/context-engineering-labs"
             category="PROJECT"
           />

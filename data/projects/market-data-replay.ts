@@ -142,17 +142,17 @@ export const marketDataReplay: FlagshipProject = {
     {
       label: "REPOSITORY",
       detail: "Full pipeline implementation on GitHub",
-      href: "https://github.com/naresh-cn2/quant-market-data-replay",
+      href: "https://github.com/cn2-dev/quant-market-data-replay",
     },
     {
       label: "ADVERSARIAL TESTS",
       detail: "Deliberate attempts to extract future information fail",
-      href: "https://github.com/naresh-cn2/quant-market-data-replay/tree/main/tests/adversarial",
+      href: "https://github.com/cn2-dev/quant-market-data-replay/tree/main/tests/adversarial",
     },
     {
       label: "DETERMINISM",
       detail: "Byte-identical replay across runs, including tie-breaking",
-      href: "https://github.com/naresh-cn2/quant-market-data-replay/blob/main/VERIFICATION_GUIDE.md",
+      href: "https://github.com/cn2-dev/quant-market-data-replay/blob/main/VERIFICATION_GUIDE.md",
     },
   ],
   technologies: ["Python", "SQLite WAL", "Exact decimal arithmetic", "Nanosecond timestamps"],
@@ -164,11 +164,12 @@ export const marketDataReplay: FlagshipProject = {
       href: "/lab/market-replay",
     },
   ],
-  github: "https://github.com/naresh-cn2/quant-market-data-replay",
+  github: "https://github.com/cn2-dev/quant-market-data-replay",
   verified: {
     date: "2026-09-17",
     method: "GitHub Actions CI: full unittest suite passed on Python 3.10-3.12",
     baseline: "a72d803",
-    href: "https://github.com/naresh-cn2/quant-market-data-replay/actions/runs/35232102872",
+    href: "https://github.com/cn2-dev/quant-market-data-replay/actions/runs/35232102872",
   },
 };
+

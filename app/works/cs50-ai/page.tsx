@@ -7,7 +7,7 @@ import PageAtmosphere from "@/components/ui/page-atmosphere";
 import MarketDepth from "@/components/visuals/market-depth";
 import { site } from "@/data/site";
 
-const REPO = "https://github.com/naresh-cn2/harvard-cs50-ai";
+const REPO = "https://github.com/cn2-dev/harvard-cs50-ai";
 const CERTIFICATE = "https://cs50.harvard.edu/certificates/693ef47a-6151-4545-9661-add787b5ff7b";
 const RELEASE = `${REPO}/releases/tag/v1.0.0`;
 
@@ -1526,3 +1526,4 @@ export default function CS50AICaseStudy() {
     </>
   );
 }
+

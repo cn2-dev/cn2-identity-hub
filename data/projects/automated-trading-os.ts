@@ -120,7 +120,7 @@ export const automatedTradingOs: FlagshipProject = {
     "Cost models approximate fills and do not capture all extreme-liquidity scenarios",
   ],
   evidence: [
-    { label: "REPOSITORY", detail: "Architecture and control implementations on GitHub", href: "https://github.com/naresh-cn2/automated_trading_os" },
+    { label: "REPOSITORY", detail: "Architecture and control implementations on GitHub", href: "https://github.com/cn2-dev/automated_trading_os" },
     { label: "CONTROLS IN CODE", detail: "Risk cap, R:R floor, cost filter, profit lock, giveback limit - enforced structurally and exercised by local tests; no CI runs yet" },
     { label: "PIPELINE MODEL", detail: "HTF → MTF → LTF → RISK → TRADE MANAGEMENT → EXECUTION" },
   ],
@@ -138,5 +138,6 @@ export const automatedTradingOs: FlagshipProject = {
       href: "/work/automated-trading-os#interactive",
     },
   ],
-  github: "https://github.com/naresh-cn2/automated_trading_os",
+  github: "https://github.com/cn2-dev/automated_trading_os",
 };
+

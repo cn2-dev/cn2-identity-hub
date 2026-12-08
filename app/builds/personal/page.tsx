@@ -66,7 +66,7 @@ export default function PersonalPage() {
             tech={["Next.js 16", "React 19", "TypeScript 5", "Tailwind CSS 4", "Canvas/WebGL", "Vercel"]}
             status="PRODUCTION · LIVE SITE"
             evidenceLabel="LIVE SITE · QA 301/301"
-            repoUrl="https://github.com/naresh-cn2/cn2-identity-hub"
+            repoUrl="https://github.com/cn2-dev/cn2-identity-hub"
             caseStudyUrl="/works/cn2-identity-hub"
             liveUrl="https://cn2.is-a.dev"
           />

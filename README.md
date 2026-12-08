@@ -2,7 +2,7 @@
 
 **The digital headquarters of Bukya Naresh — Quantitative Developer**
 
-[Live site](https://cn2.is-a.dev) · [GitHub](https://github.com/naresh-cn2/cn2-identity-hub) · [ORCID](https://orcid.org/0009-0007-7269-1583) · [Contra](https://contra.com/naresh_cn2)
+[Live site](https://cn2.is-a.dev) · [GitHub](https://github.com/cn2-dev/cn2-identity-hub) · [ORCID](https://orcid.org/0009-0007-7269-1583) · [Contra](https://contra.com/naresh_cn2)
 
 CN2.DEV is a multi-route professional platform covering quantitative development, systematic trading research, engineering services, and published technical writing. Every claim on the site is backed by real artifacts — working systems, test suites, research entries, certificates with verification links — and nothing is invented: no fabricated credentials, clients, metrics, or quotations.
 
@@ -150,7 +150,7 @@ Two generations of URL coexist and both resolve. Legacy paths redirect permanent
 **Requirements:** Node.js 20+ and npm (the repository ships a `package-lock.json`).
 
 ```bash
-git clone https://github.com/naresh-cn2/cn2-identity-hub.git
+git clone https://github.com/cn2-dev/cn2-identity-hub.git
 cd cn2-identity-hub
 npm install
 npm run dev        # development server → http://localhost:3000
@@ -215,4 +215,4 @@ CI (`.github/workflows/ci.yml`) runs lint, token contrast, production build, typ
 
 No license file is published — this is a personal project; all rights reserved.
 
-**Bukya Naresh** — Quantitative Developer · [Live site](https://cn2.is-a.dev) · [GitHub](https://github.com/naresh-cn2/cn2-identity-hub) · [ORCID](https://orcid.org/0009-0007-7269-1583)
+**Bukya Naresh** — Quantitative Developer · [Live site](https://cn2.is-a.dev) · [GitHub](https://github.com/cn2-dev/cn2-identity-hub) · [ORCID](https://orcid.org/0009-0007-7269-1583)

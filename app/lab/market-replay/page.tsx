@@ -68,7 +68,7 @@ export default function MarketReplayLabPage() {
                   ))}
                 </ul>
                 <a
-                  href="https://github.com/naresh-cn2/quant-market-data-replay"
+                  href="https://github.com/cn2-dev/quant-market-data-replay"
                   target="_blank"
                   rel="noreferrer"
                   className="label-mono link-line mt-8 inline-block text-signal"
@@ -83,3 +83,4 @@ export default function MarketReplayLabPage() {
     </>
   );
 }
+

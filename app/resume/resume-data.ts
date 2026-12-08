@@ -169,7 +169,7 @@ export const UNIVERSAL_RESUME = {
       evidence: "72/72 pytest tests reproduced from a fresh clone (local processes; not cloud-deployed).",
       links: [
         { label: "CASE STUDY", href: "/works/context-engineering-labs" },
-        { label: "GITHUB", href: "https://github.com/naresh-cn2/context-engineering-labs", external: true },
+        { label: "GITHUB", href: "https://github.com/cn2-dev/context-engineering-labs", external: true },
       ],
     },
     {
@@ -185,7 +185,7 @@ export const UNIVERSAL_RESUME = {
       evidence: "226 passing tests in CI, v0.1.0 release, live preview deployment on Vercel.",
       links: [
         { label: "OVERVIEW", href: "/work/settleiq" },
-        { label: "GITHUB", href: "https://github.com/naresh-cn2/settleiq", external: true },
+        { label: "GITHUB", href: "https://github.com/cn2-dev/settleiq", external: true },
       ],
     },
     {
@@ -201,7 +201,7 @@ export const UNIVERSAL_RESUME = {
       evidence: "70-test CI suite passing on Python 3.10–3.12 including adversarial future-leakage tests.",
       links: [
         { label: "CASE STUDY", href: "/work/market-data-replay" },
-        { label: "GITHUB", href: "https://github.com/naresh-cn2/quant-market-data-replay", external: true },
+        { label: "GITHUB", href: "https://github.com/cn2-dev/quant-market-data-replay", external: true },
       ],
     },
     {
@@ -217,7 +217,7 @@ export const UNIVERSAL_RESUME = {
       evidence: "352/352 pytest tests passing on deterministic fixtures (baseline 8fc4590).",
       links: [
         { label: "CASE STUDY", href: "/work/qrsip" },
-        { label: "GITHUB", href: "https://github.com/naresh-cn2/quant-research-strategy-intelligence-platform", external: true },
+        { label: "GITHUB", href: "https://github.com/cn2-dev/quant-research-strategy-intelligence-platform", external: true },
       ],
     },
     {
@@ -262,7 +262,7 @@ export const UNIVERSAL_RESUME = {
       evidence: "Simulated master-fund backtest over 11.9M+ 1-minute bars and 5,867 trades in 44.50s (simulation only, not live trading).",
       links: [
         { label: "CASE STUDY", href: "/work/apex-quant-engine" },
-        { label: "GITHUB", href: "https://github.com/naresh-cn2/apex-quant-engine", external: true },
+        { label: "GITHUB", href: "https://github.com/cn2-dev/apex-quant-engine", external: true },
       ],
     },
     {
@@ -349,3 +349,4 @@ export const UNIVERSAL_RESUME = {
     ],
   },
 } as const;
+
