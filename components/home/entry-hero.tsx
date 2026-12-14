@@ -91,13 +91,13 @@ export default function EntryHero() {
 
           {/* Subtitle / Focus Areas */}
           <p className="mt-3 sm:mt-4 text-xs sm:text-sm md:text-base font-mono tracking-widest uppercase text-muted flex flex-wrap items-center gap-2 select-none">
-            <span>Research</span>
+            <span>AI</span>
             <span className="text-[#ff2a1f] font-bold">·</span>
-            <span>Markets</span>
-            <span className="text-cyan-500 dark:text-cyan-400 font-bold">·</span>
-            <span>Data</span>
+            <span>AUTONOMOUS</span>
             <span className="text-[#ff2a1f] font-bold">·</span>
-            <span>Engineering</span>
+            <span>SYSTEMS</span>
+            <span className="text-[#ff2a1f] font-bold">·</span>
+            <span>INFRASTRUCTURE</span>
           </p>
         </div>
 
