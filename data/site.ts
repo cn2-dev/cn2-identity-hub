@@ -5,11 +5,11 @@ export const site = {
   identity: "BUKYA NARESH",
   /** System tag used in technical chrome. */
   system: "CN2",
-  descriptor: "QUANTITATIVE DEVELOPER",
-  subtitle: "Research · Markets · Data · Engineering",
+  descriptor: "INFRASTRUCTURE INNOVATION ARCHITECT",
+  subtitle: "AI · AUTONOMOUS · SYSTEMS · INFRASTRUCTURE",
   description:
-    "CN2.dev — the digital headquarters of CN2.DEV. Quantitative development through research, markets, data and engineering: deterministic systems for understanding markets.",
-  status: "OPEN TO SELECTED WORK · RESEARCH · COLLABORATION",
+    "CN2.dev — the digital headquarters of CN2.DEV. Infrastructure innovation through research, markets, data and engineering: deterministic systems for understanding infrastructure.",
+  status: "OPEN TO SELECTED WORK · SYSTEMS · COLLABORATION",
   url: "https://cn2-identity-hub.vercel.app",
   email: "bukyanaresh2003@gmail.com",
   links: {
@@ -46,10 +46,8 @@ export interface NavItem extends NavLeaf {
 /**
  * Primary navigation (spec §20, IA v5).
  *
- * The eight primary destinations, in journey order, grouped the same way the
- * hub groups them: BUILDS · LABORATORY · RESEARCH & JOURNAL under Engineering;
- * SERVICES · EDUCATION & CREDENTIALS under Professional Capabilities;
- * CAREERS & COLLABORATION · ABOUT · CONTACT under Engagement.
+ * The six primary destinations, in journey order:
+ * BUILDS · SERVICES · EDUCATION & CREDENTIALS · OPEN TO · ABOUT · CONTACT.
  *
  * The top bar itself stays minimal (brand · search · theme) — this registry
  * is what the footer index, /links and the command palette render, so the
@@ -70,37 +68,15 @@ export const primaryNav: NavItem[] = [
       { label: "PROOF", href: "/proof", code: "09" },
     ],
   },
-  {
-    label: "LABORATORY",
-    href: "/lab",
-    code: "11",
-    children: [
-      { label: "LABORATORY", href: "/lab", code: "11" },
-      { label: "EXPERIMENTS", href: "/lab/experiments", code: "11A" },
-      { label: "RISK SIMULATOR", href: "/lab/risk", code: "11B" },
-      { label: "POINT-IN-TIME REPLAY", href: "/lab/market-replay", code: "11C" },
-      { label: "STRATEGY VISUALIZER", href: "/lab/strategy", code: "11D" },
-    ],
-  },
-  {
-    label: "RESEARCH & JOURNAL",
-    href: "/research",
-    code: "04",
-    children: [
-      { label: "RESEARCH & JOURNAL", href: "/research", code: "04" },
-      { label: "ARTICLES", href: "/articles", code: "05" },
-      { label: "INTELLIGENCE", href: "/intelligence", code: "06" },
-    ],
-  },
   { label: "SERVICES", href: "/services", code: "20" },
   { label: "EDUCATION & CREDENTIALS", href: "/credentials", code: "07" },
   {
-    label: "CAREERS & COLLABORATION",
+    label: "OPEN TO",
     href: "/opportunities",
-    code: "12",
+    code: "06",
     children: [
-      { label: "CAREERS & COLLABORATION", href: "/opportunities", code: "12" },
-      { label: "CAREER & ROLES", href: "/opportunities/career", code: "12A" },
+      { label: "OPEN TO", href: "/opportunities", code: "06" },
+      { label: "CAREER & ROLES", href: "/opportunities/career", code: "06A" },
       { label: "FREELANCE", href: "/opportunities/freelance", code: "13" },
       { label: "COLLABORATE", href: "/opportunities/collaborate", code: "14" },
       { label: "PARTNERSHIPS", href: "/opportunities/partnerships", code: "15" },

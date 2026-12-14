@@ -54,7 +54,7 @@ export default function UniverseIntro() {
           </Reveal>
           <Reveal delay={300}>
             <p className="mt-5 max-w-xl text-base leading-relaxed text-muted md:text-lg">
-              A digital environment for quantitative research, software engineering,
+              A digital environment for infrastructure research, software engineering,
               intelligent automation, and the ideas connecting them.
             </p>
           </Reveal>
