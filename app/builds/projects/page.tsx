@@ -8,13 +8,13 @@ import ProjectCard from "@/components/work/project-card";
 export const metadata: Metadata = {
   title: "PROJECTS — BUILDS — Bukya Naresh / CN2.dev",
   description:
-    "Standalone engineering and quantitative research projects — verified systems with documented architecture, testing and evidence.",
+    "Standalone engineering and infrastructure research projects — verified systems with documented architecture, testing and evidence.",
   alternates: { canonical: "/builds/projects" },
   openGraph: {
     images: ["opengraph-image"],
     title: "Projects — BUILDS — Bukya Naresh / CN2.dev",
     description:
-      "Verified engineering and quantitative projects with documented architecture and evidence.",
+      "Verified engineering and infrastructure projects with documented architecture and evidence.",
   },
 };
 
@@ -29,7 +29,7 @@ export default function ProjectsPage() {
           <Reveal>
             <div className="flex flex-wrap items-baseline justify-between gap-4">
               <p className="label-mono text-signal">BUILDS / PROJECTS</p>
-              <p className="label-mono text-faint">ENGINEERING & QUANTITATIVE RESEARCH</p>
+              <p className="label-mono text-faint">ENGINEERING & INFRASTRUCTURE RESEARCH</p>
             </div>
           </Reveal>
           <Reveal delay={100}>
@@ -39,7 +39,7 @@ export default function ProjectsPage() {
           </Reveal>
           <Reveal delay={160}>
             <p className="mt-8 max-w-2xl text-lg leading-relaxed text-muted md:text-xl">
-              Standalone engineering systems and quantitative research projects — each documented
+              Standalone engineering systems and infrastructure research projects — each documented
               from problem statement through architecture, implementation, testing, and verifiable
               evidence. These are substantial bodies of work with measurable outcomes.
             </p>
@@ -71,8 +71,8 @@ export default function ProjectsPage() {
           />
           <ProjectCard
             name="STRATLAB"
-            tagline="Quantitative strategy backtesting & analytics platform"
-            description="Harvard CS50x Final Capstone with Honors. End-to-end quantitative research platform: data ingestion, factor library, portfolio construction, risk analytics, backtesting engine with realistic transaction costs, and interactive visualizations. Deployed with automated CI/CD and monitoring."
+            tagline="Infrastructure strategy backtesting & analytics platform"
+            description="Harvard CS50x Final Capstone with Honors. End-to-end infrastructure research platform: data ingestion, factor library, portfolio construction, risk analytics, backtesting engine with realistic transaction costs, and interactive visualizations. Deployed with automated CI/CD and monitoring."
             tech={["Python", "FastAPI", "PostgreSQL", "NumPy/Pandas", "React", "TypeScript", "Docker"]}
             status="HARVARD ONLINE VERIFIED · CAPSTONE"
             evidenceLabel="CAPSTONE · DEPLOYED"

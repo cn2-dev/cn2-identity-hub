@@ -10,13 +10,13 @@ import { ScopeFlow } from "@/components/opportunities/pathway-visuals";
 export const metadata: Metadata = {
   title: "Freelance & Contracts",
   description:
-    "Available for defined-scope technical projects: research prototypes, market-data tooling, quantitative analysis systems, and automation workflows.",
+    "Available for defined-scope technical projects: research prototypes, market-data tooling, infrastructure analysis systems, and automation workflows.",
   alternates: { canonical: "/opportunities/freelance" },
   openGraph: {
     images: ["/opengraph-image"],
     title: "Freelance & Contracts — Bukya Naresh / CN2.dev",
     description:
-      "Technical freelance and contract work: quantitative research, market-data engineering, FinTech systems.",
+      "Technical freelance and contract work: infrastructure research, market-data engineering, FinTech systems.",
   },
 };
 
@@ -44,7 +44,7 @@ export default function FreelancePage() {
             <div className="mt-8 grid gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
               <p className="max-w-2xl text-lg leading-relaxed text-muted md:text-xl">
                 I&apos;m available for defined-scope technical projects: research prototypes,
-                market-data tooling, quantitative analysis systems, and automation workflows.
+                market-data tooling, infrastructure analysis systems, and automation workflows.
                 Every engagement ends with working software, reproducible artifacts, and written
                 limitations.
               </p>
@@ -220,3 +220,4 @@ export default function FreelancePage() {
     </>
   );
 }
+

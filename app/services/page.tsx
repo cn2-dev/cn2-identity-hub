@@ -11,13 +11,13 @@ import ServiceStudio from '@/components/services/service-studio';
 export const metadata: Metadata = {
   title: 'Services — Bukya Naresh / CN2.dev',
   description:
-    'Defined-scope technical services: research prototypes, market-data tooling, quantitative analysis, data pipelines, and AI-assisted automation.',
+    'Defined-scope technical services: research prototypes, market-data tooling, infrastructure analysis, data pipelines, and AI-assisted automation.',
   alternates: { canonical: '/services' },
   openGraph: {
     images: ["/opengraph-image"],
     title: 'Services — Bukya Naresh / CN2.dev',
     description:
-      'Defined-scope technical services: research prototypes, market-data tooling, quantitative analysis, data pipelines, and AI-assisted automation.',
+      'Defined-scope technical services: research prototypes, market-data tooling, infrastructure analysis, data pipelines, and AI-assisted automation.',
   },
 };
 
@@ -49,7 +49,7 @@ export default function ServicesPage() {
           </Reveal>
           <Reveal delay={200}>
             <p className='mt-8 max-w-2xl text-lg leading-relaxed text-muted md:text-xl'>
-              I work across quantitative research, data engineering, software development,
+              I work across infrastructure research, data engineering, software development,
               and AI-assisted automation. Explore the types of technical problems I can help
               investigate, design, and solve.
             </p>
@@ -125,7 +125,7 @@ export default function ServicesPage() {
               </Reveal>
               <p className='mt-4 text-base leading-relaxed text-muted'>
                 I take on defined-scope technical projects: research prototypes,
-                market-data tools, quantitative analysis systems, and automation
+                market-data tools, infrastructure analysis systems, and automation
                 workflows. Every engagement ends with working software, reproducible
                 artifacts, and written limitations.
               </p>
@@ -142,7 +142,7 @@ export default function ServicesPage() {
               </Reveal>
               <p className='mt-4 text-base leading-relaxed text-muted'>
                 I&apos;m open to research collaboration on market structure, backtesting,
-                data integrity, risk engineering, and quantitative methods — working with
+                data integrity, risk engineering, and infrastructure methods — working with
                 people who value reproducible results and transparent methodology.
               </p>
               <Link
@@ -192,3 +192,4 @@ export default function ServicesPage() {
     </>
   );
 }
+

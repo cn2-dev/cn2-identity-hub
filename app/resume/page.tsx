@@ -173,7 +173,7 @@ export default function ResumePage() {
           <section className="resume-section" aria-labelledby="resume-practice">
             <h2 id="resume-practice">Engineering Practice &amp; Research</h2>
             <p className="resume-note">
-              Independent engineering practice, quantitative research, and open-source systems built and maintained end to end.
+              Independent engineering practice, infrastructure research, and open-source systems built and maintained end to end.
             </p>
             <div className="resume-practice-grid">
               {practiceAndResearch.map((item) => (
@@ -249,4 +249,5 @@ export default function ResumePage() {
     </div>
   );
 }
+
 

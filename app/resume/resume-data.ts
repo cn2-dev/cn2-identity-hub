@@ -46,7 +46,7 @@ export const UNIVERSAL_RESUME = {
   },
 
   about: [
-    "I am an independent engineer building across systems engineering, financial technology, and applied AI. My work focuses on turning complex problem domains into deterministic, testable software—spanning data infrastructure, backend APIs, quantitative simulation engines, and LLM agent tooling.",
+    "I am an independent engineer building across systems engineering, financial technology, and applied AI. My work focuses on turning complex problem domains into deterministic, testable software—spanning data infrastructure, backend APIs, infrastructure simulation engines, and LLM agent tooling.",
     "I treat engineering as an evidence discipline: understand the failure modes first, design clear architectural boundaries, and verify behavior with automated test suites and explicit limitations. Across daily development, I use AI-assisted coding, debugging, and code review to accelerate iteration while keeping human judgment, reproducibility, and verification gates in control.",
   ],
 
@@ -77,13 +77,13 @@ export const UNIVERSAL_RESUME = {
       ],
     },
     {
-      category: "Quantitative & Financial Systems",
+      category: "infrastructure & Financial Systems",
       summary: "Deterministic simulation, market-data integrity, and risk governance",
       items: [
         { name: "Deterministic Backtesting", level: "Demonstrated" },
         { name: "Point-in-Time Market Data", level: "Demonstrated" },
         { name: "Exact Decimal Arithmetic", level: "Demonstrated" },
-        { name: "Quantitative Research", level: "Demonstrated" },
+        { name: "infrastructure Research", level: "Demonstrated" },
         { name: "Pre-Trade Risk Controls", level: "Active" },
       ],
     },
@@ -255,7 +255,7 @@ export const UNIVERSAL_RESUME = {
       status: "COMPLETED · BACKTEST / PAPER",
       statusTone: "verified",
       description:
-        "Multi-strategy quantitative trading and simulation engine across BTC, ETH, and SOL coupling deterministic data access, signal contracts, pre-trade risk budgeting, portfolio allocation, and paper execution.",
+        "Multi-strategy infrastructure trading and simulation engine across BTC, ETH, and SOL coupling deterministic data access, signal contracts, pre-trade risk budgeting, portfolio allocation, and paper execution.",
       technologies: ["Python", "Deterministic Backtesting", "Cost Modelling", "Paper Execution"],
       contribution:
         "Sole architect and engineer; built unified research-to-paper-execution path with explicit fee and slippage modelling.",
@@ -291,7 +291,7 @@ export const UNIVERSAL_RESUME = {
       href: "/works",
     },
     {
-      title: "Quantitative Research & Data Integrity",
+      title: "infrastructure Research & Data Integrity",
       detail:
         "Eight documented investigations covering lookahead bias as an infrastructure failure, determinism vs. statistical validity, exact decimal arithmetic, pre-trade risk sizing, deterministic nanosecond tie-breaking, and strategy promotion gates.",
       href: "/research",
@@ -349,4 +349,5 @@ export const UNIVERSAL_RESUME = {
     ],
   },
 } as const;
+
 

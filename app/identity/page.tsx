@@ -50,7 +50,7 @@ export default function IdentityPage() {
             </Reveal>
 
             <Reveal delay={160}>
-              <p className="label-mono mt-6 text-foreground">QUANTITATIVE SYSTEMS DEVELOPER</p>
+              <p className="label-mono mt-6 text-foreground">infrastructure SYSTEMS DEVELOPER</p>
             </Reveal>
 
             <Reveal delay={220}>
@@ -105,3 +105,4 @@ export default function IdentityPage() {
     </header>
   );
 }
+

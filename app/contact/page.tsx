@@ -13,12 +13,12 @@ import { site } from "@/data/site";
 export const metadata: Metadata = {
     title: "Contact",
     description:
-        "Direct contact for quantitative research, market-data systems, engineering projects and professional opportunities.",
+        "Direct contact for infrastructure research, market-data systems, engineering projects and professional opportunities.",
     alternates: { canonical: "/contact" },
     openGraph: {
         images: ["/opengraph-image"],
         title: "Contact — Bukya Naresh / CN2.dev",
-        description: "Direct contact for quantitative research, market-data systems and FinTech engineering.",
+        description: "Direct contact for infrastructure research, market-data systems and FinTech engineering.",
     },
 };
 
@@ -213,3 +213,4 @@ export default function ContactPage() {
         </>
     );
 }
+

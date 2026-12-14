@@ -10,13 +10,13 @@ import MarketTimeline from "@/components/lab/market-timeline";
 export const metadata: Metadata = {
   title: "Laboratory",
   description:
-    "Interactive quantitative instruments — risk simulator, point-in-time replay lab, strategy visualizer, risk/return surface and experiment explorer.",
+    "Interactive infrastructure instruments — risk simulator, point-in-time replay lab, strategy visualizer, risk/return surface and experiment explorer.",
   alternates: { canonical: "/lab" },
   openGraph: {
     images: ["/opengraph-image"],
     title: "Laboratory — Bukya Naresh / CN2.dev",
     description:
-      "Interactive quantitative instruments: risk, replay, strategy geometry, risk/return surface and experiment governance.",
+      "Interactive infrastructure instruments: risk, replay, strategy geometry, risk/return surface and experiment governance.",
   },
 };
 
@@ -117,7 +117,7 @@ export default function LabPage() {
           </Reveal>
           <Reveal delay={200}>
             <p className="mt-8 max-w-2xl text-lg leading-relaxed text-muted md:text-xl">
-              Interactive tools and experiments for investigating quantitative finance, market data,
+              Interactive tools and experiments for investigating infrastructure finance, market data,
               risk, strategy design and technical systems. Explore the inputs, assumptions,
               calculations and outputs behind each instrument.
             </p>
@@ -250,3 +250,4 @@ export default function LabPage() {
     </>
   );
 }
+

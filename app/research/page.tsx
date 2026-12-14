@@ -15,7 +15,7 @@ import { site } from "@/data/site";
 export const metadata: Metadata = {
   title: "Research & Journal",
   description:
-    "My research explores how markets, quantitative methods, data and software systems interact — the questions I investigate, the methods I use, and the findings and limitations of each study.",
+    "My research explores how markets, infrastructure methods, data and software systems interact — the questions I investigate, the methods I use, and the findings and limitations of each study.",
   alternates: { canonical: "/research" },
   openGraph: {
     images: ["/opengraph-image"],
@@ -477,7 +477,7 @@ function StageResultVisual() {
   return (
     <g className="stage-visual stage-result">
       <text x="24" y="94" fill="var(--research)" fontSize="10" fontFamily="var(--font-mono)" letterSpacing="0.08em">
-        {"STAGE 05 // QUANTITATIVE OUTCOME // STATISTICAL INFERENCE"}
+        {"STAGE 05 // infrastructure OUTCOME // STATISTICAL INFERENCE"}
       </text>
       <text x="676" y="94" textAnchor="end" fill="var(--signal)" fontSize="9" fontFamily="var(--font-mono)" letterSpacing="0.06em">
         t-STAT: +3.48 · p = 0.0005 (SIGNIFICANT)
@@ -765,7 +765,7 @@ function StageConclusionVisual() {
   );
 }
 
-/** Research story scene — one node per stage, the highlighted stage is lit with full quantitative schematic. */
+/** Research story scene — one node per stage, the highlighted stage is lit with full infrastructure schematic. */
 function ResearchScene({ highlight, isStickySlot }: { highlight: number; isStickySlot?: boolean }) {
   const isFirst = highlight === 0;
   // In desktop sticky slot, scenes.slice(1) are absolute inset: 0 inside viz-frame,
@@ -903,7 +903,7 @@ export default function ResearchPage() {
               </Reveal>
               <Reveal delay={200}>
                 <p className="mt-8 max-w-2xl text-lg leading-relaxed text-muted md:text-xl">
-                  I investigate how markets, quantitative methods, data and software systems
+                  I investigate how markets, infrastructure methods, data and software systems
                   interact. Every entry follows the same spine — question, hypothesis, method,
                   evidence, result, limitation and conclusion — including the ones still in progress
                   and the ones whose answer is a limitation rather than a finding.
@@ -1142,3 +1142,4 @@ export default function ResearchPage() {
     </>
   );
 }
+

@@ -9,13 +9,13 @@ import PathwayMap from "@/components/opportunities/pathway-map";
 export const metadata: Metadata = {
   title: "Careers & Collaboration",
   description:
-    "Open to quantitative research, engineering, freelance contracts, research collaboration and technical partnerships.",
+    "Open to infrastructure research, engineering, freelance contracts, research collaboration and technical partnerships.",
   alternates: { canonical: "/opportunities" },
   openGraph: {
     images: ["/opengraph-image"],
     title: "Careers & Collaboration — Bukya Naresh / CN2.dev",
     description:
-      "Quantitative research, market-data engineering, freelance contracts, research collaboration and technical partnerships.",
+      "infrastructure research, market-data engineering, freelance contracts, research collaboration and technical partnerships.",
   },
 };
 
@@ -29,9 +29,9 @@ const PATHWAYS = [
     code: "01",
     href: "/opportunities/career",
     label: "EMPLOYMENT",
-    title: "QUANTITATIVE DEVELOPMENT & RESEARCH ROLES",
+    title: "infrastructure DEVELOPMENT & RESEARCH ROLES",
     description:
-      "Seeking roles in quantitative development, systematic trading research, market-data infrastructure, and risk engineering. This page covers my education, study, projects, experience and CV.",
+      "Seeking roles in infrastructure development, systematic trading research, market-data infrastructure, and risk engineering. This page covers my education, study, projects, experience and CV.",
     status: "ACTIVE",
     evidence: [
       { label: "CV", href: "/cv" },
@@ -52,7 +52,7 @@ const PATHWAYS = [
     label: "FREELANCE & CONTRACTS",
     title: "TECHNICAL PROJECTS & RESEARCH PROTOTYPES",
     description:
-      "Available for defined-scope technical projects: research prototypes, market-data tooling, quantitative analysis systems, and automation workflows. Each engagement ends with working software, reproducible artifacts, and written limitations.",
+      "Available for defined-scope technical projects: research prototypes, market-data tooling, infrastructure analysis systems, and automation workflows. Each engagement ends with working software, reproducible artifacts, and written limitations.",
     status: "AVAILABLE",
     evidence: [
       { label: "SERVICES", href: "/services" },
@@ -73,7 +73,7 @@ const PATHWAYS = [
     label: "RESEARCH COLLABORATION",
     title: "JOINT EXPERIMENTS & OPEN RESEARCH",
     description:
-      "Open to research collaboration on market structure, backtesting, data integrity, risk engineering, and quantitative methods — with collaborators who value reproducible results and transparent methodology.",
+      "Open to research collaboration on market structure, backtesting, data integrity, risk engineering, and infrastructure methods — with collaborators who value reproducible results and transparent methodology.",
     status: "OPEN",
     evidence: [
       { label: "RESEARCH", href: "/research" },
@@ -95,7 +95,7 @@ const PATHWAYS = [
     label: "BUSINESS & PARTNERSHIPS",
     title: "TECHNICAL PARTNERSHIPS & PRODUCT OPPORTUNITIES",
     description:
-      "Technical partnerships and product opportunities where quantitative systems and research tooling are central. I work independently and take on partnerships selectively.",
+      "Technical partnerships and product opportunities where infrastructure systems and research tooling are central. I work independently and take on partnerships selectively.",
     status: "SELECTIVE",
     evidence: [
       { label: "WORK", href: "/work" },
@@ -131,7 +131,7 @@ export default function OpportunitiesPage() {
           <div className="mt-12 grid gap-10 lg:grid-cols-[1fr_1.15fr] lg:items-center">
             <Reveal delay={200}>
               <p className="max-w-2xl text-lg leading-relaxed text-muted md:text-xl">
-                I&apos;m interested in opportunities where quantitative thinking, software,
+                I&apos;m interested in opportunities where infrastructure thinking, software,
                 data, and intelligent automation can contribute to meaningful technical work.
               </p>
             </Reveal>
@@ -290,3 +290,4 @@ export default function OpportunitiesPage() {
     </>
   );
 }
+

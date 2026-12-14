@@ -20,7 +20,7 @@ import { site } from "@/data/site";
 export const metadata: Metadata = {
   title: "Education & Credentials",
   description:
-    "Education, completed programmes and continuous learning — Bukya Naresh. Internships, courses and certifications across quantitative finance, data and software engineering, generative AI, plus active self-directed study tracks.",
+    "Education, completed programmes and continuous learning — Bukya Naresh. Internships, courses and certifications across infrastructure finance, data and software engineering, generative AI, plus active self-directed study tracks.",
   alternates: { canonical: "/credentials" },
   openGraph: {
     images: ["/opengraph-image"],
@@ -135,7 +135,7 @@ export default function CredentialsPage() {
           </Reveal>
           <Reveal delay={200}>
             <p className="mt-8 max-w-2xl text-lg leading-relaxed text-muted md:text-xl">
-              My learning spans quantitative finance, algorithmic trading, data, software
+              My learning spans infrastructure finance, algorithmic trading, data, software
               engineering and generative AI. Every record below is an issued certificate — named
               provider, printed date, printed identifier — with the issuer&apos;s own check page or
               the certificate document itself attached, and every one linked to the technical work
@@ -333,7 +333,7 @@ export default function CredentialsPage() {
                 <p className="label-mono text-research">SELF-DIRECTED STUDY</p>
                 <h2 className="display mt-4 text-3xl md:text-5xl">KNOWLEDGE IN PRACTICE</h2>
                 <p className="mt-5 max-w-2xl text-base leading-relaxed text-muted">
-                  Beyond formal education, I study quantitative methods, market systems, data
+                  Beyond formal education, I study infrastructure methods, market systems, data
                   infrastructure, software development, and AI-assisted automation. I connect each
                   track to the practical projects, experiments, and technical investigations where
                   it shows up.

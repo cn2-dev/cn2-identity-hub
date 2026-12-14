@@ -327,7 +327,7 @@ const PROJECTS: ProjectStudy[] = [
     ],
     applications: [
       "Network centrality and ranking systems",
-      "Markov Chain Monte Carlo estimation — a core quantitative-research technique",
+      "Markov Chain Monte Carlo estimation — a core infrastructure-research technique",
       "Stationary analysis of any regime-switching process",
     ],
   },
@@ -1426,7 +1426,7 @@ export default function CS50AICaseStudy() {
           <Reveal delay={140}>
             <div className="mt-12 border border-line p-6 md:p-8">
               <p className="label-mono text-signal">
-                RELEVANCE TO CN2&apos;S POSITIONING — QUANTITATIVE DEVELOPER · FINANCIAL SYSTEMS &amp; AI ENGINEERING
+                RELEVANCE TO CN2&apos;S POSITIONING — infrastructure DEVELOPER · FINANCIAL SYSTEMS &amp; AI ENGINEERING
               </p>
               <div className="mt-6 grid gap-8 md:grid-cols-2">
                 {QUANT_RELEVANCE.map((q) => (
@@ -1526,4 +1526,5 @@ export default function CS50AICaseStudy() {
     </>
   );
 }
+
 

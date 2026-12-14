@@ -20,7 +20,7 @@ import "./cv.css";
 export const metadata: Metadata = {
   title: "CV — Bukya Naresh — Infrastructure Innovation Architect — CN2.DEV",
   description:
-    "Bukya Naresh — Infrastructure Innovation Architect. Fourteen-chapter interactive CV covering systems engineering, quantitative development, data infrastructure, research and verified evidence.",
+    "Bukya Naresh — Infrastructure Innovation Architect. Fourteen-chapter interactive CV covering systems engineering, infrastructure development, data infrastructure, research and verified evidence.",
   alternates: { canonical: "/cv" },
 };
 

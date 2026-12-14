@@ -9,7 +9,7 @@ import { WORK_CATEGORIES, getWorksByCategory } from "@/data/works";
 export const metadata: Metadata = {
   title: "Products - Builds",
   description:
-    "What I build for users, businesses, and the market — commercial quantitative platforms, high-throughput financial data engines, and enterprise cost intelligence software.",
+    "What I build for users, businesses, and the market — commercial infrastructure platforms, high-throughput financial data engines, and enterprise cost intelligence software.",
   alternates: { canonical: "/works/products" },
   openGraph: {
     images: ["/opengraph-image"],
@@ -116,3 +116,4 @@ export default function ProductsPage() {
     </>
   );
 }
+

@@ -138,7 +138,7 @@ export default function ProductsPage() {
 
           <ProductEntry
             name="STRATA-ENGINE"
-            tagline="Autonomous multi-market quantitative trading engine"
+            tagline="Autonomous multi-market infrastructure trading engine"
             description="Institutional-grade algorithmic strategy engine and real-time risk platform with deterministic execution routing, pre-trade margin governors, and high-frequency order book tracking across multiple asset classes. Private repository — source not published."
             tech={["Rust", "C++20", "Python 3.12", "WebSocket", "ZeroMQ", "Docker", "POSIX Shared Memory"]}
             status="UNPUBLISHED · NO BENCHMARK RELEASED"
@@ -248,3 +248,4 @@ export default function ProductsPage() {
     </>
   );
 }
+

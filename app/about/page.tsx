@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "About — Bukya Naresh / CN2.DEV",
     description:
-      "I think in systems. I build what's possible — quantitative finance, data, software, and AI-accelerated automation.",
+      "I think in systems. I build what's possible — infrastructure finance, data, software, and AI-accelerated automation.",
     images: [
       {
         url: "/images/about-cosmos.png",
@@ -155,7 +155,7 @@ export default function AboutPage() {
                   software, financial infrastructure, and AI-powered systems.
                 </p>
                 <p className="mt-4 max-w-[26rem] text-sm leading-relaxed text-white/60">
-                  My work sits at the convergence of quantitative finance,
+                  My work sits at the convergence of infrastructure finance,
                   software engineering, data infrastructure, and artificial
                   intelligence. I design, build, and validate systems that
                   solve real problems — with evidence, not narrative.
@@ -198,25 +198,25 @@ export default function AboutPage() {
           <div className="mx-auto max-w-[1440px] px-5 py-20 sm:px-8 md:py-28">
             <ChapterHead
               eyebrow="WHO I AM"
-              lines={["QUANTITATIVE FINANCE · SOFTWARE ENGINEERING · DATA INFRASTRUCTURE · AI ENGINEERING"]}
-              support="My disciplines connect through systems thinking. Financial intelligence, quantitative reasoning, software, data, and intelligent automation — I build the bridges between them so complex ideas become useful, measurable, and increasingly automated systems."
+              lines={["SYSTEMS ENGINEERING · INFRASTRUCTURE INNOVATION · DATA SYSTEMS · AI INTEGRATION"]}
+              support="My disciplines connect through systems thinking. Systems intelligence, structural reasoning, software, data, and intelligent automation — I build the bridges between them so complex ideas become useful, measurable, and increasingly automated systems."
             />
             <div className="mt-16 grid gap-3 md:grid-cols-2 lg:grid-cols-4">
               {[
                 {
-                  label: "QUANTITATIVE FINANCE",
-                  desc: "Mathematical investigation of financial questions — strategies, risk, and evidence.",
+                  label: "SYSTEMS ENGINEERING",
+                  desc: "Building complex systems where correctness precedes performance — every result carries explicit provenance.",
                 },
                 {
-                  label: "SOFTWARE ENGINEERING",
-                  desc: "Turning ideas into functioning software through programming, design, testing, and debugging.",
+                  label: "INFRASTRUCTURE INNOVATION",
+                  desc: "Turning infrastructure ideas into functioning systems through programming, design, testing, and deployment.",
                 },
                 {
-                  label: "DATA INFRASTRUCTURE",
+                  label: "DATA SYSTEMS",
                   desc: "Reliable processes for collecting, validating, processing, and analyzing information.",
                 },
                 {
-                  label: "AI ENGINEERING",
+                  label: "AI INTEGRATION",
                   desc: "AI-assisted workflows and agent infrastructure with human direction and verification.",
                 },
               ].map((d) => (
@@ -285,7 +285,7 @@ export default function AboutPage() {
             <ChapterHead
               eyebrow="MY CAPABILITIES"
               lines={["DIFFERENT DISCIPLINES.", "ONE CONNECTED DIRECTION."]}
-              support="I work toward connecting financial understanding, quantitative reasoning, software, data, and intelligent automation. Select any discipline to see what it means, the problems it addresses, its status, and the work that supports it."
+              support="I work toward connecting financial understanding, infrastructure reasoning, software, data, and intelligent automation. Select any discipline to see what it means, the problems it addresses, its status, and the work that supports it."
             />
             <Reveal className="mt-14">
               <CapabilityConstellation />
@@ -333,7 +333,7 @@ export default function AboutPage() {
               <h2 className="display mt-3 text-[2.4rem] leading-[1.04] text-white md:text-4xl lg:text-5xl">
                 BUKYA NARESH
               </h2>
-              <p className="label-mono mt-2 text-xs text-white/45">CN2.DEV · QUANTITATIVE DEVELOPER</p>
+              <p className="label-mono mt-2 text-xs text-white/45">CN2.DEV · infrastructure DEVELOPER</p>
               <div className="mt-6 flex flex-wrap justify-center gap-4">
                 <a
                   href={site.links.email}

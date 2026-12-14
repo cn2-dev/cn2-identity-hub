@@ -9,13 +9,13 @@ import { ResearchConvergence } from "@/components/opportunities/pathway-visuals"
 export const metadata: Metadata = {
   title: "Research Collaboration",
   description:
-    "Open to research collaboration on market structure, backtesting, data integrity, risk engineering, and quantitative methods — with collaborators who value reproducible results and transparent methodology.",
+    "Open to research collaboration on market structure, backtesting, data integrity, risk engineering, and infrastructure methods — with collaborators who value reproducible results and transparent methodology.",
   alternates: { canonical: "/opportunities/collaborate" },
   openGraph: {
     images: ["/opengraph-image"],
     title: "Research Collaboration — Bukya Naresh / CN2.dev",
     description:
-      "Joint experiments, open research, and technical collaboration on quantitative methods and market structure.",
+      "Joint experiments, open research, and technical collaboration on infrastructure methods and market structure.",
   },
 };
 
@@ -41,7 +41,7 @@ const COLLAB_THEMES = [
     related: ["apex-quant-engine", "automated-trading-os"],
   },
   {
-    title: "QUANTITATIVE METHODS",
+    title: "infrastructure METHODS",
     focus: "Ergodicity economics, ensemble vs time averages, small-edge detection, regime attribution.",
     related: ["research", "articles"],
   },
@@ -87,7 +87,7 @@ export default function CollaboratePage() {
             <div className="mt-8 grid gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
               <p className="max-w-2xl text-lg leading-relaxed text-muted md:text-xl">
                 I&apos;m open to research collaboration on market structure, backtesting, data
-                integrity, risk engineering, and quantitative methods — work where the question
+                integrity, risk engineering, and infrastructure methods — work where the question
                 is registered up front and the methodology stays transparent.
               </p>
               <div className="viz-frame p-4 md:p-6">
@@ -238,4 +238,5 @@ export default function CollaboratePage() {
     </>
   );
 }
+
 

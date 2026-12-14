@@ -10,13 +10,13 @@ import { site } from "@/data/site";
 export const metadata: Metadata = {
   title: "Articles",
   description:
-    "Engineering notes on quantitative systems, market data and research infrastructure — written from work I've already done, with the limits stated.",
+    "Engineering notes on infrastructure systems, market data and research infrastructure — written from work I've already done, with the limits stated.",
   alternates: { canonical: "/articles" },
   openGraph: {
     images: ["/opengraph-image"],
     title: "Articles — Bukya Naresh / CN2.dev",
     description:
-      "Engineering notes on quantitative systems, market data and research infrastructure.",
+      "Engineering notes on infrastructure systems, market data and research infrastructure.",
   },
 };
 
@@ -250,3 +250,4 @@ export default function ArticlesPage() {
     </>
   );
 }
+

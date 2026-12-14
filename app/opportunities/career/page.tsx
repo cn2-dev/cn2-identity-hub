@@ -10,13 +10,13 @@ import { RecordSpine } from "@/components/opportunities/pathway-visuals";
 export const metadata: Metadata = {
   title: "Career — Employment Opportunities",
   description:
-    "Self-directed study record, built systems and CV for quantitative development and research roles.",
+    "Self-directed study record, built systems and CV for infrastructure development and research roles.",
   alternates: { canonical: "/opportunities/career" },
   openGraph: {
     images: ["/opengraph-image"],
     title: "Career — Bukya Naresh / CN2.dev",
     description:
-      "Quantitative development and research roles. Study record, built systems and CV.",
+      "infrastructure development and research roles. Study record, built systems and CV.",
   },
 };
 
@@ -32,7 +32,7 @@ export default function CareerPage() {
               <p className="label-mono text-muted">
                 PATH <span className="text-signal">/</span> EMPLOYMENT
               </p>
-              <p className="label-mono text-faint">QUANTITATIVE DEVELOPMENT & RESEARCH ROLES</p>
+              <p className="label-mono text-faint">infrastructure DEVELOPMENT & RESEARCH ROLES</p>
             </div>
           </Reveal>
           <Reveal delay={100}>
@@ -43,7 +43,7 @@ export default function CareerPage() {
           <Reveal delay={200}>
             <div className="mt-8 grid gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
               <p className="max-w-2xl text-lg leading-relaxed text-muted md:text-xl">
-                I&apos;m seeking roles in quantitative development, systematic trading research,
+                I&apos;m seeking roles in infrastructure development, systematic trading research,
                 market-data infrastructure, and risk engineering. Below is my study record, the
                 systems I&apos;ve built, and a print-ready CV.
               </p>
@@ -203,3 +203,4 @@ export default function CareerPage() {
     </>
   );
 }
+

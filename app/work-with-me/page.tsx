@@ -10,13 +10,13 @@ import PosterPlate from "@/components/viz/poster-plates";
 export const metadata: Metadata = {
   title: "Work With Me",
   description:
-    "Open to quantitative research, market-data systems, FinTech engineering, research tooling and technical collaboration — scoped by deliverable.",
+    "Open to infrastructure research, market-data systems, FinTech engineering, research tooling and technical collaboration — scoped by deliverable.",
   alternates: { canonical: "/work-with-me" },
   openGraph: {
     images: ["/opengraph-image"],
     title: "Work With Me — Bukya Naresh / CN2.dev",
     description:
-      "Quantitative research, market-data systems, FinTech engineering and technical collaboration.",
+      "infrastructure research, market-data systems, FinTech engineering and technical collaboration.",
   },
 };
 
@@ -47,8 +47,8 @@ const PHRASING = [
   {
     label: "OPEN TO",
     items: [
-      "Quantitative development roles",
-      "Quantitative research roles",
+      "infrastructure development roles",
+      "infrastructure research roles",
       "Market-data engineering",
       "FinTech / research engineering",
     ],
@@ -95,7 +95,7 @@ export default function WorkWithMePage() {
             <div>
               <Reveal delay={200}>
                 <p className="max-w-2xl text-lg leading-relaxed text-muted md:text-xl">
-                  Research-grade engineering for quantitative problems. This is an individual practice —
+                  Research-grade engineering for infrastructure problems. This is an individual practice —
                   one person, named on every deliverable, no agency and no bench behind the curtain.
                 </p>
               </Reveal>
@@ -197,7 +197,7 @@ export default function WorkWithMePage() {
             <h2 className="display mt-4 text-3xl md:text-5xl">OPEN TO · AVAILABLE FOR · INTERESTED IN</h2>
             <p className="mt-5 max-w-2xl text-base leading-relaxed text-muted">
               These are the shapes of work I am actively open to right now — roles, contracts
-              and collaborations where quantitative thinking and solid engineering matter.
+              and collaborations where infrastructure thinking and solid engineering matter.
             </p>
           </Reveal>
           <div className="mt-12 grid gap-px bg-line lg:grid-cols-3">
@@ -327,3 +327,4 @@ export default function WorkWithMePage() {
     </>
   );
 }
+

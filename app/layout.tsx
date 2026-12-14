@@ -34,10 +34,10 @@ export const metadata: Metadata = {
     template: "%s — BUKYA NARESH / CN2.DEV",
   },
   description:
-    "CN2.dev — the digital headquarters of Bukya Naresh. Quantitative development through research, markets, data and engineering: deterministic systems for understanding markets.",
+    "CN2.dev — the digital headquarters of Bukya Naresh. infrastructure development through research, markets, data and engineering: deterministic systems for understanding markets.",
   alternates: { canonical: "/" },
   keywords: [
-    "quantitative research",
+    "infrastructure research",
     "systematic trading",
     "market data infrastructure",
     "backtesting",
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
     images: ["/opengraph-image"],
     title: "BUKYA NARESH — CN2.DEV",
     description:
-      "Quantitative development through research, markets, data and engineering.",
+      "infrastructure development through research, markets, data and engineering.",
     type: "website",
     siteName: "BUKYA NARESH — CN2.DEV",
     locale: "en_IN",
@@ -61,7 +61,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "BUKYA NARESH — CN2.DEV",
     description:
-      "Quantitative development through research, markets, data and engineering.",
+      "infrastructure development through research, markets, data and engineering.",
   },
   robots: { index: true, follow: true },
 };
@@ -135,3 +135,4 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     </html>
   );
 }
+

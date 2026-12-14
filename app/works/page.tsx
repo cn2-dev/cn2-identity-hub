@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     images: ["/opengraph-image"],
     title: "Builds — Bukya Naresh / CN2.dev",
     description:
-      "Products, projects, and independent builds — quantitative systems, market-data infrastructure, research tooling and financial data engines.",
+      "Products, projects, and independent builds — infrastructure systems, market-data infrastructure, research tooling and financial data engines.",
   },
 };
 
@@ -226,3 +226,4 @@ export default function WorksPage() {
     </>
   );
 }
+

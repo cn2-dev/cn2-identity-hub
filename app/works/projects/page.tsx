@@ -9,7 +9,7 @@ import { WORK_CATEGORIES, getWorksByCategory } from "@/data/works";
 export const metadata: Metadata = {
   title: "Projects — Builds",
   description:
-    "What I've worked on, researched, and accomplished — quantitative research engines, deterministic execution systems, and verified engineering proofs of work.",
+    "What I've worked on, researched, and accomplished — infrastructure research engines, deterministic execution systems, and verified engineering proofs of work.",
   alternates: { canonical: "/works/projects" },
   openGraph: {
     images: ["/opengraph-image"],
@@ -40,7 +40,7 @@ export default function ProjectsCategoryPage() {
                   </Link>
                   <span className="label-mono text-line-strong" aria-hidden="true">/</span>
                   <p className="label-mono text-research font-bold">
-                    QUANTITATIVE &amp; ENGINEERING PROJECTS
+                    infrastructure &amp; ENGINEERING PROJECTS
                   </p>
                 </div>
               </Reveal>
@@ -81,7 +81,7 @@ export default function ProjectsCategoryPage() {
               </Reveal>
             </div>
 
-            {/* Immersive Quantitative Manifold Visual Column */}
+            {/* Immersive infrastructure Manifold Visual Column */}
             <div className="relative flex items-center justify-center">
               <Reveal delay={120} className="w-full">
                 <div className="mx-auto w-full max-w-[560px]">
@@ -116,3 +116,4 @@ export default function ProjectsCategoryPage() {
     </>
   );
 }
+

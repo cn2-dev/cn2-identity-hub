@@ -549,7 +549,7 @@ export default function ContextEngineeringLabsPage() {
             code: "1B",
             label: "COMPLETE PROJECT CATALOGUE",
             description:
-              "Every flagship quantitative system, research build and agent-infrastructure project in the archive, filterable by discipline.",
+              "Every flagship infrastructure system, research build and agent-infrastructure project in the archive, filterable by discipline.",
             href: "/works/projects",
           },
           {
@@ -586,3 +586,4 @@ export default function ContextEngineeringLabsPage() {
     </>
   );
 }
+

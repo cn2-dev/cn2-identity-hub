@@ -51,7 +51,7 @@ export default function OpenGraphImage() {
 
                 <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end" }}>
                     <div style={{ fontSize: 28, color: "#A7B4C8", letterSpacing: 4 }}>
-                        QUANTITATIVE DEVELOPER
+                        infrastructure DEVELOPER
                     </div>
                     <div style={{ fontSize: 24, color: "#8B99AF", letterSpacing: 2 }}>
                         RESEARCH · DATA · SYSTEMS
@@ -62,3 +62,4 @@ export default function OpenGraphImage() {
         { ...size }
     );
 }
+

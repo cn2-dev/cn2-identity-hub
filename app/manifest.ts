@@ -6,7 +6,7 @@ export default function manifest(): MetadataRoute.Manifest {
         name: `${site.name} — Bukya Naresh`,
         short_name: site.name,
         description:
-            "Digital headquarters of Bukya Naresh — quantitative development through research, markets, data and engineering.",
+            "Digital headquarters of Bukya Naresh — infrastructure development through research, markets, data and engineering.",
         start_url: "/",
         display: "standalone",
         background_color: "#030712",

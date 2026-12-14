@@ -9,13 +9,13 @@ import { PartnershipModules } from "@/components/opportunities/pathway-visuals";
 export const metadata: Metadata = {
   title: "Business & Partnerships",
   description:
-    "Technical partnerships and product opportunities for quantitative systems, market-data infrastructure and research tooling — from an independent practice.",
+    "Technical partnerships and product opportunities for infrastructure systems, market-data infrastructure and research tooling — from an independent practice.",
   alternates: { canonical: "/opportunities/partnerships" },
   openGraph: {
     images: ["/opengraph-image"],
     title: "Partnerships — Bukya Naresh / CN2.dev",
     description:
-      "Technical partnerships and product opportunities for quantitative systems and research infrastructure.",
+      "Technical partnerships and product opportunities for infrastructure systems and research infrastructure.",
   },
 };
 
@@ -74,7 +74,7 @@ export default function PartnershipsPage() {
             <div className="mt-8 grid gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
               <p className="max-w-2xl text-lg leading-relaxed text-muted md:text-xl">
                 I&apos;m open to technical partnerships and product opportunities where
-                quantitative systems, market-data infrastructure or research tooling is central.
+                infrastructure systems, market-data infrastructure or research tooling is central.
                 I work independently and take on partnerships selectively.
               </p>
               <div className="viz-frame p-4 md:p-6">
@@ -206,3 +206,4 @@ export default function PartnershipsPage() {
     </>
   );
 }
+
