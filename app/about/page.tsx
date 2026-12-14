@@ -188,20 +188,6 @@ export default function AboutPage() {
               lines={["INFRASTRUCTURE INNOVATION ARCHITECTURE"]}
               support="We identify problems. We innovate solutions. We engineer systems. We build infrastructure. We create enterprises. We invest in the future."
             />
-            <div className="mt-16 grid gap-6 md:grid-cols-2">
-              <div className="border border-line bg-surface p-6 md:p-8">
-                <h3 className="font-mono text-sm font-bold text-foreground mb-4">Engine A — Operating & Product Engine</h3>
-                <p className="text-sm leading-relaxed text-muted mb-4">We identify high-impact problems across AI, Computing, Finance, Energy, Healthcare, Agriculture, Manufacturing, Logistics, and Essential Infrastructure.</p>
-                <p className="text-sm leading-relaxed text-muted mb-4"><span className="font-mono text-xs text-faint">Identify → Research → Discover → Design → Engineer → Develop → Test → Commercialise → Operate → Scale</span></p>
-                <p className="text-sm leading-relaxed text-muted">Build proprietary technology, generate sustainable cash flows, and convert services and prototypes into owned IP and operating businesses.</p>
-              </div>
-              <div className="border border-line bg-surface p-6 md:p-8">
-                <h3 className="font-mono text-sm font-bold text-foreground mb-4">Engine B — Capital & Asset Infrastructure</h3>
-                <p className="text-sm leading-relaxed text-muted mb-4">We build, acquire, and own scalable wealth-compounding systems, equity/IP, productive businesses, and essential infrastructure assets.</p>
-                <p className="text-sm leading-relaxed text-muted mb-4"><span className="font-mono text-xs text-faint">Acquire → Improve → Integrate → Expand → Compound</span></p>
-                <p className="text-sm leading-relaxed text-muted">Strata — one quantitative foundation. Simulation only — $0.00 live capital.</p>
-              </div>
-            </div>
           </div>
         </section>
 
