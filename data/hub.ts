@@ -48,33 +48,11 @@ export const hubDestinations: HubDestination[] = [
     audience: 'TECHNICAL VISITORS - RECRUITERS',
   },
   {
-    code: '02',
-    label: 'LABORATORY',
-    href: '/lab',
-    blurb:
-      'Runnable quantitative instruments - risk simulator, point-in-time replay, strategy visualizer, risk/return surface and experiment governance.',
-    summary: 'Risk/return surface, strategy viewer, market replay, experiments.',
-    action: 'ENTER LABORATORY',
-    caption: 'RUNNABLE INSTRUMENTS',
-    audience: 'QUANT VISITORS - RECRUITERS',
-  },
-  {
-    code: '03',
-    label: 'RESEARCH & JOURNAL',
-    href: '/research',
-    blurb:
-      'Technical research, quantitative and market investigation, published articles and field notes - each carrying its method, evidence and stated limits.',
-    summary: 'Studies, articles and field notes - the evidence chain behind the builds.',
-    action: 'ENTER RESEARCH & JOURNAL',
-    caption: 'EVIDENCE CHAIN',
-    audience: 'TECHNICAL VISITORS - CLIENTS',
-  },
-  {
     code: '04',
     label: 'SERVICES',
     href: '/services',
     blurb:
-      'What an engagement actually produces - software and systems engineering, backend and API work, data infrastructure, AI-assisted automation and quantitative systems.',
+      'What an engagement actually produces - software and systems engineering, backend and API work, data infrastructure, AI-assisted automation and infrastructure analysis.',
     summary: 'The deliverable engagements, their scope boundaries and what you receive.',
     action: 'EXPLORE SERVICES',
     caption: 'DELIVERY FLOW',
@@ -93,12 +71,12 @@ export const hubDestinations: HubDestination[] = [
   },
   {
     code: '06',
-    label: 'CAREERS & COLLABORATION',
+    label: 'OPEN TO',
     href: '/opportunities',
     blurb:
       'Employment, freelance engagements, open collaboration and partnerships - the places where my work and your problem meet.',
     summary: 'Roles, freelance work, joint experiments and partnerships.',
-    action: 'EXPLORE COLLABORATION',
+    action: 'EXPLORE OPEN TO',
     caption: 'PATHWAYS',
     audience: 'RECRUITERS - PARTNERS',
   },

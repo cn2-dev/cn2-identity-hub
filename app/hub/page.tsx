@@ -8,13 +8,13 @@ import { hubDestinations } from "@/data/hub";
 export const metadata: Metadata = {
   title: "Explore the Universe",
   description:
-    "The CN2.DEV universe - eight destinations. Builds, Laboratory, Research & Journal, Services, Education & Credentials, Careers & Collaboration, About and Contact.",
+    "The CN2.DEV universe - six destinations. Builds, Services, Education & Credentials, Open To, About and Contact.",
   alternates: { canonical: "/hub" },
   openGraph: {
     images: ["/opengraph-image"],
     title: "Explore the CN2.DEV Universe - Bukya Naresh / CN2.DEV",
     description:
-      "One identity. Multiple disciplines. A world of things to build. Eight destinations in one immersive introduction.",
+      "One identity. Multiple disciplines. A world of things to build. Six destinations in one immersive introduction.",
   },
 };
 
@@ -24,11 +24,9 @@ export const metadata: Metadata = {
  */
 const AMBIENTS: Record<string, string> = {
   "01": "grid-field opacity-60", // BUILDS
-  "02": "amb-halo", // LABORATORY
-  "03": "grid-field-fine opacity-40", // RESEARCH & JOURNAL
   "04": "scanlines", // SERVICES
   "05": "amb-glow-r", // EDUCATION & CREDENTIALS
-  "06": "amb-glow-s", // CAREERS & COLLABORATION
+  "06": "amb-glow-s", // OPEN TO
   "07": "amb-vignette", // ABOUT
   "08": "amb-glow-r", // CONTACT
 };
