@@ -43,7 +43,7 @@ export default function EntryHero() {
       className="relative min-h-screen w-full overflow-hidden bg-background text-foreground transition-colors duration-500"
       style={{ minHeight: "100dvh", maxHeight: "100dvh" }}
       role="region"
-      aria-label="CN2.DEV quantitative developer gateway"
+      aria-label="CN2.DEV infrastructure innovation architect gateway"
     >
       {/* ---- 1. Live 3D Mathematical Quantitative Universe (Canvas/WebGL) ---- */}
       <QuantitativeUniverse />
@@ -84,9 +84,9 @@ export default function EntryHero() {
             <div className="h-[1px] w-24 sm:w-36 bg-gradient-to-r from-foreground/35 to-transparent" />
           </div>
 
-          {/* Core Title: QUANTITATIVE DEVELOPER */}
+          {/* Core Title: INFRASTRUCTURE INNOVATION ARCHITECT */}
           <h2 className="text-foreground font-sans font-extrabold text-xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl tracking-[0.12em] uppercase select-none drop-shadow-[0_2px_12px_rgba(0,0,0,0.4)]">
-            QUANTITATIVE DEVELOPER
+            INFRASTRUCTURE INNOVATION ARCHITECT
           </h2>
 
           {/* Subtitle / Focus Areas */}

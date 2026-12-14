@@ -6,7 +6,7 @@ import React, { useEffect, useRef } from "react";
  * QuantitativeUniverse — A 100% code-generated 3D mathematical environment.
  *
  * Replaces photographic background images with a real-time, interactive,
- * mathematical universe tailored specifically for a Quantitative Developer:
+ * mathematical universe tailored specifically for an Infrastructure Innovation Architect:
  *
  * 1. 3D Parametric Implied Volatility Surface:
  *    Renders the classic financial volatility smile / bivariate probability density

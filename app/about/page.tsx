@@ -14,7 +14,7 @@ import { site } from "@/data/site";
 export const metadata: Metadata = {
   title: "About — CN2.DEV",
   description:
-    "Bukya Naresh — Quantitative Developer. Professional identity: systems engineering, financial technology, AI engineering. Who I am, how I think, how I work, how I use AI, my capabilities, vision, and principles.",
+    "Bukya Naresh — Infrastructure Innovation Architect. Professional identity: systems engineering, financial technology, AI engineering. Who I am, how I think, how I work, how I use AI, my capabilities, vision, and principles.",
   alternates: { canonical: "/about" },
   openGraph: {
     title: "About — Bukya Naresh / CN2.DEV",
@@ -151,7 +151,7 @@ export default function AboutPage() {
               </Reveal>
               <Reveal delay={140}>
                 <p className="mt-8 max-w-[26rem] text-sm leading-relaxed text-white/75">
-                  I am Bukya Naresh — a quantitative developer who engineers
+                  I am Bukya Naresh — an Infrastructure Innovation Architect who engineers
                   software, financial infrastructure, and AI-powered systems.
                 </p>
                 <p className="mt-4 max-w-[26rem] text-sm leading-relaxed text-white/60">
@@ -174,6 +174,33 @@ export default function AboutPage() {
                   </Link>
                 </div>
               </Reveal>
+            </div>
+          </div>
+        </section>
+
+        {/* ──────────────────────────────────────────────────────────
+             SECTION 01B — WHAT WE DO (Infrastructure Innovation)
+             ────────────────────────────────────────────────────────── */}
+        <section id="what-we-do" className="scroll-mt-20 border-t border-line/60 bg-background/80 backdrop-blur-md">
+          <div className="mx-auto max-w-[1440px] px-5 py-20 sm:px-8 md:py-28">
+            <ChapterHead
+              eyebrow="WHAT WE DO"
+              lines={["INFRASTRUCTURE INNOVATION ARCHITECTURE"]}
+              support="We identify problems. We innovate solutions. We engineer systems. We build infrastructure. We create enterprises. We invest in the future."
+            />
+            <div className="mt-16 grid gap-6 md:grid-cols-2">
+              <div className="border border-line bg-surface p-6 md:p-8">
+                <h3 className="font-mono text-sm font-bold text-foreground mb-4">Engine A — Operating & Product Engine</h3>
+                <p className="text-sm leading-relaxed text-muted mb-4">We identify high-impact problems across AI, Computing, Finance, Energy, Healthcare, Agriculture, Manufacturing, Logistics, and Essential Infrastructure.</p>
+                <p className="text-sm leading-relaxed text-muted mb-4"><span className="font-mono text-xs text-faint">Identify → Research → Discover → Design → Engineer → Develop → Test → Commercialise → Operate → Scale</span></p>
+                <p className="text-sm leading-relaxed text-muted">Build proprietary technology, generate sustainable cash flows, and convert services and prototypes into owned IP and operating businesses.</p>
+              </div>
+              <div className="border border-line bg-surface p-6 md:p-8">
+                <h3 className="font-mono text-sm font-bold text-foreground mb-4">Engine B — Capital & Asset Infrastructure</h3>
+                <p className="text-sm leading-relaxed text-muted mb-4">We build, acquire, and own scalable wealth-compounding systems, equity/IP, productive businesses, and essential infrastructure assets.</p>
+                <p className="text-sm leading-relaxed text-muted mb-4"><span className="font-mono text-xs text-faint">Acquire → Improve → Integrate → Expand → Compound</span></p>
+                <p className="text-sm leading-relaxed text-muted">Strata — one quantitative foundation. Simulation only — $0.00 live capital.</p>
+              </div>
             </div>
           </div>
         </section>

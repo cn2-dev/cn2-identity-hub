@@ -6,7 +6,7 @@ import { ImageResponse } from "next/og";
  * the WORK line — no invented imagery, no unverifiable claims.
  */
 
-export const alt = "CN2.DEV — Bukya Naresh, Quantitative Developer. Products. Projects. Engineering.";
+export const alt = "CN2.DEV — Bukya Naresh, Infrastructure Innovation Architect. Products. Projects. Engineering.";
 export const size = {
     width: 1200,
     height: 630,

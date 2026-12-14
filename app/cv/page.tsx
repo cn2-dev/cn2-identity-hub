@@ -18,9 +18,9 @@ import { CvDownload } from "@/components/cv/cv-download";
 import "./cv.css";
 
 export const metadata: Metadata = {
-  title: "CV — Bukya Naresh — Quantitative Developer — CN2.DEV",
+  title: "CV — Bukya Naresh — Infrastructure Innovation Architect — CN2.DEV",
   description:
-    "Bukya Naresh — Quantitative Developer. Fourteen-chapter interactive CV covering systems engineering, quantitative development, data infrastructure, research and verified evidence.",
+    "Bukya Naresh — Infrastructure Innovation Architect. Fourteen-chapter interactive CV covering systems engineering, quantitative development, data infrastructure, research and verified evidence.",
   alternates: { canonical: "/cv" },
 };
 

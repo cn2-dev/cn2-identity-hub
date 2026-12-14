@@ -1,6 +1,6 @@
 # CN2.DEV
 
-**The digital headquarters of Bukya Naresh — Quantitative Developer**
+**The digital headquarters of Bukya Naresh — Infrastructure Innovation Architect**
 
 [Live site](https://cn2.is-a.dev) · [GitHub](https://github.com/cn2-dev/cn2-identity-hub) · [ORCID](https://orcid.org/0009-0007-7269-1583) · [Contra](https://contra.com/naresh_cn2)
 
@@ -12,7 +12,7 @@ CN2.DEV is a multi-route professional platform covering quantitative development
 
 ## Professional Identity
 
-**CN2 — Quantitative Developer**
+**CN2 — Infrastructure Innovation Architect**
 
 *Systems Engineering · Financial Technology · AI Engineering*
 
@@ -34,7 +34,7 @@ CN2.DEV presents three connected but distinct professional experiences:
 |---|---|---|
 | **About — Professional Identity** | `/about` | Who I am, how I think, my engineering philosophy, vision, mindset, AI relationship, journey, capabilities, and work. |
 | **CV — Engineering Dossier** | `/cv` | Comprehensive professional record: skills, independent engineering experience, flagship projects, research, certifications, education, and achievements. |
-| **Résumé — Career Opportunity** | `/resume` | Targeted professional presentations: Systems/Backend Engineer, Quantitative Developer, AI Engineer — each a focused, role-specific résumé. |
+| **Résumé — Career Opportunity** | `/resume` | Targeted professional presentations: Systems/Backend Engineer, Infrastructure Innovation Architect, AI Engineer — each a focused, role-specific résumé. |
 
 The About page tells the story. The CV proves the engineering work. The résumé communicates professional relevance.
 
@@ -67,7 +67,7 @@ The About page tells the story. The CV proves the engineering work. The résumé
 | `/about`, `/identity`, `/cv`, `/proof`, `/links`, `/contact` | Profile, record and contact surfaces |
 | `/resume` | Résumé — professional direction selector |
 | `/resume/systems-backend` | Résumé — Systems/Backend Engineer |
-| `/resume/quantitative-developer` | Résumé — Quantitative Developer |
+| `/resume/quantitative-developer` | Résumé — Infrastructure Innovation Architect |
 | `/resume/ai-engineer` | Résumé — AI Engineer |
 
 The top bar is deliberately minimal — brand, search and the light/dark toggle. Every destination stays reachable through the command palette (<kbd>⌘K</kbd>), the footer route index, `/links` and the hub.
@@ -100,7 +100,7 @@ Two generations of URL coexist and both resolve. Legacy paths redirect permanent
 - **`/cv`** — Comprehensive engineering dossier: flagship projects (BusTub, APEX Quant Engine, QRSIP, Market Data Replay, Automated Trading OS, Billing Data Gateway, Context Engineering Labs, StratLab), supporting projects, research & development, verified certifications (CS50x Harvard, CS50AI, WorldQuant, DataTeach.ai, QuantConnect, Reliance Foundation/NSDC, SFJ Business Solutions/NSDC, NASSCOM/NSDC, Unstop), and printable PDF export.
 - **`/resume`** — Professional direction selector with three targeted résumé destinations.
 - **`/resume/systems-backend`** — Targeted résumé: Systems/Backend Engineer — C++20, C11, Python, TypeScript, databases, Docker, Linux/POSIX.
-- **`/resume/quantitative-developer`** — Targeted résumé: Quantitative Developer — deterministic backtesting, point-in-time data, risk engineering, structural controls.
+- **`/resume/quantitative-developer`** — Targeted résumé: Infrastructure Innovation Architect — deterministic backtesting, point-in-time data, risk engineering, structural controls.
 - **`/resume/ai-engineer`** — Targeted résumé: AI Engineer — agent orchestration, MCP tool protocols, sandboxed execution, lifecycle observability.
 
 ### v1.2.0 — Context Engineering Labs, CS50 AI case study, legacy URL repair
@@ -215,4 +215,4 @@ CI (`.github/workflows/ci.yml`) runs lint, token contrast, production build, typ
 
 No license file is published — this is a personal project; all rights reserved.
 
-**Bukya Naresh** — Quantitative Developer · [Live site](https://cn2.is-a.dev) · [GitHub](https://github.com/cn2-dev/cn2-identity-hub) · [ORCID](https://orcid.org/0009-0007-7269-1583)
+**Bukya Naresh** — Infrastructure Innovation Architect · [Live site](https://cn2.is-a.dev) · [GitHub](https://github.com/cn2-dev/cn2-identity-hub) · [ORCID](https://orcid.org/0009-0007-7269-1583)

@@ -34,20 +34,20 @@ export function CvHero() {
       className="cv-hero-scene"
       number="00"
       title="Bukya Naresh"
-      kicker="Quantitative Developer"
+      kicker="Infrastructure Innovation Architect"
       lead="Systems engineering, financial technology, data engineering and AI — one connected technical practice."
       tone="signal"
       visual={
         <div className="cv-portrait-frame">
           <Image
             src="/cv/portrait.png"
-            alt="Bukya Naresh, Quantitative Developer"
+            alt="Bukya Naresh, Infrastructure Innovation Architect"
             fill
             sizes="(max-width: 1024px) 90vw, 45vw"
             className="cv-portrait-img"
             priority
           />
-          <span className="cv-portrait-caption">BUKYA NARESH · QUANTITATIVE DEVELOPER</span>
+          <span className="cv-portrait-caption">BUKYA NARESH · INFRASTRUCTURE INNOVATION ARCHITECT</span>
         </div>
       }
     >
@@ -93,7 +93,7 @@ export function CvHero() {
 
         <Reveal delay={80}>
           <p className="cv-statement">
-            Independent quantitative developer building software, financial
+            Independent Infrastructure Innovation Architect building software, financial
             infrastructure and AI-assisted systems. The work is documented with
             inspectable artifacts and verification links.
           </p>
