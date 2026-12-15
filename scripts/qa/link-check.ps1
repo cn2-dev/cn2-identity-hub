@@ -15,12 +15,12 @@ function Assert([string]$name, [bool]$cond) {
 }
 
 $seeds = @(
-    "/", "/hub", "/work", "/research", "/articles", "/case-studies",
-    "/services", "/credentials", "/works/products", "/intelligence", "/proof",
-    "/lab", "/about", "/contact", "/links", "/cv", "/opportunities",
-    "/testimonials", "/how-i-work", "/privacy", "/terms", "/work-with-me",
-    "/research/lookahead-bias", "/work/crypto-platform",
-    "/services/deterministic-backtesting", "/articles/determinism-is-not-validity"
+    "/", "/hub", "/work", "/works/products", "/works/projects", "/works/personal",
+    "/works/context-engineering-labs", "/works/cs50-ai",
+    "/articles", "/case-studies",
+    "/services", "/credentials", "/intelligence", "/proof",
+    "/about", "/contact", "/links", "/cv", "/opportunities",
+    "/testimonials", "/how-i-work", "/privacy", "/terms", "/work-with-me"
 )
 
 $internal = New-Object System.Collections.Generic.HashSet[string]
