@@ -592,6 +592,55 @@ export const sentimentStreamItem: ComprehensiveWorkItem = {
 /* NEW PRODUCTS (not yet in archive.ts)                                     */
 /* ------------------------------------------------------------------ */
 
+export const billingDataGatewayItem: ComprehensiveWorkItem = {
+  id: "billing-data-gateway",
+  index: "02",
+  title: "BILLING DATA GATEWAY",
+  shortTitle: "BILLING DATA GATEWAY",
+  categoryLabel: "High-Throughput Financial Data Engine",
+  tags: ["C11", "FINTECH", "ZERO-DEPENDENCY"],
+  status: "RELEASED v1.0.0",
+  statusNote: "Zero-dependency C11 gateway processing 487,421 records/second with full validation pipeline.",
+  thesis: "Telecom and utility billing systems require deterministic throughput and audit-grade traceability without external dependencies.",
+  summary:
+    "Zero-dependency C11 gateway processing 487,421 records/second with full validation pipeline. Designed for telecom and utility billing systems requiring deterministic throughput and audit-grade traceability.",
+  metrics: [
+    { value: "487,421", label: "RECORDS/SECOND", context: "DETERMINISTIC THROUGHPUT" },
+    { value: "ZERO", label: "EXTERNAL DEPENDENCIES", context: "ZERO-DEPENDENCY C11" },
+  ],
+  technologies: ["C11", "Zero Dependencies", "Custom Memory Pool", "Lock-Free Queues"],
+  github: "https://github.com/cn2-dev/billing-data-gateway",
+  githubVerified: false,
+  tier: 2,
+  evidenceLabel: "SELF-BENCHMARK · RELEASED",
+  workCategory: "products",
+  whyIBuiltIt: [
+    "Billing systems need deterministic throughput without external dependency risk.",
+    "Existing billing gateways introduce latency and supply-chain risk through transitive dependencies.",
+  ],
+  keyCapabilities: [
+    { title: "High-Throughput Ingestion", desc: "Processes 487,421 records/second with deterministic latency." },
+    { title: "Full Validation Pipeline", desc: "Audit-grade traceability for every billing record." },
+    { title: "Zero-Dependency C11", desc: "No transitive dependencies — compiles with standard C11 toolchain only." },
+  ],
+  engineeringChallenges: [],
+  developmentJourney: [{ phase: "v1.0", title: "Gateway Release", detail: "First production release with 487K records/second throughput." }],
+  caseStudiesList: [],
+  evidenceAndResults: ["487,421 records/second throughput validated.", "Zero external dependencies confirmed."],
+  screenshotsAndVisuals: [],
+  linksList: [{ label: "GITHUB REPOSITORY", href: "https://github.com/cn2-dev/billing-data-gateway", type: "github" }],
+  detail: {
+    problem: ["Billing systems introduce latency and supply-chain risk through transitive dependencies."],
+    approach: ["Build a zero-dependency C11 gateway with deterministic throughput and audit-grade traceability."],
+    architecture: [],
+    results: ["487,421 records/second throughput achieved."],
+    limitations: ["No published third-party benchmark yet."],
+    testing: [],
+    artifacts: [],
+    currentState: ["Released v1.0.0."],
+  },
+};
+
 export const settleIqItem: ComprehensiveWorkItem = {
   id: "settleiq",
   title: "SETTLE-IQ",
@@ -1557,6 +1606,7 @@ export const ALL_WORKS: ComprehensiveWorkItem[] = [
   forgeStreamItem,
   zeroLatencyEngineItem,
   forgeCoreItem,
+  billingDataGatewayItem,
   forgeEngineItem,
   forgeWorkspaceItem,
   forgeIpcItem,

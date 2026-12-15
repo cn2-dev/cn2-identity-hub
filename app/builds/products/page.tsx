@@ -3,6 +3,7 @@ import KineticText from "@/components/ui/kinetic-text";
 import Reveal from "@/components/ui/reveal";
 import PageAtmosphere from "@/components/ui/page-atmosphere";
 import MarketDepth from "@/components/visuals/market-depth";
+import { getAllWorks, WORK_CATEGORIES } from "@/data/works";
 
 export const metadata: Metadata = {
   title: "PRODUCTS & PLATFORMS — BUILDS — Bukya Naresh / CN2.dev",
@@ -35,7 +36,7 @@ function ProductEntry({
   tech: string[];
   status: string;
   evidenceLabel: string;
-  repoUrl: string;
+  repoUrl?: string;
   caseStudyUrl?: string;
   liveUrl?: string;
   category?: string;
@@ -81,15 +82,17 @@ function ProductEntry({
               <span aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-1">→</span>
             </a>
           )}
-          <a
-            href={repoUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="corner-ticks group inline-flex items-center gap-2 text-sm label-mono text-signal transition-colors hover:text-white"
-          >
-            <span>VIEW REPOSITORY</span>
-            <span aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-1">→</span>
-          </a>
+          {repoUrl && (
+            <a
+              href={repoUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="corner-ticks group inline-flex items-center gap-2 text-sm label-mono text-signal transition-colors hover:text-white"
+            >
+              <span>VIEW REPOSITORY</span>
+              <span aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-1">→</span>
+            </a>
+          )}
         </div>
       </div>
     </article>
@@ -97,10 +100,13 @@ function ProductEntry({
 }
 
 export default function ProductsPage() {
+  const allWorks = getAllWorks();
+  const products = allWorks.filter((w) => w.workCategory === "products");
+
   return (
     <>
       <header className="relative overflow-hidden border-b border-line">
-        <div className="grid-field absolute inset-0" aria-hidden="true" />
+        <div className="grid-field absolute inset-0" />
         <PageAtmosphere variant="schematic" />
         <MarketDepth />
         <div className="relative mx-auto max-w-[1440px] px-5 pb-16 pt-32 sm:px-8 md:pb-24 md:pt-40">
@@ -132,120 +138,31 @@ export default function ProductsPage() {
               PRODUCTS & PLATFORMS
             </h2>
             <p className="mt-2 label-mono text-xs text-faint">
-              10 PRODUCTS · VERIFIED ARCHITECTURES
+              {products.length} PRODUCTS · VERIFIED ARCHITECTURES
             </p>
           </header>
 
-          <ProductEntry
-            name="STRATA-ENGINE"
-            tagline="Autonomous multi-market infrastructure trading engine"
-            description="Institutional-grade algorithmic strategy engine and real-time risk platform with deterministic execution routing, pre-trade margin governors, and high-frequency order book tracking across multiple asset classes. Private repository — source not published."
-            tech={["Rust", "C++20", "Python 3.12", "WebSocket", "ZeroMQ", "Docker", "POSIX Shared Memory"]}
-            status="UNPUBLISHED · NO BENCHMARK RELEASED"
-            evidenceLabel="NO PUBLISHED BENCHMARK · WORKSAMPLE"
-            repoUrl="https://strata-engine.duckdns.org"
-            liveUrl="https://strata-engine.duckdns.org"
-            caseStudyUrl="/works/strata-engine"
-            category="PRODUCT"
-          />
-          <ProductEntry
-            name="BILLING DATA GATEWAY"
-            tagline="High-throughput C11 billing ingestion & validation engine"
-            description="Zero-dependency C11 gateway processing 487,421 records/second with full validation pipeline. Designed for telecom and utility billing systems requiring deterministic throughput and audit-grade traceability."
-            tech={["C11", "Zero Dependencies", "Custom Memory Pool", "Lock-Free Queues"]}
-            status="RELEASED v1.0.0"
-            evidenceLabel="SELF-BENCHMARK · RELEASED"
-            repoUrl="https://github.com/cn2-dev/billing-data-gateway"
-            category="PRODUCT"
-          />
-          <ProductEntry
-            name="AXIOM JSON"
-            tagline="Zero-dependency JSON processing library"
-            description="High-performance JSON parser and serializer with zero external dependencies. Designed for embedded and systems contexts where binary size and deterministic parsing matter."
-            tech={["C", "Zero Dependencies", "Streaming Parser", "SIMD Optimized"]}
-            status="ACTIVE DEVELOPMENT"
-            evidenceLabel="IN DEVELOPMENT · NO PUBLISHED BENCHMARK"
-            repoUrl="https://github.com/cn2-dev/Axiom-JSON"
-            category="PRODUCT"
-          />
-          <ProductEntry
-            name="OMNI-LEDGER"
-            tagline="Financial ledger processing engine"
-            description="Double-entry financial ledger engine with immutable audit trail, multi-currency support, and regulatory compliance features. Built for fintech and institutional use cases."
-            tech={["Python", "PostgreSQL", "Event Sourcing", "Immutable Log"]}
-            status="ACTIVE DEVELOPMENT"
-            evidenceLabel="IN DEVELOPMENT · NO PUBLISHED BENCHMARK"
-            repoUrl="https://github.com/cn2-dev/omniledger-engine"
-            category="PRODUCT"
-          />
-          <ProductEntry
-            name="CLOUD COST ENGINE"
-            tagline="C11 FinOps engine for cloud cost attribution"
-            description="Zero-dependency C11 engine for real-time cloud cost allocation and attribution across multi-cloud environments. Processes billing data at line rate with sub-millisecond latency."
-            tech={["C11", "Zero Dependencies", "Stream Processing", "Multi-Cloud"]}
-            status="ACTIVE DEVELOPMENT"
-            evidenceLabel="IN DEVELOPMENT · NO PUBLISHED BENCHMARK"
-            repoUrl="https://github.com/cn2-dev/cloud-cost-engine"
-            category="PRODUCT"
-          />
-          <ProductEntry
-            name="SETTLE-IQ"
-            tagline="Financial Settlement Discrepancy Investigation Engine"
-            description="Financial settlement discrepancy investigation engine that reconciles expected vs. actual settlements, identifies variances, and generates evidence-backed investigation reports."
-            tech={["Python", "Financial reconciliation", "Investigation reporting"]}
-            status="ACTIVE DEVELOPMENT"
-            evidenceLabel="ACTIVE DEVELOPMENT"
-            repoUrl="https://github.com/cn2-dev/settleiq"
-            caseStudyUrl="/works/settleiq"
-            category="PRODUCT"
-          />
-          <ProductEntry
-            name="B2B LEAD PROSPECTOR"
-            tagline="B2B Lead Scraping & Contact Enrichment Platform"
-            description="Production B2B lead scraper and contact enrichment platform for Apify."
-            tech={["Python", "Apify", "Web scraping", "Contact enrichment"]}
-            status="PRODUCTION"
-            evidenceLabel="PRODUCTION"
-            repoUrl="https://github.com/cn2-dev/b2b-lead-prospector"
-            caseStudyUrl="/works/b2b-lead-prospector"
-            category="PRODUCT"
-          />
-          <ProductEntry
-            name="FORGE-STREAM"
-            tagline="High-Performance Data Ingestion & CSV Processing"
-            description="High-performance data ingestion and CSV processing infrastructure."
-            tech={["C", "Systems programming", "CSV parsing", "Data ingestion"]}
-            status="ACTIVE DEVELOPMENT"
-            evidenceLabel="ACTIVE DEVELOPMENT"
-            repoUrl="https://github.com/cn2-dev/forge-stream"
-            caseStudyUrl="/works/forge-stream"
-            category="PRODUCT"
-          />
-          <ProductEntry
-            name="ZERO-LATENCY-ENGINE"
-            tagline="High-Performance C Engine for CSV Processing"
-            description="High-performance C engine achieving 15x speedup over Python/Pandas using mmap and custom parsing for 20M+ row CSV files."
-            tech={["C11", "mmap", "Custom parsing", "CSV processing"]}
-            status="ACTIVE DEVELOPMENT"
-            evidenceLabel="ACTIVE DEVELOPMENT"
-            repoUrl="https://github.com/cn2-dev/Zero-Latency-Engine"
-            caseStudyUrl="/works/zero-latency-engine"
-            category="PRODUCT"
-          />
-          <ProductEntry
-            name="FORGE-CORE"
-            tagline="Lock-Free User-Space IPC Transport"
-            description="Lock-free user-space IPC transport fabric written in C11 utilizing POSIX shared memory (/dev/shm) and asymmetric core-pinning isolation maps."
-            tech={["C11", "POSIX shared memory", "IPC", "Core pinning"]}
-            status="ACTIVE DEVELOPMENT"
-            evidenceLabel="ACTIVE DEVELOPMENT"
-            repoUrl="https://github.com/cn2-dev/forge-core"
-            caseStudyUrl="/works/forge-core"
-            category="PRODUCT"
-          />
+          {products.map((item) => {
+            const liveLink = item.linksList.find((l) => l.type === "live");
+            const repoLink = item.linksList.find((l) => l.type === "github");
+            return (
+              <ProductEntry
+                key={item.id}
+                name={item.title}
+                tagline={item.categoryLabel}
+                description={item.summary}
+                tech={item.technologies}
+                status={item.status}
+                evidenceLabel={item.evidenceLabel}
+                repoUrl={item.github ?? repoLink?.href}
+                caseStudyUrl={`/works/${item.id}`}
+                liveUrl={liveLink?.href}
+                category="PRODUCT"
+              />
+            );
+          })}
         </section>
       </main>
     </>
   );
 }
-
