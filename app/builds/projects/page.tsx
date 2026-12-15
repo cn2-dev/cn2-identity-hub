@@ -4,6 +4,7 @@ import Reveal from "@/components/ui/reveal";
 import PageAtmosphere from "@/components/ui/page-atmosphere";
 import MarketDepth from "@/components/visuals/market-depth";
 import ProjectCard from "@/components/work/project-card";
+import { getAllWorks } from "@/data/works";
 
 export const metadata: Metadata = {
   title: "PROJECTS — BUILDS — Bukya Naresh / CN2.dev",
@@ -18,11 +19,82 @@ export const metadata: Metadata = {
   },
 };
 
+function ProjectCardEntry({
+  name,
+  tagline,
+  description,
+  tech,
+  status,
+  evidenceLabel,
+  repoUrl,
+  caseStudyUrl,
+  category = "PROJECT",
+}: {
+  name: string;
+  tagline: string;
+  description: string;
+  tech: string[];
+  status: string;
+  evidenceLabel: string;
+  repoUrl?: string;
+  caseStudyUrl?: string;
+  category?: string;
+}) {
+  return (
+    <article className="relative group border border-line bg-surface/30 rounded-xl p-6 md:p-8 transition-colors hover:border-signal/50 hover:bg-surface/50">
+      <header className="flex flex-wrap items-start justify-between gap-4 mb-4">
+        <div>
+          <span className="label-mono text-xs text-signal">{category}</span>
+          <h3 className="mt-1 display-condensed text-2xl md:text-3xl text-foreground">{name}</h3>
+          <p className="mt-2 text-lg text-muted">{tagline}</p>
+        </div>
+        <span className="label-mono text-xs text-faint whitespace-nowrap">{status}</span>
+      </header>
+      <p className="text-base leading-relaxed text-muted mb-6">{description}</p>
+      <div className="flex flex-wrap gap-2 mb-6">
+        {tech.map((t) => (
+          <span key={t} className="px-3 py-1 text-xs label-mono border border-line bg-background rounded">
+            {t}
+          </span>
+        ))}
+      </div>
+      <div className="flex flex-wrap items-center justify-between gap-4 pt-4 border-t border-line">
+        <span className="label-mono text-xs text-faint">{evidenceLabel}</span>
+        <div className="flex items-center gap-2">
+          {caseStudyUrl && (
+            <a
+              href={caseStudyUrl}
+              className="corner-ticks group inline-flex items-center gap-2 text-sm label-mono text-muted transition-colors hover:text-signal"
+            >
+              <span>CASE STUDY</span>
+              <span aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-1">→</span>
+            </a>
+          )}
+          {repoUrl && (
+            <a
+              href={repoUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="corner-ticks group inline-flex items-center gap-2 text-sm label-mono text-signal transition-colors hover:text-white"
+            >
+              <span>VIEW REPOSITORY</span>
+              <span aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-1">→</span>
+            </a>
+          )}
+        </div>
+      </div>
+    </article>
+  );
+}
+
 export default function ProjectsPage() {
+  const allWorks = getAllWorks();
+  const projects = allWorks.filter((w) => w.workCategory === "projects");
+
   return (
     <>
       <header className="relative overflow-hidden border-b border-line">
-        <div className="grid-field absolute inset-0" aria-hidden="true" />
+        <div className="grid-field absolute inset-0" />
         <PageAtmosphere variant="schematic" />
         <MarketDepth />
         <div className="relative mx-auto max-w-[1440px] px-5 pb-16 pt-32 sm:px-8 md:pb-24 md:pt-40">
@@ -54,54 +126,24 @@ export default function ProjectsPage() {
               PROJECTS
             </h2>
             <p className="mt-2 label-mono text-xs text-faint">
-              4 PROJECTS · VERIFIED ENGINEERING
+              {projects.length} PROJECTS · VERIFIED ENGINEERING
             </p>
           </header>
 
-          <ProjectCard
-            name="BUSTUB"
-            tagline="Relational database engine — CMU 15-445/645 compliant"
-            description="Full-featured relational database engine implementing buffer pool manager, B+ tree indexes, hash indexes, query executor (seq scan, index scan, nested loop join, hash join), optimizer, transaction manager with 2PL, lock manager, log manager with WAL, and recovery. 56/56 test suites passing. AddressSanitizer and UndefinedBehaviorSanitizer clean."
-            tech={["C++20", "CMake", "GoogleTest", "SQLLogicTest", "ASan/UBSan", "POSIX Threads"]}
-            status="100% VERIFIED · 56/56 SUITES"
-            evidenceLabel="TEST SUITE · DETERMINISM"
-            repoUrl="https://github.com/cn2-dev/bustub-engine"
-            caseStudyUrl="/works/bustub"
-            category="PROJECT"
-          />
-          <ProjectCard
-            name="STRATLAB"
-            tagline="Infrastructure strategy backtesting & analytics platform"
-            description="Harvard CS50x Final Capstone with Honors. End-to-end infrastructure research platform: data ingestion, factor library, portfolio construction, risk analytics, backtesting engine with realistic transaction costs, and interactive visualizations. Deployed with automated CI/CD and monitoring."
-            tech={["Python", "FastAPI", "PostgreSQL", "NumPy/Pandas", "React", "TypeScript", "Docker"]}
-            status="HARVARD ONLINE VERIFIED · CAPSTONE"
-            evidenceLabel="CAPSTONE · DEPLOYED"
-            repoUrl="https://github.com/cn2-dev/stratlab"
-            caseStudyUrl="/works/stratlab"
-            category="PROJECT"
-          />
-          <ProjectCard
-            name="HARVARD CS50 AI"
-            tagline="Twelve Applied Artificial Intelligence Projects"
-            description="Applied artificial intelligence engineering spanning search algorithms, knowledge representation, probabilistic reasoning, optimization, machine learning, reinforcement learning, neural networks, and natural language processing. Twelve verified projects with certificate from CS50, Harvard University."
-            tech={["Python", "Search Algorithms", "Knowledge Representation", "Probabilistic Reasoning", "Optimization", "Machine Learning", "Reinforcement Learning", "Neural Networks", "NLP", "Computer Vision"]}
-            status="CS50 · VERIFIED · 12/12 PROJECTS"
-            evidenceLabel="HARVARD CS50AI · CERTIFICATE VERIFIED"
-            repoUrl="https://github.com/cn2-dev/harvard-cs50-ai"
-            caseStudyUrl="/works/cs50-ai"
-            category="PROJECT"
-          />
-          <ProjectCard
-            name="CONTEXT ENGINEERING LABS"
-            tagline="Six agent systems — skills, MCP, plugins, orchestration, observability, sandboxing"
-            description="One public MIT-licensed repository containing six implementations of the agent stack, built while studying the Hugging Face Context Engineering Course: a portable Agent Skill that validates datasets before training, an MCP server exposing five analysis tools over JSON-RPC 2.0 on stdio, a cross-agent plugin bundle with three host manifests, a four-role multi-agent code-quality pipeline, a lifecycle dashboard that normalises agent events, and a standard-library execution harness with path confinement, command allowlisting, write gating and SSRF preflight. The 72-case suite was re-run from a fresh clone and passes in 28.38s. No certificate is claimed and nothing is deployed."
-            tech={["Python 3.12", "Model Context Protocol", "Agent Skills", "FastAPI", "Gradio", "JavaScript ESM", "pytest"]}
-            status="72 / 72 TESTS REPRODUCED"
-            evidenceLabel="TEST SUITE RE-RUN LOCALLY · ONE REPOSITORY · NO CERTIFICATE CLAIMED"
-            repoUrl="https://github.com/cn2-dev/context-engineering-labs"
-            caseStudyUrl="/works/context-engineering-labs"
-            category="PROJECT"
-          />
+          {projects.map((item) => (
+            <ProjectCardEntry
+              key={item.id}
+              name={item.title}
+              tagline={item.categoryLabel}
+              description={item.summary}
+              tech={item.technologies}
+              status={item.status}
+              evidenceLabel={item.evidenceLabel}
+              repoUrl={item.github}
+              caseStudyUrl={`/works/${item.id}`}
+              category="PROJECT"
+            />
+          ))}
         </section>
       </main>
     </>

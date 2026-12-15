@@ -3,7 +3,7 @@ import KineticText from "@/components/ui/kinetic-text";
 import Reveal from "@/components/ui/reveal";
 import PageAtmosphere from "@/components/ui/page-atmosphere";
 import MarketDepth from "@/components/visuals/market-depth";
-import PersonalBuildCard from "@/components/work/personal-build-card";
+import { getAllWorks } from "@/data/works";
 
 export const metadata: Metadata = {
   title: "PERSONAL BUILDS — BUILDS — Bukya Naresh / CN2.dev",
@@ -18,11 +18,93 @@ export const metadata: Metadata = {
   },
 };
 
+function PersonalBuildCardEntry({
+  name,
+  tagline,
+  description,
+  tech,
+  status,
+  evidenceLabel,
+  repoUrl,
+  caseStudyUrl,
+  liveUrl,
+}: {
+  name: string;
+  tagline: string;
+  description: string;
+  tech: string[];
+  status: string;
+  evidenceLabel: string;
+  repoUrl?: string;
+  caseStudyUrl?: string;
+  liveUrl?: string;
+}) {
+  return (
+    <article className="relative group border border-line bg-surface/30 rounded-xl p-6 md:p-8 transition-colors hover:border-signal/50 hover:bg-surface/50">
+      <header className="flex flex-wrap items-start justify-between gap-4 mb-4">
+        <div>
+          <span className="label-mono text-xs text-signal">INDEPENDENT BUILD</span>
+          <h3 className="mt-1 display-condensed text-2xl md:text-3xl text-foreground">{name}</h3>
+          <p className="mt-2 text-lg text-muted">{tagline}</p>
+        </div>
+        <span className="label-mono text-xs text-faint whitespace-nowrap">{status}</span>
+      </header>
+      <p className="text-base leading-relaxed text-muted mb-6">{description}</p>
+      <div className="flex flex-wrap gap-2 mb-6">
+        {tech.map((t) => (
+          <span key={t} className="px-3 py-1 text-xs label-mono border border-line bg-background rounded">
+            {t}
+          </span>
+        ))}
+      </div>
+      <div className="flex flex-wrap items-center justify-between gap-4 pt-4 border-t border-line">
+        <span className="label-mono text-xs text-faint">{evidenceLabel}</span>
+        <div className="flex items-center gap-2">
+          {liveUrl && (
+            <a
+              href={liveUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="corner-ticks group inline-flex items-center gap-2 text-sm label-mono text-muted transition-colors hover:text-signal"
+            >
+              <span>LIVE SITE</span>
+              <span aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-1">→</span>
+            </a>
+          )}
+          {caseStudyUrl && (
+            <a
+              href={caseStudyUrl}
+              className="corner-ticks group inline-flex items-center gap-2 text-sm label-mono text-muted transition-colors hover:text-signal"
+            >
+              <span>CASE STUDY</span>
+              <span aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-1">→</span>
+            </a>
+          )}
+          {repoUrl && (
+            <a
+              href={repoUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="corner-ticks group inline-flex items-center gap-2 text-sm label-mono text-signal transition-colors hover:text-white"
+            >
+              <span>VIEW REPOSITORY</span>
+              <span aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-1">→</span>
+            </a>
+          )}
+        </div>
+      </div>
+    </article>
+  );
+}
+
 export default function PersonalPage() {
+  const allWorks = getAllWorks();
+  const personal = allWorks.filter((w) => w.workCategory === "personal");
+
   return (
     <>
       <header className="relative overflow-hidden border-b border-line">
-        <div className="grid-field absolute inset-0" aria-hidden="true" />
+        <div className="grid-field absolute inset-0" />
         <PageAtmosphere variant="schematic" />
         <MarketDepth />
         <div className="relative mx-auto max-w-[1440px] px-5 pb-16 pt-32 sm:px-8 md:pb-24 md:pt-40">
@@ -55,32 +137,27 @@ export default function PersonalPage() {
               PERSONAL BUILDS
             </h2>
             <p className="mt-2 label-mono text-xs text-faint">
-              2 BUILDS · ACTIVE DEVELOPMENT
+              {personal.length} BUILDS · ACTIVE DEVELOPMENT
             </p>
           </header>
 
-          <PersonalBuildCard
-            name="CN2 IDENTITY HUB"
-            tagline="Professional portfolio & engineering evidence platform"
-            description="This website — a production-grade Next.js 16 portfolio with cinematic 3D visualizations, 95+ static routes, automated QA (301/301 assertions), design token system, and verifiable project evidence. Deployed on Vercel with automated CI/CD."
-            tech={["Next.js 16", "React 19", "TypeScript 5", "Tailwind CSS 4", "Canvas/WebGL", "Vercel"]}
-            status="PRODUCTION · LIVE SITE"
-            evidenceLabel="LIVE SITE · QA 301/301"
-            repoUrl="https://github.com/cn2-dev/cn2-identity-hub"
-            caseStudyUrl="/works/cn2-identity-hub"
-            liveUrl="https://cn2.is-a.dev"
-          />
-          <PersonalBuildCard
-            name="OPEN-VERSE"
-            tagline="Personal AI assistant workspace & agent framework"
-            description="Local-first AI assistant with agent orchestration, tool calling, memory management, and workspace integration. Built for personal productivity and as a testbed for agent architectures. Active development with modular plugin system."
-            tech={["TypeScript", "Node.js", "LLM Integration", "Plugin Architecture", "Local-First"]}
-            status="ACTIVE DEVELOPMENT"
-            evidenceLabel="ACTIVE DEVELOPMENT"
-            repoUrl="https://open-verse.go-live.me/"
-            caseStudyUrl="/works/open-verse"
-            liveUrl="https://open-verse.go-live.me/"
-          />
+          {personal.map((item) => {
+            const liveLink = item.linksList.find((l) => l.type === "live");
+            return (
+              <PersonalBuildCardEntry
+                key={item.id}
+                name={item.title}
+                tagline={item.categoryLabel}
+                description={item.summary}
+                tech={item.technologies}
+                status={item.status}
+                evidenceLabel={item.evidenceLabel}
+                repoUrl={item.github}
+                caseStudyUrl={`/works/${item.id}`}
+                liveUrl={liveLink?.href}
+              />
+            );
+          })}
         </section>
       </main>
     </>
