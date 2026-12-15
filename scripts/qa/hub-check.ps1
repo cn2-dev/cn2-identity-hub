@@ -11,7 +11,7 @@ Check "hero: CN2.DEV UNIVERSE h1" ($html -match '<h1 class="display mt-3[^"]*">C
 Check "hero: tagline" ($html.Contains('One identity. Multiple disciplines. A world of things to build.'))
 Check "hero: description" ($html.Contains('A digital environment for quantitative research, software engineering, intelligent automation'))
 Check "hero: CTA to #destinations" ($html -match 'href="#destinations">EXPLORE THE UNIVERSE')
-Check "hero: descriptor present" ($html.Contains('QUANTITATIVE DEVELOPER'))
+Check "hero: descriptor present" ($html.Contains('INFRASTRUCTURE INNOVATION ARCHITECT'))
 Check "main#destinations exists" ($html -match '<main id="destinations" aria-label="The CN2\.DEV universe">')
 Check "portal canvas mounted" ($html.Contains('pointer-events-none absolute inset-0 h-full w-full'))
 Check "portal overlay structure" ($html.Contains('<circle cx="70" cy="70" r="4" fill="none"'))
@@ -26,8 +26,7 @@ Check "8 rendered action buttons" ($btns.Count -eq 8)
 # (ff04489); /lab and /opportunities relabelled in the same pass.
 $want = @{
   "/builds"="ENTER BUILDS"; "/credentials"="EXPLORE CREDENTIALS"; "/services"="EXPLORE SERVICES";
-  "/lab"="ENTER LABORATORY"; "/research"="ENTER RESEARCH &amp; JOURNAL"; "/opportunities"="EXPLORE COLLABORATION";
-  "/about"="GET TO KNOW ME"; "/contact"="GET IN TOUCH"
+  "/opportunities"="EXPLORE OPEN TO"; "/about"="GET TO KNOW ME"; "/contact"="GET IN TOUCH"
 }
 $got = @{}; foreach ($m in $btns) { $got[$m.Groups[1].Value] = $m.Groups[2].Value }
 foreach ($k in $want.Keys) { Check "button $k => $($want[$k])" (($got[$k] -eq $want[$k])) }
@@ -36,8 +35,8 @@ foreach ($k in $want.Keys) { Check "button $k => $($want[$k])" (($got[$k] -eq $w
 # id= precedes aria-labelledby= in the rendered markup, so the match must
 # tolerate attributes in between.
 $regions = [regex]::Matches($html, '<section[^>]*aria-labelledby="dest-(\d\d)"')
-Check "8 regions dest-01..08" (($regions | ForEach-Object { $_.Groups[1].Value } | Select-Object -Unique).Count -eq 8)
-foreach ($t in @('BUILDS','EDUCATION &amp; CREDENTIALS','SERVICES','LABORATORY','RESEARCH &amp; JOURNAL','CAREERS &amp; COLLABORATION','ABOUT','CONTACT')) {
+Check "6 regions dest-01..06" (($regions | ForEach-Object { $_.Groups[1].Value } | Select-Object -Unique).Count -eq 6)
+foreach ($t in @('BUILDS','EDUCATION &amp; CREDENTIALS','SERVICES','OPEN TO','ABOUT','CONTACT')) {
   Check "title contains $t" ($html.Contains(">$t<"))
 }
 
@@ -56,12 +55,12 @@ Check "bottom-left back on hub" ($html.Contains('Go back to the previous page'))
 
 # ---- eyebrow: route label, no numbering ----
 Check "eyebrow: works caption" ($html -match 'PLATFORMS &amp; SYSTEMS|PLATFORMS & SYSTEMS')
-Check "no 'NN OF' eyebrow" (-not ($html -match 'OF 0?8')) 
-Check "8 route eyebrows" (([regex]::Matches($html, '<p class="label-mono text-signal">')).Count -ge 8)
+Check "no 'NN OF' eyebrow" (-not ($html -match 'OF 0?6')) 
+Check "6 route eyebrows" (([regex]::Matches($html, '<p class="label-mono text-signal">')).Count -ge 6)
 
 # ---- scroll cue + recede ----
-Check "scroll cue x8" (([regex]::Matches($html, '<span class="dest-cue"></span>')).Count -eq 8)
-Check "recede wrapper x8" (([regex]::Matches($html, '<div class="dest-recede">')).Count -eq 8)
+Check "scroll cue x6" (([regex]::Matches($html, '<span class="dest-cue"></span>')).Count -eq 6)
+Check "recede wrapper x6" (([regex]::Matches($html, '<div class="dest-recede">')).Count -eq 6)
 
 # ---- captions: no illustrative clutter ----
 Check "no illustrative captions" (-not $html.Contains('ILLUSTRATIVE'))
