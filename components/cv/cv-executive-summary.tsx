@@ -8,7 +8,7 @@ import { CvChapterSection } from "@/components/cv/cv-layout";
  */
 
 const summary =
-  "As an Infrastructure Innovation Architect, I build software systems, financial infrastructure and AI-assisted tools across infrastructure innovation, software engineering, data infrastructure and artificial intelligence. The work is grounded in systems engineering and documented with inspectable artifacts — working repositories, test suites, research entries and certificates with verification links.";
+  "As an AI-Native Systems Architect, I build software systems, financial infrastructure and AI-assisted tools across infrastructure innovation, software engineering, data infrastructure and artificial intelligence. The work is grounded in systems engineering and documented with inspectable artifacts — working repositories, test suites, research entries and certificates with verification links.";
 
 const principles = [
   "I build systems where correctness precedes performance — every result carries explicit provenance labels, never presented as live trading returns.",
@@ -17,7 +17,7 @@ const principles = [
 ];
 
 const facts = [
-  { value: "CN2", label: "professional identity — Infrastructure Innovation Architect" },
+  { value: "CN2", label: "professional identity — AI-Native Systems Architect" },
   { value: "8", label: "verified systems" },
   { value: "10", label: "certificates issued" },
   { value: "7", label: "documented research investigations" },

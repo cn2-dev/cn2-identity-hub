@@ -34,14 +34,14 @@ export function CvHero() {
       className="cv-hero-scene"
       number="00"
       title="Bukya Naresh"
-      kicker="Infrastructure Innovation Architect"
+      kicker="AI-Native Systems Architect"
       lead="Systems engineering, financial technology, data engineering and AI — one connected technical practice."
       tone="signal"
       visual={
         <div className="cv-portrait-frame">
           <Image
             src="/cv/portrait.png"
-            alt="Bukya Naresh, Infrastructure Innovation Architect"
+            alt="Bukya Naresh, AI-Native Systems Architect"
             fill
             sizes="(max-width: 1024px) 90vw, 45vw"
             className="cv-portrait-img"
@@ -93,7 +93,7 @@ export function CvHero() {
 
         <Reveal delay={80}>
           <p className="cv-statement">
-            Independent Infrastructure Innovation Architect building software, financial
+            Independent AI-Native Systems Architect building software, financial
             infrastructure and AI-assisted systems. The work is documented with
             inspectable artifacts and verification links.
           </p>

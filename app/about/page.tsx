@@ -14,7 +14,7 @@ import { site } from "@/data/site";
 export const metadata: Metadata = {
   title: "About — CN2.DEV",
   description:
-    "Bukya Naresh — Infrastructure Innovation Architect. Professional identity: systems engineering, financial technology, AI engineering. Who I am, how I think, how I work, how I use AI, my capabilities, vision, and principles.",
+    "Bukya Naresh — AI-Native Systems Architect. Professional identity: systems engineering, financial technology, AI engineering. Who I am, how I think, how I work, how I use AI, my capabilities, vision, and principles.",
   alternates: { canonical: "/about" },
   openGraph: {
     title: "About — Bukya Naresh / CN2.DEV",
@@ -151,14 +151,16 @@ export default function AboutPage() {
               </Reveal>
               <Reveal delay={140}>
                 <p className="mt-8 max-w-[26rem] text-sm leading-relaxed text-white/75">
-                  I am Bukya Naresh — an Infrastructure Innovation Architect who engineers
-                  software, financial infrastructure, and AI-powered systems.
+                  I am Bukya Naresh — an AI-Native Systems Architect who engineers
+                  AI-native systems spanning autonomous agents, full-stack platforms,
+                  financial infrastructure, quantitative engines, and high-performance
+                  compute.
                 </p>
                 <p className="mt-4 max-w-[26rem] text-sm leading-relaxed text-white/60">
-                  My work sits at the convergence of infrastructure finance,
-                  software engineering, data infrastructure, and artificial
-                  intelligence. I design, build, and validate systems that
-                  solve real problems — with evidence, not narrative.
+                  My work sits at the convergence of AI & intelligent systems,
+                  software & digital products, computational & financial systems,
+                  and enterprise & industrial infrastructure. I design, build, and
+                  validate complete systems — with evidence, not narrative.
                 </p>
               </Reveal>
               <Reveal delay={220}>
@@ -185,8 +187,8 @@ export default function AboutPage() {
           <div className="mx-auto max-w-[1440px] px-5 py-20 sm:px-8 md:py-28">
             <ChapterHead
               eyebrow="WHAT WE DO"
-              lines={["INFRASTRUCTURE INNOVATION ARCHITECTURE"]}
-              support="We identify problems. We innovate solutions. We engineer systems. We build infrastructure. We create enterprises. We invest in the future."
+              lines={["AI-NATIVE SYSTEMS ARCHITECTURE"]}
+              support="Architecting and building end-to-end AI-native systems — spanning autonomous agents, full-stack platforms, financial infrastructure, quantitative engines, and high-performance compute."
             />
           </div>
         </section>
@@ -198,26 +200,26 @@ export default function AboutPage() {
           <div className="mx-auto max-w-[1440px] px-5 py-20 sm:px-8 md:py-28">
             <ChapterHead
               eyebrow="WHO I AM"
-              lines={["SYSTEMS ENGINEERING · INFRASTRUCTURE INNOVATION · DATA SYSTEMS · AI INTEGRATION"]}
+              lines={["AI & INTELLIGENT SYSTEMS · SOFTWARE & DIGITAL PRODUCTS · COMPUTATIONAL & FINANCIAL SYSTEMS · ENTERPRISE & INDUSTRIAL SYSTEMS"]}
               support="My disciplines connect through systems thinking. Systems intelligence, structural reasoning, software, data, and intelligent automation — I build the bridges between them so complex ideas become useful, measurable, and increasingly automated systems."
             />
             <div className="mt-16 grid gap-3 md:grid-cols-2 lg:grid-cols-4">
               {[
                 {
-                  label: "SYSTEMS ENGINEERING",
-                  desc: "Building complex systems where correctness precedes performance — every result carries explicit provenance.",
+                  label: "AI & INTELLIGENT SYSTEMS",
+                  desc: "Autonomous AI agents, multi-agent orchestrators, tool-using workflows, RAG/knowledge pipelines, and intelligent automation.",
                 },
                 {
-                  label: "INFRASTRUCTURE INNOVATION",
-                  desc: "Turning infrastructure ideas into functioning systems through programming, design, testing, and deployment.",
+                  label: "SOFTWARE & DIGITAL PRODUCTS",
+                  desc: "Full-stack web applications, SaaS platforms, websites, mobile/desktop apps, REST/WebSocket APIs, SDKs, and developer tools.",
                 },
                 {
-                  label: "DATA SYSTEMS",
-                  desc: "Reliable processes for collecting, validating, processing, and analyzing information.",
+                  label: "COMPUTATIONAL & FINANCIAL SYSTEMS",
+                  desc: "Double-entry ledger engines, accounting/financial reconciliation, quantitative research & backtesting engines, high-performance/low-latency compute.",
                 },
                 {
-                  label: "AI INTEGRATION",
-                  desc: "AI-assisted workflows and agent infrastructure with human direction and verification.",
+                  label: "ENTERPRISE & INDUSTRIAL SYSTEMS",
+                  desc: "Business workflow automation, ERP/logistics tracking, data extraction pipelines, and integrated operational dashboards.",
                 },
               ].map((d) => (
                 <div key={d.label} className="border border-line bg-surface p-6 md:p-8 transition-colors hover:border-signal/50 group">

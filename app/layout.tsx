@@ -86,7 +86,7 @@ const jsonLd = {
             "@id": `${site.url}/#person`,
             name: "Bukya Naresh",
             url: site.url,
-            jobTitle: "Infrastructure Innovation Architect",
+            jobTitle: "AI-Native Systems Architect",
             sameAs: [site.links.github, site.links.linkedin],
         },
         {

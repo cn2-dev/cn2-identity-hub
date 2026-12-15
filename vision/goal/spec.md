@@ -237,7 +237,7 @@ The site targets WCAG 2.1 AA compliance:
 
 ## Contact
 
-**Bukya Naresh** — Infrastructure Innovation Architect  
+**Bukya Naresh** — AI-Native Systems Architect  
 Email: bukyanaresh2003@gmail.com  
 GitHub: https://github.com/cn2-dev  
 LinkedIn: https://www.linkedin.com/in/bukya-cn2-dev  
@@ -247,5 +247,5 @@ CV: https://cn2.is-a.dev/cv
 
 ---
 
-**CN2.DEV — Infrastructure Innovation Architect. Every claim backed by real artifacts.**
+**CN2.DEV — AI-Native Systems Architect. Every claim backed by real artifacts.**
 

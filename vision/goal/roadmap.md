@@ -126,7 +126,7 @@ Before writing code for any page, component, or subsystem in this roadmap, follo
 
 ## Contact
 
-**Bukya Naresh** — CN2 (Infrastructure Innovation Architect · Systems & AI Engineering)  
+**Bukya Naresh** — CN2 (AI-Native Systems Architect · Systems & AI Engineering)  
 Email: bukyanaresh2003@gmail.com  
 GitHub: https://github.com/cn2-dev  
 LinkedIn: https://www.linkedin.com/in/bukya-cn2-dev  

@@ -52,11 +52,11 @@ CN2.DEV does not reinvent existing engineering solutions from imagination. Befor
 
 ## Professional Identity
 
-**Bukya Naresh — Infrastructure Innovation Architect**
+**Bukya Naresh — AI-Native Systems Architect**
 
 A systems engineer who engineers software, financial infrastructure, and AI-powered systems. Every capability is demonstrated with inspectable artifacts. Every metric carries provenance. Every claim is checkable.
 
-**Professional Identity:** CN2 — Infrastructure Innovation Architect
+**Professional Identity:** CN2 — AI-Native Systems Architect
 
 **Domains:**
 1. Quantitative Development — deterministic backtesting, risk controls, point-in-time data
@@ -111,4 +111,4 @@ See [`vision/goal/specs/`](./specs/README.md).
 
 ---
 
-**CN2.DEV — Infrastructure Innovation Architect. Every claim backed by real artifacts.**
+**CN2.DEV — AI-Native Systems Architect. Every claim backed by real artifacts.**

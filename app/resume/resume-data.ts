@@ -40,7 +40,7 @@ export interface PracticeItem {
 export const UNIVERSAL_RESUME = {
   identity: {
     name: "Bukya Naresh",
-    brand: "CN2 — Infrastructure Innovation Architect",
+    brand: "CN2 — AI-Native Systems Architect",
     direction: "Systems Engineering · Financial Technology · AI Engineering",
     location: "India",
   },

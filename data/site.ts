@@ -5,10 +5,10 @@ export const site = {
   identity: "BUKYA NARESH",
   /** System tag used in technical chrome. */
   system: "CN2",
-  descriptor: "INFRASTRUCTURE INNOVATION ARCHITECT",
-  subtitle: "AI · AUTONOMOUS · SYSTEMS · INFRASTRUCTURE",
+  descriptor: "AI-NATIVE SYSTEMS ARCHITECT",
+  subtitle: "AI · AUTONOMOUS SYSTEMS · FULL-STACK · FINANCIAL & COMPUTE",
   description:
-    "CN2.dev — the digital headquarters of CN2.DEV. Infrastructure innovation through research, markets, data and engineering: deterministic systems for understanding infrastructure.",
+    "CN2.dev — the digital headquarters of CN2.DEV. Architecting and building end-to-end AI-native systems—spanning autonomous agents, full-stack platforms, financial infrastructure, quantitative engines, and high-performance compute.",
   status: "OPEN TO SELECTED WORK · SYSTEMS · COLLABORATION",
   url: "https://cn2-identity-hub.vercel.app",
   email: "bukyanaresh2003@gmail.com",

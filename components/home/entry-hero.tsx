@@ -43,7 +43,7 @@ export default function EntryHero() {
       className="relative min-h-screen w-full overflow-hidden bg-background text-foreground transition-colors duration-500"
       style={{ minHeight: "100dvh", maxHeight: "100dvh" }}
       role="region"
-      aria-label="CN2.DEV infrastructure innovation architect gateway"
+      aria-label="CN2.DEV AI-Native Systems Architect gateway"
     >
       {/* ---- 1. Live 3D Mathematical Quantitative Universe (Canvas/WebGL) ---- */}
       <QuantitativeUniverse />
@@ -84,20 +84,20 @@ export default function EntryHero() {
             <div className="h-[1px] w-24 sm:w-36 bg-gradient-to-r from-foreground/35 to-transparent" />
           </div>
 
-          {/* Core Title: INFRASTRUCTURE INNOVATION ARCHITECT */}
+          {/* Core Title: AI-NATIVE SYSTEMS ARCHITECT */}
           <h2 className="text-foreground font-sans font-extrabold text-xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl tracking-[0.12em] uppercase select-none drop-shadow-[0_2px_12px_rgba(0,0,0,0.4)]">
-            INFRASTRUCTURE INNOVATION ARCHITECT
+            AI-NATIVE SYSTEMS ARCHITECT
           </h2>
 
           {/* Subtitle / Focus Areas */}
           <p className="mt-3 sm:mt-4 text-xs sm:text-sm md:text-base font-mono tracking-widest uppercase text-muted flex flex-wrap items-center gap-2 select-none">
             <span>AI</span>
             <span className="text-[#ff2a1f] font-bold">·</span>
-            <span>AUTONOMOUS</span>
+            <span>AUTONOMOUS SYSTEMS</span>
             <span className="text-[#ff2a1f] font-bold">·</span>
-            <span>SYSTEMS</span>
+            <span>FULL-STACK</span>
             <span className="text-[#ff2a1f] font-bold">·</span>
-            <span>INFRASTRUCTURE</span>
+            <span>FINANCIAL &amp; COMPUTE</span>
           </p>
         </div>
 
