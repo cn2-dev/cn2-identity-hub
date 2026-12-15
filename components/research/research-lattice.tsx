@@ -26,7 +26,7 @@ const PULSE_ROWS = [1, 3];
 const PULSE_COL = 4;
 
 export default function ResearchLattice({ className = "" }: { className?: string }) {
-  const nodes = [];
+  const nodes: any[] = [];
   for (let r = 0; r < ROWS; r++) {
     for (let c = 0; c < COLS; c++) {
       const live = isActive(c, r);
