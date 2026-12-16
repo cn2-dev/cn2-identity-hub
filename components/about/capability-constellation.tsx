@@ -6,7 +6,7 @@ import { useState } from "react";
 import { capabilities } from "@/data/about";
 import type { CapStatus } from "@/data/about";
 
-/* Capability map: QUANTITATIVE DEVELOPER at the center, seven
+/* Capability map: AI-NATIVE SYSTEMS ARCHITECT at the center, seven
    disciplines in a staggered constellation. Selecting a node reveals
    what the capability means, the problems it addresses, its honest
    status, and links to real supporting work. */
@@ -63,9 +63,9 @@ export default function CapabilityConstellation() {
             aria-hidden="true"
           >
             <span className="label-mono text-[10px] leading-relaxed text-foreground">
-              QUANTITATIVE
+              AI-NATIVE
               <br />
-              DEVELOPER
+              SYSTEMS ARCHITECT
             </span>
           </div>
 

@@ -7,10 +7,10 @@ import React, { useEffect, useRef } from "react";
  *
  * Replaces the photographic about-cosmos.png image with a real-time, interactive,
  * mathematically grounded systems visualization:
- * - Interconnected systems nodes rendered as volumetric glowing orbs
- *   (reference look — crimson decision core, ember satellites).
+ * - Interconnected systems nodes (Deterministic Order Flow, Statistical Inference,
+ *   High-Throughput Replay, Risk Constraints).
  * - Animated trajectory pulses and flowing vectors.
- * - Warm ambient aura, drifting spark field and responsive camera parallax.
+ * - Deep coordinate grid perspective and responsive camera parallax.
  * - Full prefers-reduced-motion support.
  */
 export default function SystemsUniverse() {
@@ -54,7 +54,7 @@ export default function SystemsUniverse() {
       to: number;
       progress: number;
       speed: number;
-      color: "signal" | "warm";
+      color: "signal" | "cyan";
     }
 
     const edges = [
@@ -67,7 +67,7 @@ export default function SystemsUniverse() {
       to,
       progress: Math.random(),
       speed: 0.0035 + Math.random() * 0.004,
-      color: i % 3 === 0 ? "signal" : "warm",
+      color: i % 3 === 0 ? "signal" : "cyan",
     }));
 
     // Particle field
@@ -175,23 +175,23 @@ export default function SystemsUniverse() {
       const cy = height * 0.48;
 
       const isDark = typeof document !== 'undefined' && document.documentElement.classList.contains('dark');
-      // Warm radial background aura (reference look)
+      // Radial background aura
       const grad = ctx.createRadialGradient(cx, cy, 20, cx, cy, Math.max(width, height) * 0.5);
       if (isDark) {
-        grad.addColorStop(0, "rgba(255, 74, 40, 0.14)");
-        grad.addColorStop(0.35, "rgba(255, 122, 48, 0.07)");
-        grad.addColorStop(0.7, "rgba(242, 68, 111, 0.025)");
+        grad.addColorStop(0, "rgba(0, 240, 255, 0.12)");
+        grad.addColorStop(0.35, "rgba(14, 116, 244, 0.07)");
+        grad.addColorStop(0.7, "rgba(255, 48, 48, 0.02)");
         grad.addColorStop(1, "rgba(3, 4, 8, 0)");
       } else {
-        grad.addColorStop(0, "rgba(255, 96, 50, 0.11)");
-        grad.addColorStop(0.35, "rgba(255, 146, 74, 0.06)");
-        grad.addColorStop(0.7, "rgba(226, 58, 34, 0.02)");
-        grad.addColorStop(1, "rgba(244, 239, 227, 0)");
+        grad.addColorStop(0, "rgba(11, 87, 208, 0.09)");
+        grad.addColorStop(0.35, "rgba(8, 145, 178, 0.05)");
+        grad.addColorStop(0.7, "rgba(200, 36, 24, 0.02)");
+        grad.addColorStop(1, "rgba(238, 242, 249, 0)");
       }
       ctx.fillStyle = grad;
       ctx.fillRect(0, 0, width, height);
 
-      // Ambient spark drift (warm motes)
+      // Ambient particle drift
       for (const p of particles) {
         if (!reducedMotion) {
           p.y += p.vy;
@@ -199,7 +199,7 @@ export default function SystemsUniverse() {
         }
         const pr = project(p.x, p.y, p.z, cx, cy);
         if (pr) {
-          ctx.fillStyle = `rgba(255, 166, 106, ${(p.alpha * pr.scale).toFixed(3)})`;
+          ctx.fillStyle = `rgba(0, 240, 255, ${(p.alpha * pr.scale).toFixed(3)})`;
           ctx.beginPath();
           ctx.arc(pr.px, pr.py, p.size * pr.scale, 0, Math.PI * 2);
           ctx.fill();
@@ -219,7 +219,7 @@ export default function SystemsUniverse() {
         ctx.beginPath();
         ctx.moveTo(p1.px, p1.py);
         ctx.lineTo(p2.px, p2.py);
-        ctx.strokeStyle = isCenterConnected ? "rgba(255, 122, 48, 0.30)" : "rgba(255, 154, 92, 0.15)";
+        ctx.strokeStyle = isCenterConnected ? "rgba(0, 240, 255, 0.28)" : "rgba(56, 189, 248, 0.14)";
         ctx.lineWidth = isCenterConnected ? 1.4 : 0.8;
         ctx.stroke();
       }
@@ -238,72 +238,49 @@ export default function SystemsUniverse() {
         const px = p1.px + (p2.px - p1.px) * pulse.progress;
         const py = p1.py + (p2.py - p1.py) * pulse.progress;
 
-        const color = pulse.color === "signal" ? "rgba(255, 48, 48, 0.9)" : "rgba(255, 176, 102, 0.9)";
+        const color = pulse.color === "signal" ? "rgba(255, 48, 48, 0.9)" : "rgba(0, 240, 255, 0.9)";
         ctx.fillStyle = color;
         ctx.beginPath();
         ctx.arc(px, py, 2.5, 0, Math.PI * 2);
         ctx.fill();
       }
 
-      // Draw Nodes & Labels — volumetric glowing orbs (reference look)
+      // Draw Nodes & Labels
       for (let i = 0; i < nodes.length; i++) {
         const n = nodes[i];
         const pr = projectedNodes[i];
         if (!pr) continue;
 
         const isPrimary = n.isPrimary;
-        const rad = isPrimary ? 17 : 10;
-        const [hi, mid, base, edge] = isPrimary
-          ? ["#ffe9dd", "#ff8a5c", "#ff3a1f", "#4e0a05"]
-          : ["#fff0dc", "#ffb066", "#ff7a30", "#5c2108"];
+        const radius = isPrimary ? 7 : 4.5;
 
-        // outer bloom
-        ctx.globalCompositeOperation = "lighter";
-        const bloom = ctx.createRadialGradient(pr.px, pr.py, rad * 0.5, pr.px, pr.py, rad * 3);
-        bloom.addColorStop(0, isPrimary ? "rgba(255,58,31,0.45)" : "rgba(255,122,48,0.4)");
-        bloom.addColorStop(1, "rgba(255,58,31,0)");
-        ctx.fillStyle = bloom;
+        // Node Glow Ring
+        ctx.fillStyle = isPrimary ? "rgba(255, 48, 48, 0.22)" : "rgba(0, 240, 255, 0.18)";
         ctx.beginPath();
-        ctx.arc(pr.px, pr.py, rad * 3, 0, Math.PI * 2);
-        ctx.fill();
-        ctx.globalCompositeOperation = "source-over";
-
-        // shaded body: offset specular highlight → terminator edge
-        const body = ctx.createRadialGradient(
-          pr.px - rad * 0.34,
-          pr.py - rad * 0.38,
-          rad * 0.05,
-          pr.px,
-          pr.py,
-          rad
-        );
-        body.addColorStop(0, hi);
-        body.addColorStop(0.18, mid);
-        body.addColorStop(0.58, base);
-        body.addColorStop(1, edge);
-        ctx.fillStyle = body;
-        ctx.beginPath();
-        ctx.arc(pr.px, pr.py, rad, 0, Math.PI * 2);
+        ctx.arc(pr.px, pr.py, radius * 2.8, 0, Math.PI * 2);
         ctx.fill();
 
-        // thin lit rim on the upper-left edge
-        ctx.strokeStyle = "rgba(255,233,221,0.35)";
-        ctx.lineWidth = 1.4;
+        // Node Core
+        ctx.fillStyle = isPrimary ? "#ff2a1f" : "#00f0ff";
         ctx.beginPath();
-        ctx.arc(pr.px, pr.py, rad * 0.98, Math.PI * 1.05, Math.PI * 1.75);
+        ctx.arc(pr.px, pr.py, radius, 0, Math.PI * 2);
+        ctx.fill();
+
+        // Border
+        ctx.strokeStyle = "#ffffff";
+        ctx.lineWidth = 1;
         ctx.stroke();
 
-        // Monospace Typography Labels (offset clear of the orb)
-        const lx = pr.px + rad + 9;
+        // Monospace Typography Labels
         ctx.font = isPrimary
           ? "bold 11px ui-monospace, 'SF Mono', monospace"
           : "10px ui-monospace, 'SF Mono', monospace";
         ctx.fillStyle = isPrimary ? "#ffffff" : "rgba(255, 255, 255, 0.85)";
-        ctx.fillText(n.label, lx, pr.py - 2);
+        ctx.fillText(n.label, pr.px + 12, pr.py - 2);
 
         ctx.font = "9px ui-monospace, 'SF Mono', monospace";
-        ctx.fillStyle = isPrimary ? "rgba(255, 138, 92, 0.95)" : "rgba(255, 176, 102, 0.8)";
-        ctx.fillText(n.sub, lx, pr.py + 11);
+        ctx.fillStyle = isPrimary ? "rgba(255, 80, 80, 0.85)" : "rgba(0, 240, 255, 0.65)";
+        ctx.fillText(n.sub, pr.px + 12, pr.py + 11);
       }
 
       if (!reducedMotion) {

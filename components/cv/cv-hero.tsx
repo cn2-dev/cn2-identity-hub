@@ -47,7 +47,7 @@ export function CvHero() {
             className="cv-portrait-img"
             priority
           />
-          <span className="cv-portrait-caption">BUKYA NARESH · INFRASTRUCTURE INNOVATION ARCHITECT</span>
+          <span className="cv-portrait-caption">BUKYA NARESH · AI-NATIVE SYSTEMS ARCHITECT</span>
         </div>
       }
     >

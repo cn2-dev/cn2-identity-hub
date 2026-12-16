@@ -6,7 +6,7 @@ import { useEffect } from "react";
  * CharacterInteractionTracker (formerly CursorPhoton) — Precise Character-Level Hover Interaction.
  *
  * User Requirement:
- * - When the pointer moves over text (e.g. CREDENTIALS, QUANTITATIVE DEVELOPER, navigation labels, card titles):
+ * - When the pointer moves over text (e.g. CREDENTIALS, AI-NATIVE SYSTEMS ARCHITECT, navigation labels, card titles):
  *   ONLY the individual character under the pointer receives the visual effect (cyan/electric blue pixel glow).
  *   The other characters in the sentence/word remain unaffected.
  * - When the pointer moves to the next letter, the effect transfers to that character only.

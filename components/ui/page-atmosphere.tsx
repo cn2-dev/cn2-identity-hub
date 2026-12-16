@@ -20,8 +20,7 @@ import { useTheme } from "@/components/providers/theme-provider";
  *              (lab, services, work-with-me)
  *   orbit    — tilted concentric orbits, armillary-style rotation
  *              (research, opportunities, contact, links)
- *   solids   — floating glowing orbs (reference look, replaces the former
- *              wireframe polyhedra) over a receding 3D floor grid,
+ *   solids   — floating wireframe polyhedra over a receding 3D floor grid,
  *              pointer-parallax camera (identity portrait)
  *   city     — reserved: window twinkles, spire beacon and a glass-glint sweep
  *   cosmos   — full-bleed cosmic sky: three parallax star layers that lean
@@ -69,9 +68,35 @@ export type Variant =
 type Mode = "dark" | "light";
 type RGB = [number, number, number];
 
-/* ---------------- orbs for the "solids" variant ----------------
-   Reference look: volumetric glowing spheres (warm crimson / ember)
-   replace the former unit wireframe meshes. Deterministic layout. */
+/* ---------------- 3D meshes for the "solids" variant ----------------
+   Unit-size wireframes (half-extent 1) shared by every instance so the
+   composition stays deterministic across mounts. */
+interface Mesh {
+    verts: [number, number, number][];
+    edges: [number, number][];
+}
+
+const MESHES: Record<string, Mesh> = {
+    cube: {
+        verts: [
+            [-1, -1, -1], [1, -1, -1], [1, 1, -1], [-1, 1, -1],
+            [-1, -1, 1], [1, -1, 1], [1, 1, 1], [-1, 1, 1],
+        ],
+        edges: [
+            [0, 1], [1, 2], [2, 3], [3, 0],
+            [4, 5], [5, 6], [6, 7], [7, 4],
+            [0, 4], [1, 5], [2, 6], [3, 7],
+        ],
+    },
+    octa: {
+        verts: [[1, 0, 0], [-1, 0, 0], [0, 1, 0], [0, -1, 0], [0, 0, 1], [0, 0, -1]],
+        edges: [[0, 2], [0, 3], [0, 4], [0, 5], [1, 2], [1, 3], [1, 4], [1, 5], [2, 4], [4, 3], [3, 5], [5, 2]],
+    },
+    tetra: {
+        verts: [[1, 1, 1], [-1, -1, 1], [-1, 1, -1], [1, -1, -1]],
+        edges: [[0, 1], [0, 2], [0, 3], [1, 2], [1, 3], [2, 3]],
+    },
+};
 
 const FLOOR_Y = 2.2; // world height of the receding ground plane
 const mod = (v: number, m: number) => ((v % m) + m) % m;
@@ -185,12 +210,13 @@ export default function PageAtmosphere({
         interface OrbitRing { r: number; tilt: number; speed: number; ph: number; dots: number }
 
         interface Solid {
+            mesh: Mesh;
             nx: number; ny: number; // screen-space anchor, -1..1 from centre
             z: number;              // depth — drives scale, parallax, fade
-            s: number;              // world radius scale
-            ry: number; ph: number; // drift speed / phase
+            s: number;              // world size
+            ry: number; ph: number; // spin speed / phase
             tilt: number; bob: number;
-            red: boolean;           // crimson orb vs ember orb
+            red: boolean;
         }
 
         interface Twinkle { x: number; y: number; r: number; ph: number; sp: number; base: number; warm: boolean }
@@ -321,21 +347,22 @@ export default function PageAtmosphere({
         if (variant === "solids") {
             // Anchors are screen-space fractions so the composition holds on
             // any viewport; depth then re-seats scale, parallax and fade.
-            const layout: Array<[number, number, number, number, boolean]> = small
+            const layout: Array<[string, number, number, number, number, boolean]> = small
                 ? [
-                      [-0.5, -0.5, 4.6, 0.44, true],
-                      [0.55, -0.32, 5.4, 0.5, false],
-                      [-0.42, 0.55, 6.4, 0.52, false],
+                      ["octa", -0.5, -0.5, 4.6, 0.44, true],
+                      ["cube", 0.55, -0.32, 5.4, 0.5, false],
+                      ["tetra", -0.42, 0.55, 6.4, 0.52, false],
                   ]
                 : [
-                      [-0.8, -0.48, 4.2, 0.58, false],
-                      [0.26, -0.62, 4.9, 0.42, true],
-                      [0.84, 0.4, 5.6, 0.62, false],
-                      [-0.85, 0.48, 6.5, 0.5, false],
-                      [0.04, -0.86, 7.6, 0.8, false],
+                      ["cube", -0.8, -0.48, 4.2, 0.58, false],
+                      ["octa", 0.26, -0.62, 4.9, 0.42, true],
+                      ["tetra", 0.84, 0.4, 5.6, 0.62, false],
+                      ["octa", -0.85, 0.48, 6.5, 0.5, false],
+                      ["cube", 0.04, -0.86, 7.6, 0.8, false],
                   ];
-            for (const [nx, ny, z, s, red] of layout) {
+            for (const [m, nx, ny, z, s, red] of layout) {
                 solids.push({
+                    mesh: MESHES[m],
                     nx,
                     ny,
                     z,
@@ -793,12 +820,7 @@ export default function PageAtmosphere({
                 ctx.stroke();
             }
 
-            /* ---- floating glowing orbs, depth-sorted far → near ---- */
-            const hueFor = (red: boolean) =>
-                red
-                    ? { hi: "255,233,221", mid: "255,138,92", base: "255,58,31", edge: "78,10,5" }
-                    : { hi: "255,240,220", mid: "255,176,102", base: "255,122,48", edge: "92,33,8" };
-
+            /* ---- floating wireframe solids, depth-sorted near to far ---- */
             for (const s of [...solids].sort((a, b) => b.z - a.z)) {
                 // world anchor from the screen-space fraction at this depth
                 const halfW = ((s.z + 1.8) * (w / 2)) / FOCAL;
@@ -806,48 +828,40 @@ export default function PageAtmosphere({
                 const wx = s.nx * halfW;
                 const wy = s.ny * halfH + (reduced ? 0 : Math.sin(t * 0.42 + s.ph) * s.bob * halfH);
 
-                const [sx, sy, Z] = project(wx, wy, s.z);
-                const k = FOCAL / Math.max(1.2, Z + 1.8);
-                const rad = Math.max(6, s.s * 0.72 * k);
-                const fade = Math.max(0.3, Math.min(1, 1 - (Z - 2.6) / 10));
-                const { hi, mid, base, edge } = hueFor(s.red);
+                const spin = reduced ? 1.4 : t * s.ry + s.ph;
+                const tilt = s.tilt + (reduced ? 0 : Math.sin(t * 0.17 + s.ph) * 0.2);
+                const cS = Math.cos(spin), snS = Math.sin(spin);
+                const cT = Math.cos(tilt), snT = Math.sin(tilt);
 
-                // outer bloom — additive glow on dark, soft wash on light
-                ctx.globalCompositeOperation = dim >= 1 ? "lighter" : "source-over";
-                const bloom = ctx.createRadialGradient(sx, sy, rad * 0.5, sx, sy, rad * 3);
-                bloom.addColorStop(0, `rgba(${base},${(0.5 * fade * dim).toFixed(3)})`);
-                bloom.addColorStop(0.4, `rgba(${base},${(0.16 * fade * dim).toFixed(3)})`);
-                bloom.addColorStop(1, `rgba(${base},0)`);
-                ctx.fillStyle = bloom;
-                ctx.beginPath();
-                ctx.arc(sx, sy, rad * 3, 0, Math.PI * 2);
-                ctx.fill();
-                ctx.globalCompositeOperation = "source-over";
+                const pts: [number, number, number][] = [];
+                for (const v of s.mesh.verts) {
+                    const x = v[0] * s.s, y = v[1] * s.s, z = v[2] * s.s;
+                    const y1 = y * cT - z * snT;
+                    const z1 = y * snT + z * cT;
+                    const x2 = x * cS + z1 * snS;
+                    const z2 = -x * snS + z1 * cS;
+                    pts.push(project(wx + x2, wy + y1, s.z + z2));
+                }
 
-                // shaded body: offset specular highlight → terminator edge
-                const body = ctx.createRadialGradient(
-                    sx - rad * 0.34,
-                    sy - rad * 0.38,
-                    rad * 0.05,
-                    sx,
-                    sy,
-                    rad
-                );
-                body.addColorStop(0, `rgba(${hi},${fade})`);
-                body.addColorStop(0.18, `rgba(${mid},${fade})`);
-                body.addColorStop(0.58, `rgba(${base},${fade})`);
-                body.addColorStop(1, `rgba(${edge},${fade})`);
-                ctx.fillStyle = body;
-                ctx.beginPath();
-                ctx.arc(sx, sy, rad, 0, Math.PI * 2);
-                ctx.fill();
+                let zmin = Infinity;
+                for (const p of pts) if (p[2] < zmin) zmin = p[2];
+                const fade = Math.max(0.3, Math.min(1, 1 - (zmin - 2.6) / 10));
 
-                // thin lit rim on the upper-left edge (light-source consistency)
-                ctx.strokeStyle = `rgba(${hi},${(0.35 * fade).toFixed(3)})`;
-                ctx.lineWidth = Math.max(1, rad * 0.02);
-                ctx.beginPath();
-                ctx.arc(sx, sy, rad * 0.985, Math.PI * 1.05, Math.PI * 1.75);
-                ctx.stroke();
+                ctx.lineWidth = s.red ? 1.3 : 1;
+                ctx.strokeStyle = rgba(s.red ? pal.signal : pal.structure, (s.red ? 0.36 : 0.15) * fade * dim);
+                for (const [a, b] of s.mesh.edges) {
+                    ctx.beginPath();
+                    ctx.moveTo(pts[a][0], pts[a][1]);
+                    ctx.lineTo(pts[b][0], pts[b][1]);
+                    ctx.stroke();
+                }
+                // vertices as faint nodes — the wireframe's light points
+                ctx.fillStyle = rgba(s.red ? pal.signal : pal.bright, (s.red ? 0.45 : 0.3) * fade * dim);
+                for (const p of pts) {
+                    ctx.beginPath();
+                    ctx.arc(p[0], p[1], s.red ? 1.7 : 1.2, 0, Math.PI * 2);
+                    ctx.fill();
+                }
             }
         };
 

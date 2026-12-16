@@ -7,7 +7,7 @@ function Check($name, $cond) { if ($cond) { $script:pass += $name } else { $scri
 
 # ---- hero ----
 Check "hero: EXPLORE THE line" ($html.Contains('EXPLORE THE'))
-Check "hero: CN2.DEV UNIVERSE h1" ($html -match '<h1 class="display mt-3[^"]*">CN2\.DE[Vv]<!-- --> <span class="text-signal">UNIVERSE\.</span>')
+Check "hero: CN2.DEV UNIVERSE h1" ($html -match '<h1 class="display mt-3[^"]*">CN2\.DE[Vv]<!-- --> <span class="text-signal[^"]*">UNIVERSE\.</span>')
 Check "hero: tagline" ($html.Contains('One identity. Multiple disciplines. A world of things to build.'))
 Check "hero: description" ($html.Contains('A digital environment for AI-native systems research, software'))
 Check "hero: CTA to #destinations" ($html -match 'href="#destinations">EXPLORE THE UNIVERSE')

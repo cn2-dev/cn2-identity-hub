@@ -88,7 +88,7 @@ export function CvDownload() {
       <div style={{ marginTop: 22, display: "flex", alignItems: "center", gap: 12 }}>
         <span className="cv-label" style={{ fontSize: 9, color: "var(--cv-red)" }}>CN2.DEV</span>
         <span style={{ flex: 1, height: 1, background: "var(--cv-edge)" }} />
-        <span className="cv-label" style={{ fontSize: 9 }}>QUANTITATIVE DEVELOPER</span>
+        <span className="cv-label" style={{ fontSize: 9 }}>AI-NATIVE SYSTEMS ARCHITECT</span>
       </div>
     </CvChapterSection>
   );

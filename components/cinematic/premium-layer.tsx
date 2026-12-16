@@ -6,9 +6,8 @@ import { usePathname } from "next/navigation";
 /**
  * PremiumLayer — additive polish, never a redesign.
  *
- * Keeps every existing component and layout intact. Adds a quiet cluster of
- * volumetric glowing orbs (reference look — replaces the former 3D wireframe
- * cube + orbit rings), a pointer-following halo and a fine grain veil behind
+ * Keeps every existing component and layout intact. Adds a quiet 3D
+ * wireframe object, a pointer-following halo and a fine grain veil behind
  * content. Document routes (/cv, /resume) and the portrait-only /identity
  * route keep their own treatments. Reduced-motion gets a single still frame.
  */
@@ -68,10 +67,18 @@ export default function PremiumLayer() {
       <span className="premium-halo" />
       <span className="premium-grain" />
       <div className="premium-object">
-        <span className="premium-bloom" />
-        <span className="premium-orb premium-orb-a" />
-        <span className="premium-orb premium-orb-b" />
-        <span className="premium-orb premium-orb-c" />
+        <span className="premium-orbit orbit-a" />
+        <span className="premium-orbit orbit-b" />
+        <span className="premium-orbit orbit-c" />
+        <div className="premium-cube">
+          <span className="premium-face face-1" />
+          <span className="premium-face face-2" />
+          <span className="premium-face face-3" />
+          <span className="premium-face face-4" />
+          <span className="premium-face face-5" />
+          <span className="premium-face face-6" />
+        </div>
+        <span className="premium-core" />
       </div>
     </div>
   );

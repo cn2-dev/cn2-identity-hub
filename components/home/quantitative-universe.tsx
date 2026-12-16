@@ -3,25 +3,28 @@
 import React, { useEffect, useRef } from "react";
 
 /**
- * QuantitativeUniverse — A 100% code-generated glowing-orb environment.
+ * QuantitativeUniverse — A 100% code-generated 3D mathematical environment.
  *
- * Reference look (replaces the former wireframe 3D models):
+ * Replaces photographic background images with a real-time, interactive,
+ * mathematical universe tailored specifically for an AI-Native Systems Architect:
  *
- * 1. Volumetric Glowing Spheres:
- *    Depth-projected orbs with baked specular highlights, dark terminators
- *    and additive bloom — the signature red / ember / rose spheres from the
- *    design reference, drifting slowly in projected 3D space.
+ * 1. 3D Parametric Implied Volatility Surface:
+ *    Renders the classic financial volatility smile / bivariate probability density
+ *    using pure 3D perspective projection and undulating wave harmonics.
  *
- * 2. Warm Ambient Aura:
- *    A red-orange radial pool behind the cluster that swaps with theme.
+ * 2. 3D Receding Horizon & Depth Grid:
+ *    A mathematical coordinate plane extending into the distance with perspective fog.
  *
- * 3. Stochastic Spark Particles:
- *    Small drifting motes (ember / warm-white / crimson) with soft bloom.
+ * 3. Stochastic Brownian Particles:
+ *    Particles simulating Geometric Brownian Motion and market flow with cyan,
+ *    ice-blue, and signature crimson anomaly pulses.
  *
- * 4. Hardware-Accelerated & Accessible:
- *    Zero external dependencies, rAF-managed single canvas loop, pauses when
- *    hidden, supports high-DPI (Retina/4K), respects prefers-reduced-motion
- *    and keeps the original pointer-parallax camera.
+ * 4. Coordinate Axes & Mathematical Ticks:
+ *    Spatial axes for Volatility (σ), Moneyness (K/S), and Maturity (τ).
+ *
+ * 5. Hardware-Accelerated & Accessible:
+ *    Zero external dependencies, rAF-managed single canvas loop, pauses when hidden,
+ *    supports high-DPI (Retina/4K), and respects prefers-reduced-motion.
  */
 export default function QuantitativeUniverse() {
   const canvasRef = useRef<HTMLCanvasElement>(null);
@@ -50,42 +53,14 @@ export default function QuantitativeUniverse() {
     let targetRotX = rotX;
     let targetRotY = rotY;
 
-    // ---- Glowing sphere field (world coordinates, right-biased) ----
-    type Hue = "crimson" | "ember" | "rose" | "ice";
+    // Surface Parameters (Implied Volatility / Bivariate Gaussian Surface)
+    const gridResU = 34; // Resolution along moneyness (strike)
+    const gridResV = 28; // Resolution along maturity (time)
+    const surfaceScaleX = 420;
+    const surfaceScaleZ = 360;
+    const surfaceAmplitude = 140;
 
-    interface Orb {
-      x: number;
-      y: number;
-      z: number;
-      r: number;
-      hue: Hue;
-      phase: number;
-      speed: number;
-      bob: number;
-    }
-
-    const orbs: Orb[] = [
-      { x: 150, y: -30, z: 60, r: 158, hue: "crimson", phase: 0.0, speed: 0.32, bob: 26 },
-      { x: -170, y: 110, z: -130, r: 92, hue: "ember", phase: 1.7, speed: 0.42, bob: 34 },
-      { x: 340, y: 140, z: -240, r: 116, hue: "rose", phase: 3.1, speed: 0.36, bob: 30 },
-      { x: -50, y: -180, z: -70, r: 62, hue: "ember", phase: 4.4, speed: 0.5, bob: 22 },
-      { x: 250, y: -160, z: -330, r: 74, hue: "crimson", phase: 5.2, speed: 0.4, bob: 28 },
-      { x: -330, y: -20, z: -270, r: 46, hue: "ice", phase: 0.9, speed: 0.55, bob: 24 },
-      { x: 70, y: 215, z: -190, r: 56, hue: "ember", phase: 2.3, speed: 0.46, bob: 32 },
-      { x: 440, y: -70, z: -430, r: 88, hue: "crimson", phase: 3.8, speed: 0.34, bob: 36 },
-      { x: -430, y: 175, z: -390, r: 42, hue: "rose", phase: 5.9, speed: 0.52, bob: 26 },
-      { x: -260, y: -230, z: -480, r: 52, hue: "rose", phase: 1.2, speed: 0.38, bob: 30 },
-    ];
-
-    // Baked sphere palettes: highlight → mid → base → terminator edge
-    const HUES: Record<Hue, [string, string, string, string]> = {
-      crimson: ["#ffe9dd", "#ff8a5c", "#ff3a1f", "#4e0a05"],
-      ember: ["#fff0dc", "#ffb066", "#ff7a30", "#5c2108"],
-      rose: ["#ffe3ec", "#ff87ab", "#f2446f", "#4d0e22"],
-      ice: ["#ffffff", "#cfeaff", "#7cc6ff", "#0e3352"],
-    };
-
-    // Stochastic spark particles
+    // Stochastic Particles
     interface Particle {
       x: number;
       y: number;
@@ -94,17 +69,17 @@ export default function QuantitativeUniverse() {
       vy: number;
       vz: number;
       size: number;
-      colorType: "ember" | "white" | "crimson";
+      colorType: "cyan" | "ice" | "crimson";
       alpha: number;
       phase: number;
     }
 
-    const particleCount = window.innerWidth < 768 ? 65 : 150;
+    const particleCount = window.innerWidth < 768 ? 65 : 160;
     const particles: Particle[] = [];
 
     for (let i = 0; i < particleCount; i++) {
-      const isCrimson = Math.random() < 0.3;
-      const isWhite = Math.random() < 0.3;
+      const isCrimson = Math.random() < 0.12;
+      const isIce = Math.random() < 0.35;
       particles.push({
         x: (Math.random() - 0.5) * 1100,
         y: (Math.random() - 0.5) * 500 - 40,
@@ -113,7 +88,7 @@ export default function QuantitativeUniverse() {
         vy: (Math.random() - 0.5) * 0.35 - 0.1,
         vz: (Math.random() - 0.5) * 0.45,
         size: Math.random() * 2.2 + 0.8,
-        colorType: isCrimson ? "crimson" : isWhite ? "white" : "ember",
+        colorType: isCrimson ? "crimson" : isIce ? "ice" : "cyan",
         alpha: Math.random() * 0.5 + 0.25,
         phase: Math.random() * Math.PI * 2,
       });
@@ -176,6 +151,22 @@ export default function QuantitativeUniverse() {
 
     window.addEventListener("pointermove", handlePointerMove, { passive: true });
 
+    // Mathematical Surface Elevation Function
+    // Computes Black-Scholes Volatility Smile + Gaussian Probability Density
+    const getSurfaceHeight = (u: number, v: number, time: number) => {
+      // u: moneyness (K/S - 1), v: maturity time (T)
+      const rSq = u * u + v * v;
+      // Gaussian probability bell
+      const bell = Math.exp(-rSq * 1.5) * 1.25;
+      // Volatility smile curvature (parabolic wings at out-of-the-money / in-the-money)
+      const smile = 0.55 * u * u * (1.0 + 0.35 * v);
+      // Continuous stochastic wave harmonics
+      const harmonic1 = Math.sin(u * 2.8 + time * 0.75) * Math.cos(v * 2.4 + time * 0.6) * 0.14;
+      const harmonic2 = Math.cos(u * 4.2 - time * 0.9) * 0.06;
+
+      return (bell + smile + harmonic1 + harmonic2) * surfaceAmplitude;
+    };
+
     let animationId: number;
     let startTime = performance.now();
     let isTabVisible = true;
@@ -203,17 +194,20 @@ export default function QuantitativeUniverse() {
       // Clear with theme depth
       ctx.clearRect(0, 0, width, height);
 
-      // Center offset & responsive scale: cluster sits right-of-centre to
-      // leave hero typography breathing room (same framing as before)
+      // Center offset & responsive scale: Place surface slightly right & center-down to leave hero typography breathing room
       const isMobile = width < 768;
       const isTablet = width < 1024;
       const centerOffsetX = isMobile ? width * 0.5 : isTablet ? width * 0.62 : width * 0.66;
       const centerOffsetY = isMobile ? height * 0.58 : height * 0.52;
 
+      // Scale surface dynamically for responsive elegance across mobile (320-390px), laptops, and 4K displays
       const scaleMultiplier = Math.min(1.35, Math.max(0.68, width / 1280));
+      const currentScaleX = surfaceScaleX * scaleMultiplier;
+      const currentScaleZ = surfaceScaleZ * scaleMultiplier;
+      const currentAmp = surfaceAmplitude * scaleMultiplier;
 
       // -------------------------------------------------------------
-      // 1. Warm Ambient Radial Glow (behind the sphere cluster)
+      // 1. Atmospheric Ambient Radial Glow (Behind the Math Surface)
       // -------------------------------------------------------------
       const glowGrad = ctx.createRadialGradient(
         centerOffsetX,
@@ -224,115 +218,229 @@ export default function QuantitativeUniverse() {
         Math.max(width, height) * 0.55
       );
       if (isDark) {
-        glowGrad.addColorStop(0, "rgba(255, 74, 40, 0.17)");
-        glowGrad.addColorStop(0.25, "rgba(255, 122, 48, 0.09)");
-        glowGrad.addColorStop(0.6, "rgba(242, 68, 111, 0.03)");
+        glowGrad.addColorStop(0, "rgba(0, 240, 255, 0.16)");
+        glowGrad.addColorStop(0.25, "rgba(14, 116, 244, 0.09)");
+        glowGrad.addColorStop(0.6, "rgba(255, 42, 31, 0.025)");
         glowGrad.addColorStop(1, "rgba(3, 7, 18, 0)");
       } else {
-        glowGrad.addColorStop(0, "rgba(255, 96, 50, 0.14)");
-        glowGrad.addColorStop(0.25, "rgba(255, 146, 74, 0.08)");
-        glowGrad.addColorStop(0.6, "rgba(226, 58, 34, 0.025)");
-        glowGrad.addColorStop(1, "rgba(244, 239, 227, 0)");
+        glowGrad.addColorStop(0, "rgba(11, 87, 208, 0.12)");
+        glowGrad.addColorStop(0.25, "rgba(8, 145, 178, 0.07)");
+        glowGrad.addColorStop(0.6, "rgba(200, 36, 24, 0.02)");
+        glowGrad.addColorStop(1, "rgba(238, 242, 249, 0)");
       }
 
       ctx.fillStyle = glowGrad;
       ctx.fillRect(0, 0, width, height);
 
       // -------------------------------------------------------------
-      // 2. Volumetric Glowing Spheres (depth-sorted far → near)
+      // 2. 3D Perspective Floor Grid (Vanishing to Horizon)
       // -------------------------------------------------------------
-      interface ProjectedOrb {
-        orb: Orb;
+      const floorY = 160; // Coordinate below surface
+      const floorSize = 900;
+      const floorSteps = 16;
+
+      ctx.lineWidth = 1;
+      ctx.strokeStyle = isDark ? "rgba(56, 189, 248, 0.065)" : "rgba(24, 44, 92, 0.09)";
+
+      // Longitudinal lines
+      for (let i = -floorSteps / 2; i <= floorSteps / 2; i++) {
+        const xCoord = (i / (floorSteps / 2)) * floorSize;
+        const pStart = project(xCoord, -floorY, -floorSize, centerOffsetX, centerOffsetY);
+        const pEnd = project(xCoord, -floorY, floorSize, centerOffsetX, centerOffsetY);
+        if (pStart && pEnd) {
+          ctx.beginPath();
+          ctx.moveTo(pStart.px, pStart.py);
+          ctx.lineTo(pEnd.px, pEnd.py);
+          ctx.stroke();
+        }
+      }
+
+      // Transverse lines
+      for (let j = -floorSteps / 2; j <= floorSteps / 2; j++) {
+        const zCoord = (j / (floorSteps / 2)) * floorSize;
+        const pStart = project(-floorSize, -floorY, zCoord, centerOffsetX, centerOffsetY);
+        const pEnd = project(floorSize, -floorY, zCoord, centerOffsetX, centerOffsetY);
+        if (pStart && pEnd) {
+          // Fade as it recedes into depth
+          const depthAlpha = Math.max(0, 0.09 * (1 - (zCoord + floorSize) / (2 * floorSize)));
+          ctx.strokeStyle = `rgba(0, 240, 255, ${depthAlpha.toFixed(3)})`;
+          ctx.beginPath();
+          ctx.moveTo(pStart.px, pStart.py);
+          ctx.lineTo(pEnd.px, pEnd.py);
+          ctx.stroke();
+        }
+      }
+
+      // -------------------------------------------------------------
+      // 3. 3D Parametric Implied Volatility Surface
+      // -------------------------------------------------------------
+      // Compute 3D points
+      interface ProjectedPoint {
         px: number;
         py: number;
-        rad: number;
+        heightRatio: number;
         depth: number;
-        drift: number;
       }
 
-      const projected: ProjectedOrb[] = [];
+      const gridPoints: (ProjectedPoint | null)[][] = [];
 
-      for (const orb of orbs) {
-        const t = reducedMotion ? 0 : elapsed;
-        const ox = orb.x + Math.sin(t * orb.speed * 0.6 + orb.phase) * 34;
-        const oy =
-          orb.y +
-          Math.sin(t * orb.speed + orb.phase) * orb.bob +
-          (reducedMotion ? 0 : Math.cos(t * orb.speed * 0.4 + orb.phase) * 12);
-        const oz = orb.z + Math.cos(t * orb.speed * 0.5 + orb.phase) * 30;
+      for (let i = 0; i < gridResU; i++) {
+        gridPoints[i] = [];
+        const u = (i / (gridResU - 1) - 0.5) * 2; // -1 to 1
+        const x = u * currentScaleX;
 
-        const proj = project(ox, oy, oz, centerOffsetX, centerOffsetY);
-        if (!proj) continue;
+        for (let j = 0; j < gridResV; j++) {
+          const v = (j / (gridResV - 1) - 0.5) * 2; // -1 to 1
+          const z = v * currentScaleZ;
+          const y = getSurfaceHeight(u, v, elapsed) * (currentAmp / surfaceAmplitude);
 
-        projected.push({
-          orb,
-          px: proj.px,
-          py: proj.py,
-          rad: orb.r * proj.scale * scaleMultiplier,
-          depth: proj.depth,
-          drift: Math.sin(t * orb.speed * 0.8 + orb.phase * 1.7) * 0.06 + 0.97,
-        });
+          const proj = project(x, y, z, centerOffsetX, centerOffsetY);
+          if (proj) {
+            gridPoints[i][j] = {
+              px: proj.px,
+              py: proj.py,
+              heightRatio: y / currentAmp,
+              depth: proj.depth,
+            };
+          } else {
+            gridPoints[i][j] = null;
+          }
+        }
       }
 
-      projected.sort((a, b) => b.depth - a.depth); // far first
+      // Draw wireframe grid along U direction (Moneyness curves)
+      for (let i = 0; i < gridResU; i++) {
+        ctx.beginPath();
+        let drawing = false;
 
-      for (const p of projected) {
-        const { orb, px, py, rad } = p;
-        if (rad < 2) continue;
-        const [hi, mid, base, edge] = HUES[orb.hue];
+        for (let j = 0; j < gridResV; j++) {
+          const pt = gridPoints[i][j];
+          if (!pt) {
+            drawing = false;
+            continue;
+          }
 
-        // Outer bloom — additive on dark, soft wash on light
-        if (rad > 10) {
-          ctx.globalCompositeOperation = isDark ? "lighter" : "source-over";
-          const bloom = ctx.createRadialGradient(px, py, rad * 0.5, px, py, rad * 3);
-          const bloomA = isDark ? 0.5 : 0.22;
-          bloom.addColorStop(0, colorWithAlpha(base, bloomA));
-          bloom.addColorStop(0.4, colorWithAlpha(base, bloomA * 0.35));
-          bloom.addColorStop(1, colorWithAlpha(base, 0));
-          ctx.fillStyle = bloom;
-          ctx.beginPath();
-          ctx.arc(px, py, rad * 3, 0, Math.PI * 2);
-          ctx.fill();
-          ctx.globalCompositeOperation = "source-over";
+          if (!drawing) {
+            ctx.moveTo(pt.px, pt.py);
+            drawing = true;
+          } else {
+            ctx.lineTo(pt.px, pt.py);
+          }
         }
 
-        // Shaded body: offset specular highlight → terminator edge
-        const body = ctx.createRadialGradient(
-          px - rad * 0.34,
-          py - rad * 0.38,
-          rad * 0.05,
-          px,
-          py,
-          rad
-        );
-        body.addColorStop(0, hi);
-        body.addColorStop(0.18, mid);
-        body.addColorStop(0.58, base);
-        body.addColorStop(1, edge);
-        ctx.fillStyle = body;
-        ctx.beginPath();
-        ctx.arc(px, py, rad, 0, Math.PI * 2);
-        ctx.fill();
+        // Highlight central strike curve with brighter cyan, outer wings with deep blue
+        const uNorm = Math.abs(i / (gridResU - 1) - 0.5) * 2;
+        const lineAlpha = (0.42 - uNorm * 0.22).toFixed(3);
+        const strokeColor =
+          i === Math.floor(gridResU / 2)
+            ? "rgba(255, 42, 31, 0.75)" // Signature Crimson at At-The-Money (K = S)
+            : `rgba(0, 240, 255, ${lineAlpha})`;
 
-        // Thin lit rim on the upper-left edge (light source consistency)
-        ctx.strokeStyle = colorWithAlpha(hi, 0.35);
-        ctx.lineWidth = Math.max(1, rad * 0.02);
-        ctx.beginPath();
-        ctx.arc(px, py, rad * 0.985, Math.PI * 1.05, Math.PI * 1.75);
+        ctx.strokeStyle = strokeColor;
+        ctx.lineWidth = i === Math.floor(gridResU / 2) ? 1.8 : 1.1;
         ctx.stroke();
       }
 
+      // Draw wireframe grid along V direction (Term structure / Maturity curves)
+      for (let j = 0; j < gridResV; j++) {
+        ctx.beginPath();
+        let drawing = false;
+
+        for (let i = 0; i < gridResU; i++) {
+          const pt = gridPoints[i][j];
+          if (!pt) {
+            drawing = false;
+            continue;
+          }
+
+          if (!drawing) {
+            ctx.moveTo(pt.px, pt.py);
+            drawing = true;
+          } else {
+            ctx.lineTo(pt.px, pt.py);
+          }
+        }
+
+        const vNorm = j / (gridResV - 1);
+        const lineAlpha = (0.28 - vNorm * 0.12).toFixed(3);
+        ctx.strokeStyle = `rgba(56, 189, 248, ${lineAlpha})`;
+        ctx.lineWidth = 1.0;
+        ctx.stroke();
+      }
+
+      // Peak vertices highlights (Sparkling nodal intersections)
+      for (let i = 0; i < gridResU; i += 2) {
+        for (let j = 0; j < gridResV; j += 2) {
+          const pt = gridPoints[i][j];
+          if (!pt) continue;
+
+          if (pt.heightRatio > 0.65) {
+            const glow = (pt.heightRatio - 0.65) / 0.35;
+            ctx.fillStyle = `rgba(228, 242, 255, ${(glow * 0.85).toFixed(2)})`;
+            ctx.beginPath();
+            ctx.arc(pt.px, pt.py, 1.8, 0, Math.PI * 2);
+            ctx.fill();
+          }
+        }
+      }
+
       // -------------------------------------------------------------
-      // 3. Stochastic Spark Particles (warm market flow)
+      // 4. Mathematical Coordinate Axes & Ticks
+      // -------------------------------------------------------------
+      // Origin and axis endpoints
+      const pOrigin = project(-surfaceScaleX * 0.52, -20, surfaceScaleZ * 0.52, centerOffsetX, centerOffsetY);
+      const pAxisK = project(surfaceScaleX * 0.56, -20, surfaceScaleZ * 0.52, centerOffsetX, centerOffsetY); // Moneyness (Strike)
+      const pAxisT = project(-surfaceScaleX * 0.52, -20, -surfaceScaleZ * 0.56, centerOffsetX, centerOffsetY); // Maturity (Time)
+      const pAxisVol = project(-surfaceScaleX * 0.52, surfaceAmplitude * 1.15, surfaceScaleZ * 0.52, centerOffsetX, centerOffsetY); // Volatility
+
+      if (pOrigin && pAxisK && pAxisT && pAxisVol) {
+        ctx.lineWidth = 1.2;
+        ctx.strokeStyle = "rgba(0, 240, 255, 0.45)";
+
+        // Draw Moneyness Axis
+        ctx.beginPath();
+        ctx.moveTo(pOrigin.px, pOrigin.py);
+        ctx.lineTo(pAxisK.px, pAxisK.py);
+        ctx.stroke();
+
+        // Draw Maturity Axis
+        ctx.beginPath();
+        ctx.moveTo(pOrigin.px, pOrigin.py);
+        ctx.lineTo(pAxisT.px, pAxisT.py);
+        ctx.stroke();
+
+        // Draw Volatility Vertical Axis
+        ctx.strokeStyle = "rgba(255, 42, 31, 0.6)"; // Red signal on Vol axis
+        ctx.beginPath();
+        ctx.moveTo(pOrigin.px, pOrigin.py);
+        ctx.lineTo(pAxisVol.px, pAxisVol.py);
+        ctx.stroke();
+
+        // Axis Mathematical Labels
+        ctx.font = "10px ui-monospace, 'SF Mono', monospace";
+        ctx.fillStyle = "rgba(0, 240, 255, 0.8)";
+        ctx.fillText("K / S (Moneyness) →", pAxisK.px + 8, pAxisK.py + 4);
+
+        ctx.fillStyle = "rgba(56, 189, 248, 0.75)";
+        ctx.fillText("τ (Maturity) →", pAxisT.px - 15, pAxisT.py - 10);
+
+        ctx.fillStyle = "rgba(255, 80, 70, 0.9)";
+        ctx.fillText("σ_iv (Vol Surface) ↑", pAxisVol.px - 20, pAxisVol.py - 10);
+      }
+
+      // -------------------------------------------------------------
+      // 5. Stochastic Brownian Motion Particles (Market Trajectories)
       // -------------------------------------------------------------
       for (let i = 0; i < particles.length; i++) {
         const p = particles[i];
 
         if (!reducedMotion) {
+          // Geometric Brownian Motion step
           p.x += p.vx + (Math.random() - 0.5) * 0.4;
           p.y += p.vy + (Math.random() - 0.5) * 0.35;
           p.z += p.vz + (Math.random() - 0.5) * 0.4;
 
+          // Boundary wraps
           if (p.x > 600) p.x = -600;
           if (p.x < -600) p.x = 600;
           if (p.y > 300) p.y = -300;
@@ -347,9 +455,9 @@ export default function QuantitativeUniverse() {
         const pulse = Math.sin(elapsed * 2.5 + p.phase) * 0.25 + 0.75;
         const finalAlpha = Math.min(1, p.alpha * pulse * proj.scale);
 
-        let color = "rgba(255, 154, 92, ";
-        if (p.colorType === "crimson") color = "rgba(255, 66, 48, ";
-        else if (p.colorType === "white") color = "rgba(255, 240, 224, ";
+        let color = "rgba(0, 240, 255, ";
+        if (p.colorType === "crimson") color = "rgba(255, 48, 48, ";
+        else if (p.colorType === "ice") color = "rgba(228, 242, 255, ";
 
         ctx.fillStyle = `${color}${finalAlpha.toFixed(3)})`;
         ctx.beginPath();
@@ -357,7 +465,7 @@ export default function QuantitativeUniverse() {
         ctx.arc(proj.px, proj.py, rad, 0, Math.PI * 2);
         ctx.fill();
 
-        // Soft bloom around brighter motes
+        // Subtle bloom around crimson & bright cyan points
         if (p.colorType === "crimson" || rad > 1.8) {
           ctx.fillStyle = `${color}${(finalAlpha * 0.22).toFixed(3)})`;
           ctx.beginPath();
@@ -396,11 +504,3 @@ export default function QuantitativeUniverse() {
   );
 }
 
-/** "#rrggbb" → "rgba(r,g,b,a)" without another dependency. */
-function colorWithAlpha(hex: string, alpha: number): string {
-  const n = parseInt(hex.slice(1), 16);
-  const r = (n >> 16) & 255;
-  const g = (n >> 8) & 255;
-  const b = n & 255;
-  return `rgba(${r}, ${g}, ${b}, ${alpha})`;
-}
