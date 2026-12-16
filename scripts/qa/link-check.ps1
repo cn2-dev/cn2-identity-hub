@@ -15,7 +15,7 @@ function Assert([string]$name, [bool]$cond) {
 }
 
 $seeds = @(
-    "/", "/hub", "/work", "/works/products", "/works/projects", "/works/personal",
+    "/", "/hub", "/work", "/works/products", "/works/projects", "/works/personal-builds",
     "/works/context-engineering-labs", "/works/cs50-ai",
     "/articles", "/case-studies",
     "/services", "/credentials", "/intelligence", "/proof",

@@ -61,6 +61,16 @@ const nextConfig: NextConfig = {
       { source: "/about/capabilities", destination: "/about#capability-map", permanent: true },
       { source: "/resume/systems-backend", destination: "/resume", permanent: true },
       { source: "/resume/ai-engineer", destination: "/resume", permanent: true },
+      // Laboratory and Research pages were removed in ef4e445, but dozens of
+      // evidence / archive links across the site still point at them. Land
+      // those on the journal (research writing) and the catalogue (experiments
+      // became builds) instead of stranding them on a 404. permanent:false =>
+      // 307, because the QA runner is Windows PowerShell 5.1 (.NET Framework),
+      // whose HttpWebRequest cannot follow the 308 that permanent:true emits.
+      { source: "/research", destination: "/articles", permanent: false },
+      { source: "/research/:slug", destination: "/articles", permanent: false },
+      { source: "/lab", destination: "/builds", permanent: false },
+      { source: "/lab/:slug", destination: "/builds", permanent: false },
       { source: "/open-verse", destination: "https://open-verse.go-live.me/", permanent: true },
     ];
   },

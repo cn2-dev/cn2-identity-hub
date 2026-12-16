@@ -9,19 +9,19 @@ function Check($name, $cond) { if ($cond) { $script:pass += $name } else { $scri
 Check "hero: EXPLORE THE line" ($html.Contains('EXPLORE THE'))
 Check "hero: CN2.DEV UNIVERSE h1" ($html -match '<h1 class="display mt-3[^"]*">CN2\.DE[Vv]<!-- --> <span class="text-signal">UNIVERSE\.</span>')
 Check "hero: tagline" ($html.Contains('One identity. Multiple disciplines. A world of things to build.'))
-Check "hero: description" ($html.Contains('A digital environment for quantitative research, software engineering, intelligent automation'))
+Check "hero: description" ($html.Contains('A digital environment for AI-native systems research, software'))
 Check "hero: CTA to #destinations" ($html -match 'href="#destinations">EXPLORE THE UNIVERSE')
 Check "hero: descriptor present" ($html.Contains('AI-NATIVE SYSTEMS ARCHITECT'))
 Check "main#destinations exists" ($html -match '<main id="destinations" aria-label="The CN2\.DEV universe">')
 Check "portal canvas mounted" ($html.Contains('pointer-events-none absolute inset-0 h-full w-full'))
 Check "portal overlay structure" ($html.Contains('<circle cx="70" cy="70" r="4" fill="none"'))
 
-# ---- eight sections: rendered-only action links ----
+# ---- six sections: rendered-only action links ----
 # Span text is captured verbatim, HTML entities included, so a label that
 # contains an ampersand ("ENTER RESEARCH &amp; JOURNAL") matches exactly.
 $btnRe = '<a class="corner-ticks group mt-9 inline-flex items-center gap-4 border border-signal[^\"]* bg-signal[^\"]* px-8 py-4 label-mono[^\"]*" href="([a-z/-]+)"><span>([^<]+)</span>'
 $btns = [regex]::Matches($html, $btnRe)
-Check "8 rendered action buttons" ($btns.Count -eq 8)
+Check "6 rendered action buttons" ($btns.Count -eq 6)
 # Destination 01 is BUILDS since the works/builds naming unification
 # (ff04489); /lab and /opportunities relabelled in the same pass.
 $want = @{

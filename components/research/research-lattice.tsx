@@ -7,6 +7,8 @@
  * animation is CSS-driven, so it freezes under prefers-reduced-motion.
  */
 
+import type { JSX } from "react";
+
 const COLS = 9;
 const ROWS = 5;
 const W = 440;
@@ -26,7 +28,7 @@ const PULSE_ROWS = [1, 3];
 const PULSE_COL = 4;
 
 export default function ResearchLattice({ className = "" }: { className?: string }) {
-  const nodes: any[] = [];
+  const nodes: JSX.Element[] = [];
   for (let r = 0; r < ROWS; r++) {
     for (let c = 0; c < COLS; c++) {
       const live = isActive(c, r);
