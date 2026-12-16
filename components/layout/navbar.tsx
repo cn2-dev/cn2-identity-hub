@@ -60,7 +60,8 @@ export default function Navbar() {
                 </span>
               </Link>
 
-              {/* CENTER: HOME (active, red + underline) and ABOUT (muted) */}
+              {/* CENTER: HOME (active, red + underline) — About lives in the
+                  red pill at the right edge of this panel */}
               <nav
                 className="hidden items-center gap-7 lg:flex"
                 aria-label="Entry"
@@ -72,45 +73,67 @@ export default function Navbar() {
                 >
                   HOME
                 </Link>
-                <Link
-                  href="/about"
-                  className="label-mono text-[10px] tracking-[0.18em] text-muted dark:text-white/55 transition-colors duration-200 hover:text-foreground dark:hover:text-white/90"
-                >
-                  ABOUT
-                </Link>
               </nav>
 
-              {/* RIGHT inside panel: CONTACT pill with circular arrow */}
-              <Link
-                href="/contact"
-                className="group hidden shrink-0 items-center gap-3 rounded-full border border-line dark:border-white/20 bg-foreground/[0.05] dark:bg-white/[0.06] py-1.5 pl-5 pr-1.5 transition-colors duration-200 hover:border-line-strong dark:hover:border-white/35 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#ff2a1f] focus-visible:ring-offset-2 focus-visible:ring-offset-background md:inline-flex"
-                aria-label="Contact — open the contact page"
-              >
-                <span className="label-mono text-[10px] tracking-[0.18em] text-foreground dark:text-white/85">
-                  CONTACT
-                </span>
-                <span
-                  className="grid h-7 w-7 place-items-center rounded-full bg-white transition-transform duration-300 group-hover:scale-105"
-                  aria-hidden="true"
+              {/* RIGHT inside panel: CONTACT + ABOUT pill (About sits at the
+                  panel's right edge — directly left of the search circle) */}
+              <div className="flex shrink-0 items-center gap-2">
+                <Link
+                  href="/contact"
+                  className="group hidden shrink-0 items-center gap-3 rounded-full border border-line dark:border-white/20 bg-foreground/[0.05] dark:bg-white/[0.06] py-1.5 pl-5 pr-1.5 transition-colors duration-200 hover:border-line-strong dark:hover:border-white/35 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#ff2a1f] focus-visible:ring-offset-2 focus-visible:ring-offset-background md:inline-flex"
+                  aria-label="Contact — open the contact page"
                 >
-                  <svg
-                    width="13"
-                    height="13"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="#0a0a0c"
-                    strokeWidth="2.4"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
+                  <span className="label-mono text-[10px] tracking-[0.18em] text-foreground dark:text-white/85">
+                    CONTACT
+                  </span>
+                  <span
+                    className="grid h-7 w-7 place-items-center rounded-full bg-white transition-transform duration-300 group-hover:scale-105"
+                    aria-hidden="true"
                   >
-                    <path d="M7 17L17 7" />
-                    <path d="M9 7h8v8" />
-                  </svg>
-                </span>
-              </Link>
+                    <svg
+                      width="13"
+                      height="13"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="#0a0a0c"
+                      strokeWidth="2.4"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                    >
+                      <path d="M7 17L17 7" />
+                      <path d="M9 7h8v8" />
+                    </svg>
+                  </span>
+                </Link>
+                <Link
+                  href="/about"
+                  className="ref-cta group inline-flex h-10 shrink-0 items-center gap-2.5 rounded-full pl-5 pr-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#ff2a1f] focus-visible:ring-offset-2 focus-visible:ring-offset-background"
+                  aria-label="About — open the about page"
+                >
+                  <span className="cn2-mono text-[10px] tracking-[0.18em] text-white">
+                    ABOUT
+                  </span>
+                  <span className="ref-cta-dot" aria-hidden="true">
+                    <svg
+                      width="12"
+                      height="12"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="#fff"
+                      strokeWidth="2.4"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      className="transition-transform duration-300 group-hover:translate-x-0.5"
+                    >
+                      <path d="M7 17L17 7" />
+                      <path d="M9 7h8v8" />
+                    </svg>
+                  </span>
+                </Link>
+              </div>
             </div>
 
-            {/* Search & Theme Toggle */}
+            {/* Search & Theme Toggle — icon circles only (About lives in the panel) */}
             <div className="flex shrink-0 items-center gap-2">
               <button
                 onClick={openPalette}
@@ -160,9 +183,34 @@ export default function Navbar() {
               </Link>
             )}
 
-            {/* ---- actions: search · theme; the bottom-left BACK control
-                 returns to wherever the visitor came from ---- */}
+            {/* ---- actions: ABOUT · search · theme; the bottom-left BACK
+                 control returns to wherever the visitor came from ---- */}
             <div className="ml-auto flex shrink-0 items-center gap-2">
+              <Link
+                href="/about"
+                className="ref-cta group inline-flex h-10 shrink-0 items-center gap-2.5 rounded-full pl-4 pr-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-signal focus-visible:ring-offset-2 focus-visible:ring-offset-background"
+                aria-label="About — open the about page"
+              >
+                <span className="cn2-mono text-[10px] tracking-[0.18em] text-white">
+                  ABOUT
+                </span>
+                <span className="ref-cta-dot" aria-hidden="true">
+                  <svg
+                    width="12"
+                    height="12"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#fff"
+                    strokeWidth="2.4"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    className="transition-transform duration-300 group-hover:translate-x-0.5"
+                  >
+                    <path d="M7 17L17 7" />
+                    <path d="M9 7h8v8" />
+                  </svg>
+                </span>
+              </Link>
               <button
                 onClick={openPalette}
                 className="grid h-10 w-10 place-items-center rounded-full border border-line transition-colors duration-200 hover:border-line-strong focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-signal"

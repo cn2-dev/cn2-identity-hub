@@ -142,9 +142,9 @@ export default function AboutPage() {
                 </p>
               </Reveal>
               <Reveal delay={80}>
-                <h1 className="display mt-6 text-[clamp(2.4rem,6vw,5.5rem)] leading-[1.04] text-white md:text-5xl lg:text-6xl">
+                <h1 className="display ref-serif mt-6 text-[clamp(2.4rem,6vw,5.5rem)] leading-[1.04] text-white md:text-5xl lg:text-6xl">
                   <span className="block">I THINK IN</span>
-                  <span className="block">SYSTEMS.</span>
+                  <span className="block ref-stroke">SYSTEMS.</span>
                   <span className="block">I BUILD WHAT&apos;S</span>
                   <span className="block">POSSIBLE.</span>
                 </h1>

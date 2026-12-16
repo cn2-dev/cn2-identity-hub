@@ -60,6 +60,12 @@ export default function SiteAmbience() {
             data-cn2-depth=""
             style={{ "--cn2-depth-k": 0.55 } as React.CSSProperties}
         >
+            {/* reference-look: warm/neon glow orbs drifting behind every inner route */}
+            <div className="ref-orbs ref-orbs-quiet absolute inset-0" aria-hidden="true">
+                <span className="ref-orb ref-orb-1" />
+                <span className="ref-orb ref-orb-2" />
+                <span className="ref-orb ref-orb-3" />
+            </div>
             <PageAtmosphere variant={variant} intensity={1} className="cn2-atmosphere-plain" />
         </div>
     );

@@ -1,0 +1,308 @@
+/* ---------------------------------------------------------------
+   REFERENCE-LOOK LAYER — additive only.
+   Motifs lifted from the two design references:
+     · dark reference  — neon red glow orbs, perspective grid floor,
+                         glowing hero type, glass nav, stat strip
+     · light reference — warm cream editorial field, blurred warm
+                         orbs, outlined stroke display type, serif
+                         display, divided stat cells
+   Nothing existing is removed or restructured; every class here is
+   opt-in markup or an additive pseudo-layer. Theme-aware through
+   the html.dark switch. Frozen by the global reduced-motion block.
+---------------------------------------------------------------- */
+
+/* ---------------- 1. Glow orbs (blurred neon blobs) ---------------- */
+
+.ref-orbs {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+/* quieter variant for content-dense inner routes */
+.ref-orbs-quiet {
+  opacity: 0.6;
+}
+
+.ref-orb {
+  position: absolute;
+  display: block;
+  border-radius: 50%;
+  filter: blur(72px);
+  will-change: transform, opacity;
+  animation: ref-orb-drift 18s ease-in-out infinite alternate;
+}
+
+.ref-orb-1 {
+  width: 46vw;
+  height: 46vw;
+  min-width: 340px;
+  min-height: 340px;
+  left: -10vw;
+  top: -14vh;
+  background: radial-gradient(circle, rgba(255, 42, 31, 0.34) 0%, rgba(255, 42, 31, 0.10) 45%, transparent 68%);
+}
+
+.ref-orb-2 {
+  width: 40vw;
+  height: 40vw;
+  min-width: 300px;
+  min-height: 300px;
+  right: -8vw;
+  top: 30vh;
+  background: radial-gradient(circle, rgba(255, 74, 132, 0.26) 0%, rgba(255, 74, 132, 0.08) 45%, transparent 68%);
+  animation-delay: -6s;
+}
+
+.ref-orb-3 {
+  width: 54vw;
+  height: 54vw;
+  min-width: 380px;
+  min-height: 380px;
+  left: 24vw;
+  bottom: -28vh;
+  background: radial-gradient(circle, rgba(255, 124, 45, 0.20) 0%, rgba(255, 124, 45, 0.06) 48%, transparent 70%);
+  animation-delay: -11s;
+}
+
+@keyframes ref-orb-drift {
+  from { transform: translate3d(0, 0, 0) scale(1); }
+  to { transform: translate3d(4vw, -3.5vh, 0) scale(1.14); }
+}
+
+/* light theme — warm editorial orbs (cream field, orange/red haze) */
+html:not(.dark) .ref-orb-1 {
+  background: radial-gradient(circle, rgba(255, 106, 45, 0.30) 0%, rgba(255, 106, 45, 0.10) 45%, transparent 68%);
+}
+html:not(.dark) .ref-orb-2 {
+  background: radial-gradient(circle, rgba(226, 58, 34, 0.20) 0%, rgba(226, 58, 34, 0.07) 45%, transparent 68%);
+}
+html:not(.dark) .ref-orb-3 {
+  background: radial-gradient(circle, rgba(255, 166, 74, 0.26) 0%, rgba(255, 166, 74, 0.09) 48%, transparent 70%);
+}
+
+/* ---------------- 2. Perspective grid floor (dark reference) ---------------- */
+
+.ref-floor {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 34vh;
+  overflow: hidden;
+  pointer-events: none;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 42%, black 100%);
+  mask-image: linear-gradient(to bottom, transparent 0%, black 42%, black 100%);
+}
+
+/* the horizon: one glowing red light line where the grid meets the sky */
+.ref-floor::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 26%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent 0%, rgba(255, 42, 31, 0.85) 30%, rgba(255, 150, 90, 0.95) 50%, rgba(255, 42, 31, 0.85) 70%, transparent 100%);
+  box-shadow: 0 0 22px rgba(255, 42, 31, 0.75), 0 0 60px rgba(255, 42, 31, 0.35);
+  opacity: 0.8;
+}
+
+.ref-floor-grid {
+  position: absolute;
+  left: -60%;
+  right: -60%;
+  bottom: -40%;
+  height: 220%;
+  background-image:
+    linear-gradient(to right, rgba(255, 42, 31, 0.42) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 42, 31, 0.42) 1px, transparent 1px);
+  background-size: 56px 56px;
+  transform: perspective(560px) rotateX(64deg);
+  transform-origin: 50% 100%;
+  animation: ref-floor-scroll 2.8s linear infinite;
+  opacity: 0.55;
+}
+
+@keyframes ref-floor-scroll {
+  from { background-position: 0 0; }
+  to { background-position: 0 56px; }
+}
+
+/* light reference has no floor grid — warm field only */
+html:not(.dark) .ref-floor {
+  display: none;
+}
+
+/* ---------------- 3. Neon hero type ---------------- */
+
+.ref-neon {
+  text-shadow:
+    0 0 8px rgba(255, 42, 31, 0.55),
+    0 0 28px rgba(255, 42, 31, 0.32),
+    0 0 72px rgba(255, 42, 31, 0.16);
+}
+
+.ref-neon-soft {
+  text-shadow:
+    0 0 6px rgba(255, 255, 255, 0.28),
+    0 0 30px rgba(255, 80, 60, 0.22);
+}
+
+/* ---------------- 4. Outlined stroke display type ---------------- */
+
+.ref-stroke {
+  color: transparent;
+  -webkit-text-stroke: 2px var(--signal);
+  text-stroke: 2px var(--signal);
+  filter: drop-shadow(0 0 16px color-mix(in srgb, var(--signal) 45%, transparent));
+}
+
+.ref-stroke-thin {
+  -webkit-text-stroke-width: 1.4px;
+  text-stroke-width: 1.4px;
+}
+
+@supports not ((-webkit-text-stroke: 1px black) or (text-stroke: 1px black)) {
+  .ref-stroke {
+    color: var(--signal);
+    filter: none;
+  }
+}
+
+/* ---------------- 5. Serif editorial display ---------------- */
+
+.ref-serif {
+  font-family: var(--font-serif, Georgia, "Times New Roman", serif);
+  font-weight: 400;
+  letter-spacing: -0.015em;
+  line-height: 0.98;
+  text-transform: none;
+}
+
+.ref-serif-italic {
+  font-style: italic;
+}
+
+/* ---------------- 6. Stat strip (reference bottom bars) ---------------- */
+
+.ref-stats {
+  border-top: 1px solid color-mix(in srgb, var(--line) 75%, transparent);
+  background: color-mix(in srgb, var(--background) 55%, transparent);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.ref-stats-cell {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 3px;
+  padding: 0.6rem 1.5rem;
+  border-left: 1px solid color-mix(in srgb, var(--line) 75%, transparent);
+}
+
+.ref-stats-cell:first-child {
+  border-left: 0;
+  padding-left: 0;
+}
+
+.ref-stats-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1;
+}
+
+.ref-stats-num-sm {
+  font-size: 0.95rem;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
+.ref-stats-label {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* ---------------- 7. Gradient glow CTA (reference nav button) ---------------- */
+
+.ref-cta {
+  background: linear-gradient(135deg, #ff2a1f 0%, #ff6a3d 100%);
+  color: #fff;
+  border: 0;
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 255, 255, 0.16),
+    0 6px 24px rgba(255, 42, 31, 0.42);
+  transition: box-shadow 300ms ease, transform 300ms ease, filter 300ms ease;
+}
+
+.ref-cta:hover {
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 255, 255, 0.26),
+    0 8px 34px rgba(255, 42, 31, 0.58);
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+}
+
+.ref-cta:active {
+  transform: translateY(0);
+}
+
+.ref-cta .ref-cta-dot {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.22);
+}
+
+/* ---------------- 8. Glass search pill (reference nav search) ---------------- */
+
+.ref-search-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  height: 40px;
+  padding: 0 1.1rem;
+  border-radius: 9999px;
+  border: 1px solid color-mix(in srgb, var(--line) 80%, transparent);
+  background: color-mix(in srgb, var(--surface) 65%, transparent);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  transition: border-color 260ms ease, box-shadow 260ms ease;
+}
+
+.ref-search-pill:hover {
+  border-color: color-mix(in srgb, var(--signal) 55%, transparent);
+  box-shadow: 0 0 22px -6px color-mix(in srgb, var(--signal) 55%, transparent);
+}
+
+/* ---------------- guards ---------------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .ref-orb,
+  .ref-floor-grid {
+    animation: none !important;
+  }
+  .ref-orb {
+    transform: none !important;
+  }
+  .ref-cta:hover {
+    transform: none !important;
+  }
+}
+
+@media print {
+  .ref-orbs,
+  .ref-floor {
+    display: none !important;
+  }
+}

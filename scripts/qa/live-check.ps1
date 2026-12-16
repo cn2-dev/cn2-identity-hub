@@ -31,7 +31,7 @@ function Assert([string]$name, [bool]$cond) {
 
 Write-Host "== hero identity regression lock (P1-F) =="
 $heroHtml = Get-Page "/"
-Assert "hero identity: INFRASTRUCTURE INNOVATION ARCHITECT present and former tagline absent" ($heroHtml.Contains("INFRASTRUCTURE INNOVATION ARCHITECT") -and (-not $heroHtml.Contains("AI-NATIVE SYSTEMS ARCHITECT")))
+Assert "hero identity: AI-NATIVE SYSTEMS ARCHITECT present and former taglines absent" ($heroHtml.Contains("AI-NATIVE SYSTEMS ARCHITECT") -and (-not $heroHtml.Contains("INFRASTRUCTURE INNOVATION ARCHITECT")) -and (-not $heroHtml.Contains("QUANTITATIVE DEVELOPER")))
 
 Write-Host "== stylesheet: new live-motion CSS =="
 $homeHtml = Get-Page "/"

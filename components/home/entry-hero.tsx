@@ -19,8 +19,9 @@ import QuantitativeUniverse from "@/components/home/quantitative-universe";
  *    - ENTER CN2.DEV → pill button positioned lower-left with generous breathing room.
  * 3. 100% Theme-Aware:
  *    - Seamlessly transitions between dark mode and light mode when the theme toggle is clicked.
- * 4. Preserves 3D Quantitative Universe:
- *    - Live mathematical implied-volatility manifold and depth grid extending across the right and behind.
+ * 4. Preserves Live Orb Universe:
+ *    - Live depth-projected glowing spheres (reference look) with warm bloom,
+ *      spark particles and pointer parallax across the right and behind.
  */
 export default function EntryHero() {
   const router = useRouter();
@@ -45,8 +46,15 @@ export default function EntryHero() {
       role="region"
       aria-label="CN2.DEV AI-Native Systems Architect gateway"
     >
-      {/* ---- 1. Live 3D Mathematical Quantitative Universe (Canvas/WebGL) ---- */}
+      {/* ---- 1. Live Glowing-Orb Universe (Canvas) ---- */}
       <QuantitativeUniverse />
+
+      {/* ---- 1b. Reference-look: neon glow orbs (additive ambience) ---- */}
+      <div className="ref-orbs z-0" aria-hidden="true">
+        <span className="ref-orb ref-orb-1" />
+        <span className="ref-orb ref-orb-2" />
+        <span className="ref-orb ref-orb-3" />
+      </div>
 
       {/* ---- 2. Subtle Vignette & Scrims (Theme-Aware) ---- */}
       <div
@@ -57,6 +65,11 @@ export default function EntryHero() {
         className="pointer-events-none absolute inset-x-0 bottom-0 h-36 z-0 bg-gradient-to-t from-background to-transparent transition-colors duration-500"
         aria-hidden="true"
       />
+
+      {/* ---- 2b. Reference-look: perspective grid floor with glowing horizon ---- */}
+      <div className="ref-floor z-0" aria-hidden="true">
+        <span className="ref-floor-grid" />
+      </div>
 
       {/* ---- 3. Foreground Identity Hierarchy (Grounded Left-Center Layout) ---- */}
       <div className="relative z-10 flex flex-col justify-center min-h-[100dvh] w-full max-w-[1440px] mx-auto px-6 sm:px-10 md:px-14 lg:px-20 pt-16 sm:pt-20 pb-12 pointer-events-none">
@@ -85,7 +98,7 @@ export default function EntryHero() {
           </div>
 
           {/* Core Title: AI-NATIVE SYSTEMS ARCHITECT */}
-          <h2 className="text-foreground font-sans font-extrabold text-xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl tracking-[0.12em] uppercase select-none drop-shadow-[0_2px_12px_rgba(0,0,0,0.4)]">
+          <h2 className="ref-neon text-foreground font-sans font-extrabold text-xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl tracking-[0.12em] uppercase select-none drop-shadow-[0_2px_12px_rgba(0,0,0,0.4)]">
             AI-NATIVE SYSTEMS ARCHITECT
           </h2>
 
@@ -160,25 +173,35 @@ export default function EntryHero() {
         </div>
       </aside>
 
-      {/* ---- 5. Bottom Quantitative Data / Status Telemetry Bar ---- */}
+      {/* ---- 5. Bottom Stat Strip (reference-style divided telemetry cells) ---- */}
       <div
-        className="absolute bottom-4 inset-x-0 z-20 hidden lg:flex items-center justify-between px-10 pointer-events-none select-none text-[10px] font-mono text-muted/70"
+        className="ref-stats absolute bottom-0 inset-x-0 z-20 hidden lg:flex items-stretch px-10 pointer-events-none select-none font-mono"
         aria-hidden="true"
       >
-        <div className="flex items-center gap-4">
-          <span className="inline-flex items-center gap-1.5">
+        <div className="ref-stats-cell flex-1">
+          <span className="ref-stats-label">Kernel</span>
+          <span className="ref-stats-num text-foreground inline-flex items-center gap-2">
             <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
-            <span className="text-foreground/80 font-bold">KERNEL: DETERMINISTIC</span>
+            DETERMINISTIC
           </span>
-          <span className="text-line">|</span>
-          <span className="text-cyan-600 dark:text-cyan-400">dS = μS dt + σS dW</span>
         </div>
-        <div className="flex items-center gap-4">
-          <span>LATENCY: 4.2μs</span>
-          <span className="text-line">|</span>
-          <span>GRID: PARAMETRIC</span>
-          <span className="text-line">|</span>
-          <span className="text-[#ff2a1f]">STOCHASTIC FLOW: ACTIVE</span>
+        <div className="ref-stats-cell flex-1">
+          <span className="ref-stats-label">SDE</span>
+          <span className="ref-stats-num ref-stats-num-sm text-cyan-600 dark:text-cyan-400">
+            dS = μS dt + σS dW
+          </span>
+        </div>
+        <div className="ref-stats-cell flex-1">
+          <span className="ref-stats-label">Latency</span>
+          <span className="ref-stats-num text-foreground">4.2μs</span>
+        </div>
+        <div className="ref-stats-cell flex-1">
+          <span className="ref-stats-label">Grid</span>
+          <span className="ref-stats-num text-foreground">PARAMETRIC</span>
+        </div>
+        <div className="ref-stats-cell flex-1">
+          <span className="ref-stats-label">Flow</span>
+          <span className="ref-stats-num text-[#ff2a1f]">STOCHASTIC ACTIVE</span>
         </div>
       </div>
     </div>
