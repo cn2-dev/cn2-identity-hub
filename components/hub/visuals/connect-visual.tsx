@@ -4,10 +4,10 @@ import SceneCanvas, { pulseAt, rgba, type SceneDraw } from "./scene";
 import { site } from "@/data/site";
 
 /**
- * ConnectVisual â€” communication network.
+ * ConnectVisual Ã¢â‚¬â€ communication network.
  *
  * The only destination visual with real links: every node is an actual
- * channel â€” email, GitHub, LinkedIn, or the enquiry form behind /contact.
+ * channel Ã¢â‚¬â€ email, GitHub, LinkedIn, or the enquiry form behind /contact.
  * Nothing here is decorative; each point opens what it names. Canvas draws
  * the living room around the network; SVG carries the focusable nodes.
  */
@@ -87,8 +87,8 @@ export default function ConnectVisual() {
             className="chan"
             {...(n.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
           >
-            <title>{`Open ${n.label.toLowerCase()} â€” ${n.href}`}</title>
-            {/* focus ring â€” lights on keyboard focus */}
+            <title>{`Open ${n.label.toLowerCase()} Ã¢â‚¬â€ ${n.href}`}</title>
+            {/* focus ring Ã¢â‚¬â€ lights on keyboard focus */}
             <circle className="chan-ring" cx={n.x} cy={n.y} r="23" fill="none" stroke="var(--signal)" strokeWidth="1" opacity="0" />
             <circle className="chan-frame" cx={n.x} cy={n.y} r="16" fill="var(--background)" stroke="var(--research)" strokeWidth="1.6" />
             <circle className="chan-core" cx={n.x} cy={n.y} r="5" fill="var(--research)" />
@@ -101,3 +101,4 @@ export default function ConnectVisual() {
     </div>
   );
 }
+

@@ -14,12 +14,12 @@ import { publishedArticles } from "@/data/articles";
 import { site } from "@/data/site";
 
 /**
- * ProjectWorld — Level 2 of the CN2.DEV architecture.
+ * ProjectWorld â€” Level 2 of the CN2.DEV architecture.
  *
  * One home for one build: a cinematic entrance with the project's own
  * visual signature, a compact sticky navigation, and sections that are
  * exposed only when the project actually has that content. The architecture
- * explorer is the Level-4 graph — components connect to the tests, results,
+ * explorer is the Level-4 graph â€” components connect to the tests, results,
  * limitations and states that belong to them.
  *
  * Everything inside is data-driven: adding a registry entry adopts another
@@ -145,14 +145,14 @@ export default function ProjectWorld({ project }: { project: ArchiveProject }) {
                     className="corner-ticks group inline-flex items-center gap-3 border border-signal/70 bg-signal/10 px-7 py-3.5 label-mono text-signal transition-colors hover:bg-signal hover:text-white"
                   >
                     EXPLORE ARCHITECTURE
-                    <span aria-hidden="true" className="arr-down transition-transform duration-300 group-hover:translate-y-1">↓</span>
+                    <span aria-hidden="true" className="arr-down transition-transform duration-300 group-hover:translate-y-1">â†“</span>
                   </a>
                   <a
                     href="#evidence"
                     className="label-mono group inline-flex items-center gap-3 border border-line-strong px-7 py-3.5 text-foreground transition-colors hover:border-research hover:text-research"
                   >
                     VIEW EVIDENCE
-                    <span aria-hidden="true" className="arr-down transition-transform duration-300 group-hover:translate-y-1">↓</span>
+                    <span aria-hidden="true" className="arr-down transition-transform duration-300 group-hover:translate-y-1">â†“</span>
                   </a>
                   {project.github && (
                     <a
@@ -161,7 +161,7 @@ export default function ProjectWorld({ project }: { project: ArchiveProject }) {
                       rel="noopener noreferrer"
                       className="label-mono inline-flex items-center gap-3 border border-line px-7 py-3.5 text-muted transition-colors hover:border-line-strong hover:text-foreground"
                     >
-                      {project.githubVerified ? "REPOSITORY →" : "GITHUB PROFILE →"}
+                      {project.githubVerified ? "REPOSITORY â†’" : "GITHUB PROFILE â†’"}
                     </a>
                   )}
                 </div>
@@ -197,7 +197,7 @@ export default function ProjectWorld({ project }: { project: ArchiveProject }) {
               <div className="space-y-12">
                 <ArchitectureExplorer steps={detail.architecture} links={world?.componentLinks ?? []} />
                 <div>
-                  <SubHeading>DATA FLOW — ARCHITECTURE DIAGRAM, NOT A MEASUREMENT</SubHeading>
+                  <SubHeading>DATA FLOW â€” ARCHITECTURE DIAGRAM, NOT A MEASUREMENT</SubHeading>
                   <ArchFlow steps={detail.architecture} />
                 </div>
               </div>
@@ -214,7 +214,7 @@ export default function ProjectWorld({ project }: { project: ArchiveProject }) {
                   <BulletList items={detail.approach} tone="research" />
                 </div>
                 <div>
-                  <SubHeading>RESULTS — WITH PROVENANCE</SubHeading>
+                  <SubHeading>RESULTS â€” WITH PROVENANCE</SubHeading>
                   {project.metrics.length > 0 ? (
                     <>
                       <div className="viz-frame max-w-3xl p-4 md:p-6">
@@ -266,11 +266,11 @@ export default function ProjectWorld({ project }: { project: ArchiveProject }) {
                       rel="noopener noreferrer"
                       className="card-depth label-mono inline-block border border-line-strong px-6 py-3 text-foreground transition-colors hover:border-signal hover:text-signal"
                     >
-                      {project.githubVerified ? "INSPECT THE REPOSITORY →" : "GITHUB PROFILE →"}
+                      {project.githubVerified ? "INSPECT THE REPOSITORY â†’" : "GITHUB PROFILE â†’"}
                     </a>
                   </Reveal>
                 )}
-                {/* published, consented feedback about this world — absent until it exists */}
+                {/* published, consented feedback about this world â€” absent until it exists */}
                 <WorkEndorsement kind="project" slug={project.id} />
               </div>
             </Section>
@@ -285,11 +285,11 @@ export default function ProjectWorld({ project }: { project: ArchiveProject }) {
                         href={`/research/${r.id}`}
                         className="card-depth group flex h-full flex-col border border-transparent bg-background p-6 transition-colors hover:bg-surface md:p-8"
                       >
-                        <p className="label-mono text-faint">{r.category} · {r.status}</p>
+                        <p className="label-mono text-faint">{r.category} Â· {r.status}</p>
                         <h3 className="display mt-3 text-xl md:text-2xl">{r.title}</h3>
                         <p className="mt-4 text-sm leading-relaxed text-muted">{r.result}</p>
                         <span className="label-mono mt-auto pt-6 text-research transition-transform duration-300 group-hover:translate-x-1">
-                          OPEN THE ENTRY →
+                          OPEN THE ENTRY â†’
                         </span>
                       </Link>
                     </Reveal>
@@ -300,11 +300,11 @@ export default function ProjectWorld({ project }: { project: ArchiveProject }) {
                         href={`/articles/${a.id}`}
                         className="card-depth group flex h-full flex-col border border-transparent bg-background p-6 transition-colors hover:bg-surface md:p-8"
                       >
-                        <p className="label-mono text-faint">{a.category} · ARTICLE</p>
+                        <p className="label-mono text-faint">{a.category} Â· ARTICLE</p>
                         <h3 className="display mt-3 text-xl md:text-2xl">{a.title}</h3>
                         <p className="mt-4 text-sm leading-relaxed text-muted">{a.dek}</p>
                         <span className="label-mono mt-auto pt-6 text-signal transition-transform duration-300 group-hover:translate-x-1">
-                          READ THE ARTICLE →
+                          READ THE ARTICLE â†’
                         </span>
                       </Link>
                     </Reveal>
@@ -332,7 +332,7 @@ export default function ProjectWorld({ project }: { project: ArchiveProject }) {
                         <h3 className="display mt-3 text-lg md:text-xl">{target.title}</h3>
                         <p className="mt-4 text-sm leading-relaxed text-muted">{rel.reason}</p>
                         <span className="label-mono mt-auto pt-6 text-signal transition-transform duration-300 group-hover:translate-x-1">
-                          ENTER ITS WORLD →
+                          ENTER ITS WORLD â†’
                         </span>
                       </Link>
                     </Reveal>
@@ -353,18 +353,18 @@ export default function ProjectWorld({ project }: { project: ArchiveProject }) {
                 href="/work"
                 className="label-mono border border-line-strong px-6 py-3 text-foreground transition-colors hover:border-signal hover:text-signal"
               >
-                ← ALL PROJECTS
+                â† ALL PROJECTS
               </Link>
               <a
                 href="#overview"
                 className="label-mono border border-line px-6 py-3 text-muted transition-colors hover:border-line-strong hover:text-foreground"
               >
-                ↑ WORLD TOP
+                â†‘ WORLD TOP
               </a>
             </div>
             <div className="flex flex-wrap gap-6">
               <Link href="/research" className="link-line label-mono text-xs text-muted hover:text-research">
-                RESEARCH LIBRARY →
+                RESEARCH LIBRARY â†’
               </Link>
               <a
                 href={site.links.github}
@@ -372,7 +372,7 @@ export default function ProjectWorld({ project }: { project: ArchiveProject }) {
                 rel="noopener noreferrer"
                 className="link-line label-mono text-xs text-muted hover:text-signal"
               >
-                GITHUB →
+                GITHUB â†’
               </a>
             </div>
           </div>
@@ -381,3 +381,4 @@ export default function ProjectWorld({ project }: { project: ArchiveProject }) {
     </article>
   );
 }
+

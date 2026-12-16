@@ -3,12 +3,13 @@ import { site } from '@/data/site';
 import EntryHero from '@/components/home/entry-hero';
 
 export const metadata: Metadata = {
-  title: `${site.name} — ${site.identity}`,
+  title: `${site.name} â€” ${site.identity}`,
   description: site.description,
   alternates: { canonical: '/' },
   openGraph: {
+    url: site.url,
     images: ["/opengraph-image"],
-    title: `${site.name} — ${site.identity}`,
+    title: `${site.name} â€” ${site.identity}`,
     description: site.description,
     type: 'website',
   },
@@ -16,16 +17,16 @@ export const metadata: Metadata = {
 
 
 /**
- * Cinematic entry gateway — single-screen experience for route /.
+ * Cinematic entry gateway â€” single-screen experience for route /.
  * 
  * Transforms the website into two connected experiences:
  * 
- * EXPERIENCE A — THE CINEMATIC ENTRY PAGE (route /)
+ * EXPERIENCE A â€” THE CINEMATIC ENTRY PAGE (route /)
  *   A premium dark computational entrance with 3D portal and human figure.
  *   Fits the viewport with no required scrolling.
- *   Primary CTA: ENTER CN2.DEV → navigates to /hub, the digital headquarters.
+ *   Primary CTA: ENTER CN2.DEV â†’ navigates to /hub, the digital headquarters.
  *
- * EXPERIENCE B — THE PROFESSIONAL PLATFORM (/hub and its destinations)
+ * EXPERIENCE B â€” THE PROFESSIONAL PLATFORM (/hub and its destinations)
  *   Contains the full professional website: personal background, education,
  *   skills, projects, research, capabilities, certifications, contact.
  * 
@@ -34,9 +35,9 @@ export const metadata: Metadata = {
  * professional detail on the entry page.
  */
 export default function HomePage() {
-  // Entry page: / — cinematic gateway only
+  // Entry page: / â€” cinematic gateway only
   // Other routes are rendered by their respective page components
   // (/about, /work, /research, etc.) via Next.js file-based routing
-  // @entry-hero-v2 — cinematic gateway rendering
+  // @entry-hero-v2 â€” cinematic gateway rendering
   return <EntryHero />;
 }

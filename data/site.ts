@@ -1,16 +1,16 @@
 export const site = {
-  /** Primary brand — the professional entity is the person. */
+  /** Primary brand â€” the professional entity is the person. */
   name: "CN2.DEV",
-  /** Secondary brand — the digital platform. */
+  /** Secondary brand â€” the digital platform. */
   identity: "BUKYA NARESH",
   /** System tag used in technical chrome. */
   system: "CN2",
   descriptor: "AI-NATIVE SYSTEMS ARCHITECT",
-  subtitle: "AI · AUTONOMOUS SYSTEMS · FULL-STACK · FINANCIAL & COMPUTE",
+  subtitle: "AI Â· AUTONOMOUS SYSTEMS Â· FULL-STACK Â· FINANCIAL & COMPUTE",
   description:
-    "CN2.dev — the digital headquarters of CN2.DEV. Architecting and building end-to-end AI-native systems—spanning autonomous agents, full-stack platforms, financial infrastructure, quantitative engines, and high-performance compute.",
-  status: "OPEN TO SELECTED WORK · SYSTEMS · COLLABORATION",
-  url: "https://cn2-identity-hub.vercel.app",
+    "AI-Native Systems Architect (CN2.DEV) — deterministic C11/Python runtimes, autonomous multi-agent platforms, quantitative execution engines, low-latency systems.",
+  status: "OPEN TO SELECTED WORK Â· SYSTEMS Â· COLLABORATION",
+  url: "https://cn2.is-a.dev",
   email: "bukyanaresh2003@gmail.com",
   links: {
     github: "https://github.com/cn2-dev",
@@ -38,18 +38,18 @@ export interface NavLeaf {
   code: string;
 }
 
-/** A primary nav entry — optionally a mega-menu group with children. */
+/** A primary nav entry â€” optionally a mega-menu group with children. */
 export interface NavItem extends NavLeaf {
   children?: NavLeaf[];
 }
 
 /**
- * Primary navigation (spec §20, IA v5).
+ * Primary navigation (spec Â§20, IA v5).
  *
  * The six primary destinations, in journey order:
- * BUILDS · SERVICES · EDUCATION & CREDENTIALS · OPEN TO · ABOUT · CONTACT.
+ * BUILDS Â· SERVICES Â· EDUCATION & CREDENTIALS Â· OPEN TO Â· ABOUT Â· CONTACT.
  *
- * The top bar itself stays minimal (brand · search · theme) — this registry
+ * The top bar itself stays minimal (brand Â· search Â· theme) â€” this registry
  * is what the footer index, /links and the command palette render, so the
  * names and the order must match the hub exactly.
  */
@@ -86,7 +86,7 @@ export const primaryNav: NavItem[] = [
   { label: "CONTACT", href: "/contact", code: "16" },
 ];
 
-/** Secondary destinations — carried by the footer index, /links and the command palette. */
+/** Secondary destinations â€” carried by the footer index, /links and the command palette. */
 export const secondaryNav: NavItem[] = [
   { label: "TESTIMONIALS", href: "/testimonials", code: "21" },
   { label: "CV", href: "/cv", code: "18" },
@@ -99,7 +99,7 @@ export const secondaryNav: NavItem[] = [
 export const workRoute = { label: "WORK WITH ME", href: "/work-with-me", code: "17" } as const;
 
 /**
- * Flat index of every destination — the single source of truth for the footer
+ * Flat index of every destination â€” the single source of truth for the footer
  * index and the command palette. Ordered to match the primary nav, then the
  * secondary destinations the bar does not carry.
  */
@@ -143,4 +143,5 @@ export function isActiveNavItem(pathname: string, item: NavItem): boolean {
   if (isActiveRoute(pathname, item.href)) return true;
   return item.children?.some((c) => isActiveRoute(pathname, c.href)) ?? false;
 }
+
 

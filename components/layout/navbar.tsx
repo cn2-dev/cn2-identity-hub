@@ -15,12 +15,12 @@ function cn(...classes: (string | boolean | undefined)[]) {
 }
 
 /**
- * Global navigation — deliberately minimal.
+ * Global navigation â€” deliberately minimal.
  *
  * Entry page (/): brand lockup + search inside the rounded glass panel
  * (home is dark-only, so no theme toggle there).
- * Inner routes: brand lockup · search · light/dark toggle. Nothing else —
- * every destination stays reachable through the command palette (⌘K), the
+ * Inner routes: brand lockup Â· search Â· light/dark toggle. Nothing else â€”
+ * every destination stays reachable through the command palette (âŒ˜K), the
  * footer route index, /links, and the hub page.
  */
 export default function Navbar() {
@@ -47,7 +47,7 @@ export default function Navbar() {
           <div className="mx-auto flex max-w-[1420px] items-center gap-3">
             {/* long rounded panel: thin border, translucent dark, wide padding */}
             <div className="flex min-w-0 flex-1 items-center justify-between gap-3 rounded-[26px] border border-line dark:border-white/15 bg-surface/80 dark:bg-black/45 px-4 py-2.5 backdrop-blur-xl sm:gap-6 sm:px-7 sm:py-3 transition-colors duration-400">
-              {/* LEFT: brand lockup → signed identity portrait */}
+              {/* LEFT: brand lockup â†’ signed identity portrait */}
               <Link
                 href="/identity"
                 className="group flex min-w-0 shrink-0 cursor-pointer flex-col items-start leading-none"
@@ -61,7 +61,7 @@ export default function Navbar() {
               </Link>
 
               {/* CENTER: HOME (active, red + underline, wide screens) and
-                  ABOUT — brand-red like the BUKYA NARESH lockup line, rendered
+                  ABOUT â€” brand-red like the BUKYA NARESH lockup line, rendered
                   at every width so the panel always offers it */}
               <nav
                 className="flex items-center gap-7"
@@ -86,7 +86,7 @@ export default function Navbar() {
               <Link
                 href="/contact"
                 className="group hidden shrink-0 items-center gap-3 rounded-full border border-line dark:border-white/20 bg-foreground/[0.05] dark:bg-white/[0.06] py-1.5 pl-5 pr-1.5 transition-colors duration-200 hover:border-line-strong dark:hover:border-white/35 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#ff2a1f] focus-visible:ring-offset-2 focus-visible:ring-offset-background md:inline-flex"
-                aria-label="Contact — open the contact page"
+                aria-label="Contact â€” open the contact page"
               >
                 <span className="label-mono text-[10px] tracking-[0.18em] text-foreground dark:text-white/85">
                   CONTACT
@@ -133,7 +133,7 @@ export default function Navbar() {
           </div>
         </header>
       ) : (
-        /* ============ INNER PAGES: minimal bar — brand · search · theme ============ */
+        /* ============ INNER PAGES: minimal bar â€” brand Â· search Â· theme ============ */
         <header
           className={cn(
             "fixed inset-x-0 top-0 z-50 border-b transition-all duration-500 print:hidden",
@@ -146,7 +146,7 @@ export default function Navbar() {
               scrolled ? "py-3" : "py-5"
             )}
           >
-            {/* ---- brand lockup: CN2.DEV above BUKYA NARESH — opens /identity ----
+            {/* ---- brand lockup: CN2.DEV above BUKYA NARESH â€” opens /identity ----
                  The identity portrait page drops brand for a photo-only bar */}
             {!isIdentityPage && (
               <Link
@@ -162,7 +162,7 @@ export default function Navbar() {
               </Link>
             )}
 
-            {/* ---- actions: search · theme; the bottom-left BACK control
+            {/* ---- actions: search Â· theme; the bottom-left BACK control
                  returns to wherever the visitor came from ---- */}
             <div className="ml-auto flex shrink-0 items-center gap-2">
               <button
@@ -194,3 +194,4 @@ export default function Navbar() {
     </>
   );
 }
+

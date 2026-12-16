@@ -7,13 +7,13 @@ import CategoryShowcaseList from "@/components/work/category-showcase-list";
 import { WORK_CATEGORIES, getWorksByCategory } from "@/data/works";
 
 export const metadata: Metadata = {
-  title: "Independent Builds — Builds",
+  title: "Independent Builds â€” Builds",
   description:
-    "What I create beyond formal work — autonomous AI assistants, financial intelligence agents, personal workspace daemons, and creative technical prototypes.",
+    "What I create beyond formal work â€” autonomous AI assistants, financial intelligence agents, personal workspace daemons, and creative technical prototypes.",
   alternates: { canonical: "/works/personal-builds" },
   openGraph: {
     images: ["/opengraph-image"],
-    title: "Independent Builds — Builds — Bukya Naresh / CN2.dev",
+    title: "Independent Builds â€” Builds â€” Bukya Naresh / CN2.DEV",
     description: "What I create beyond formal work.",
   },
 };
@@ -68,14 +68,14 @@ export default function PersonalBuildsCategoryPage() {
                   >
                     <span>EXPLORE INDEPENDENT BUILDS</span>
                     <span aria-hidden="true" className="arr-down transition-transform duration-300 group-hover:translate-y-1">
-                      ↓
+                      â†“
                     </span>
                   </a>
                   <Link
                     href="/works"
                     className="label-mono border border-line-strong px-6 py-4 text-xs text-muted transition-colors hover:border-foreground hover:text-foreground"
                   >
-                    ← RETURN TO BUILDS
+                    â† RETURN TO BUILDS
                   </Link>
                 </div>
               </Reveal>
@@ -116,3 +116,4 @@ export default function PersonalBuildsCategoryPage() {
     </>
   );
 }
+

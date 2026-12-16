@@ -13,11 +13,11 @@ import { site } from "@/data/site";
 export const metadata: Metadata = {
     title: "Proof",
     description:
-        "The repositories, research entries and measured figures behind my work — each linked to its source.",
+        "The repositories, research entries and measured figures behind my work â€” each linked to its source.",
     alternates: { canonical: "/proof" },
     openGraph: {
         images: ["/opengraph-image"],
-        title: "Proof — Bukya Naresh / CN2.dev",
+        title: "Proof â€” Bukya Naresh / CN2.DEV",
         description:
             "Public repositories, reproduced research entries and measured figures, each labelled with its method.",
     },
@@ -44,7 +44,7 @@ export default function ProofPage() {
                                 PROOF
                             </p>
                             <p className="label-mono text-faint">
-                                {repos.length} REPOSITORIES · {verifiedResearch.length} VERIFIED ENTRIES
+                                {repos.length} REPOSITORIES Â· {verifiedResearch.length} VERIFIED ENTRIES
                             </p>
                         </div>
                     </Reveal>
@@ -55,7 +55,7 @@ export default function ProofPage() {
                         <Reveal delay={200}>
                             <p className="max-w-2xl text-lg leading-relaxed text-muted md:text-xl">
                                 The repositories, the reproduced research and the measured figures behind my
-                                work — each one labelled for the kind of result it is, and each linked to its
+                                work â€” each one labelled for the kind of result it is, and each linked to its
                                 source.
                             </p>
                         </Reveal>
@@ -63,7 +63,7 @@ export default function ProofPage() {
                             <PosterPlate
                                 variant="vault"
                                 label="PLATE / PROOF"
-                                alt="Illustration: a monolith of stacked record strata — three rows lit blue, one marked red — standing in portal light above a reflective floor."
+                                alt="Illustration: a monolith of stacked record strata â€” three rows lit blue, one marked red â€” standing in portal light above a reflective floor."
                             />
                         </Reveal>
                     </div>
@@ -99,7 +99,7 @@ export default function ProofPage() {
                         <h2 className="display mt-4 text-2xl md:text-4xl">PUBLIC REPOSITORIES</h2>
                         <p className="mt-5 max-w-2xl text-base leading-relaxed text-muted">
                             The code is the final authority on every claim. A verified repository is a
-                            dedicated, public project — systems whose source is held privately are listed
+                            dedicated, public project â€” systems whose source is held privately are listed
                             separately below, with their public verification artifacts.
                         </p>
                     </Reveal>
@@ -117,7 +117,7 @@ export default function ProofPage() {
                                         <span
                                             className={`label-mono ${p.githubVerified ? "text-research" : "text-faint"}`}
                                         >
-                                            {p.githubVerified ? "PUBLIC · VERIFIED" : "PROFILE LINK · NOT DEDICATED"}
+                                            {p.githubVerified ? "PUBLIC Â· VERIFIED" : "PROFILE LINK Â· NOT DEDICATED"}
                                         </span>
                                     </div>
                                     <span className="label-mono mt-3 text-[10px] text-faint">{p.evidenceLabel}</span>
@@ -125,7 +125,7 @@ export default function ProofPage() {
                                         {p.github?.replace("https://", "")}
                                     </span>
                                     <span className="label-mono mt-auto pt-6 text-signal transition-transform duration-300 group-hover:translate-x-1">
-                                        OPEN REPOSITORY →
+                                        OPEN REPOSITORY â†’
                                     </span>
                                 </a>
                             </Reveal>
@@ -144,7 +144,7 @@ export default function ProofPage() {
                                         <div className="min-w-0">
                                             <p className="display text-lg">{p.shortTitle}</p>
                                             <p className="label-mono mt-2 text-[10px] text-faint">
-                                                {p.github?.replace("https://", "")} — ACCESS RESTRICTED
+                                                {p.github?.replace("https://", "")} â€” ACCESS RESTRICTED
                                             </p>
                                         </div>
                                         <p className="max-w-md text-sm leading-relaxed text-muted">
@@ -166,7 +166,7 @@ export default function ProofPage() {
                         <p className="label-mono text-research">REPRODUCIBLE RESEARCH</p>
                         <h2 className="display mt-4 text-2xl md:text-4xl">VERIFIED ENTRIES</h2>
                         <p className="mt-5 max-w-2xl text-base leading-relaxed text-muted">
-                            VERIFIED means the result was reproduced against its artifact — not that it is
+                            VERIFIED means the result was reproduced against its artifact â€” not that it is
                             impressive, only that it holds. Each entry carries its limitation beside the finding.
                         </p>
                     </Reveal>
@@ -181,11 +181,11 @@ export default function ProofPage() {
                                     <h3 className="display mt-3 text-lg md:text-xl">{r.title}</h3>
                                     <p className="mt-4 text-sm leading-relaxed text-muted">{r.result}</p>
                                     <p className="mt-4 border-t border-line pt-4 text-sm leading-relaxed text-faint">
-                                        <span className="label-mono text-[10px] text-signal">LIMITATION — </span>
+                                        <span className="label-mono text-[10px] text-signal">LIMITATION â€” </span>
                                         {r.limitation}
                                     </p>
                                     <span className="label-mono mt-auto pt-6 text-research transition-transform duration-300 group-hover:translate-x-1">
-                                        READ THE ENTRY →
+                                        READ THE ENTRY â†’
                                     </span>
                                 </Link>
                             </Reveal>
@@ -201,7 +201,7 @@ export default function ProofPage() {
                         <p className="label-mono text-signal">LABELLED FIGURES</p>
                         <h2 className="display mt-4 text-2xl md:text-4xl">MEASURED RESULTS</h2>
                         <p className="mt-5 max-w-3xl text-base leading-relaxed text-muted">
-                            Every number below carries the label that says what it is — a backtest, a
+                            Every number below carries the label that says what it is â€” a backtest, a
                             simulation, a self-benchmark. None is presented as live trading performance or as
                             an independent third-party result unless it says so.
                         </p>
@@ -237,7 +237,7 @@ export default function ProofPage() {
                                     {testimonials.map((t) => (
                                         <figure key={t.id} className="bg-background p-6 md:p-8">
                                             <blockquote className="text-base leading-relaxed text-foreground md:text-lg">
-                                                “{t.quote}”
+                                                â€œ{t.quote}â€
                                             </blockquote>
                                             <figcaption className="mt-6">
                                                 <p className="label-mono text-foreground">{t.name}</p>
@@ -250,7 +250,7 @@ export default function ProofPage() {
                                                         rel="noopener noreferrer"
                                                         className="link-line label-mono mt-3 inline-block text-xs text-research"
                                                     >
-                                                        VERIFY →
+                                                        VERIFY â†’
                                                     </a>
                                                 )}
                                             </figcaption>
@@ -261,11 +261,11 @@ export default function ProofPage() {
                                 <div className="corner-ticks max-w-3xl border border-line bg-surface p-8 md:p-10">
                                     <p className="label-mono text-signal">NO TESTIMONIALS PUBLISHED</p>
                                     <p className="mt-4 text-base leading-relaxed text-muted md:text-lg">
-                                        No testimonials are published yet — this space is reserved for genuine
+                                        No testimonials are published yet â€” this space is reserved for genuine
                                         feedback from people I&apos;ve worked with.
                                     </p>
                                     <p className="label-mono mt-6 text-[10px] leading-relaxed text-faint">
-                                        WHAT IS HERE INSTEAD: PUBLIC CODE, REPRODUCIBLE RESEARCH AND MEASURED FIGURES —
+                                        WHAT IS HERE INSTEAD: PUBLIC CODE, REPRODUCIBLE RESEARCH AND MEASURED FIGURES â€”
                                         HOW THE RESULTS ABOVE WERE PRODUCED.
                                     </p>
                                 </div>
@@ -298,14 +298,14 @@ export default function ProofPage() {
                                 <div className="corner-ticks max-w-3xl border border-line bg-surface p-8 md:p-10">
                                     <p className="label-mono text-signal">CREDENTIALS</p>
                                     <p className="mt-4 text-base leading-relaxed text-muted md:text-lg">
-                                        No accredited certifications are listed here yet — my study record is
+                                        No accredited certifications are listed here yet â€” my study record is
                                         documented in full on the certifications page.
                                     </p>
                                     <Link
                                         href="/credentials#study"
                                         className="label-mono mt-6 inline-block border border-line-strong px-6 py-3 text-foreground transition-colors hover:border-signal hover:text-signal"
                                     >
-                                        SEE THE STUDY RECORD →
+                                        SEE THE STUDY RECORD â†’
                                     </Link>
                                 </div>
                             )}
@@ -328,13 +328,13 @@ export default function ProofPage() {
                                     href="/case-studies"
                                     className="label-mono border border-line-strong px-6 py-3 text-foreground transition-colors hover:border-signal hover:text-signal"
                                 >
-                                    CASE STUDIES →
+                                    CASE STUDIES â†’
                                 </Link>
                                 <Link
                                     href="/work-with-me"
                                     className="label-mono border border-line-strong px-6 py-3 text-foreground transition-colors hover:border-signal hover:text-signal"
                                 >
-                                    WORK WITH ME →
+                                    WORK WITH ME â†’
                                 </Link>
                                 <a
                                     href={site.links.github}
@@ -342,7 +342,7 @@ export default function ProofPage() {
                                     rel="noopener noreferrer"
                                     className="label-mono border border-line px-6 py-3 text-muted transition-colors hover:border-line-strong hover:text-foreground"
                                 >
-                                    GITHUB →
+                                    GITHUB â†’
                                 </a>
                             </div>
                         </div>
@@ -352,3 +352,4 @@ export default function ProofPage() {
         </>
     );
 }
+

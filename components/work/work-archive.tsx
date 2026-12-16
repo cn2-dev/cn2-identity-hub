@@ -9,11 +9,11 @@ import { TAG_TONE } from "./project-mark";
 import { archiveCategories, type ArchiveCategory, type ArchiveProject } from "@/data/archive";
 
 /**
- * Level 1 of the CN2.DEV architecture — the project showcase stack.
+ * Level 1 of the CN2.DEV architecture â€” the project showcase stack.
  *
  * Not a grid of identical cards: each build gets a full-width showcase with
  * its own visual signature on one side and its introduction on the other,
- * and one clear action — ENTER PROJECT WORLD. The title and the visual lead
+ * and one clear action â€” ENTER PROJECT WORLD. The title and the visual lead
  * to the same world as the button. The category filter stays real: it
  * filters the stack in place.
  */
@@ -73,7 +73,7 @@ function Showcase({ project, flip }: { project: ArchiveProject; flip: boolean })
         >
           ENTER PROJECT WORLD
           <span aria-hidden="true" className="arr-live transition-transform duration-300 group-hover:translate-x-1">
-            →
+            â†’
           </span>
         </Link>
         {project.github && (
@@ -83,7 +83,7 @@ function Showcase({ project, flip }: { project: ArchiveProject; flip: boolean })
             rel="noopener noreferrer"
             className="link-line label-mono text-xs text-muted hover:text-signal"
           >
-            {project.githubVerified ? "REPOSITORY →" : "PROFILE →"}
+            {project.githubVerified ? "REPOSITORY â†’" : "PROFILE â†’"}
           </a>
         )}
       </div>
@@ -164,7 +164,7 @@ export default function BuildsArchive({ projects }: { projects: ArchiveProject[]
 
       <Reveal delay={80}>
         <p className="label-mono mt-4 text-faint" aria-live="polite">
-          {filtered.length} OF {projects.length} PROJECTS — {active === "ALL" ? "ALL PROJECTS" : `${active} ONLY`}
+          {filtered.length} OF {projects.length} PROJECTS â€” {active === "ALL" ? "ALL PROJECTS" : `${active} ONLY`}
         </p>
       </Reveal>
 
@@ -180,13 +180,13 @@ export default function BuildsArchive({ projects }: { projects: ArchiveProject[]
               onClick={() => setActive("ALL")}
               className="label-mono mt-6 border border-line-strong px-5 py-2.5 text-foreground transition-colors hover:border-signal hover:text-signal"
             >
-              ← SHOW ALL WORK
+              â† SHOW ALL WORK
             </button>
           </div>
         </Reveal>
       )}
 
-      {/* ---- showcase stack — remounts on filter change so rows re-reveal ---- */}
+      {/* ---- showcase stack â€” remounts on filter change so rows re-reveal ---- */}
       <div key={active}>
         {filtered.map((p, i) => (
           <Reveal key={p.id} delay={Math.min(i, 2) * 90}>
@@ -197,3 +197,4 @@ export default function BuildsArchive({ projects }: { projects: ArchiveProject[]
     </div>
   );
 }
+

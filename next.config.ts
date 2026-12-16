@@ -61,6 +61,7 @@ const nextConfig: NextConfig = {
       { source: "/about/capabilities", destination: "/about#capability-map", permanent: true },
       { source: "/resume/systems-backend", destination: "/resume", permanent: true },
       { source: "/resume/ai-engineer", destination: "/resume", permanent: true },
+      { source: "/resume/quantitative-developer", destination: "/resume", permanent: true },
       // Laboratory and Research pages were removed in ef4e445, but dozens of
       // evidence / archive links across the site still point at them. Land
       // those on the journal (research writing) and the catalogue (experiments

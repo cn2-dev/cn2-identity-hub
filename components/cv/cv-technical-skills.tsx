@@ -5,7 +5,7 @@ import { CvChapterSection } from "@/components/cv/cv-layout";
 import { CvGlobe, CvTechPill } from "@/components/cv/cv-visuals";
 
 /**
- * Technology Stack — evidence-backed skills archive, arranged as layered stack bands.
+ * Technology Stack â€” evidence-backed skills archive, arranged as layered stack bands.
  * No percentage ratings: every technology is tied to a system or test suite.
  */
 
@@ -113,11 +113,11 @@ interface StackBand {
   tone: BandTone;
 }
 
-/** Six stack layers holding all seven original categories — nothing is dropped. */
+/** Six stack layers holding all seven original categories â€” nothing is dropped. */
 const stackBands: StackBand[] = [
   {
     label: "Languages",
-    note: "The vocabulary layer — from low-level memory control to typed application code and automation.",
+    note: "The vocabulary layer â€” from low-level memory control to typed application code and automation.",
     categories: ["Programming Languages"],
     tone: "cyan",
   },
@@ -129,7 +129,7 @@ const stackBands: StackBand[] = [
   },
   {
     label: "Data & Databases",
-    note: "Ingestion, validation and replay — correctness treated as an infrastructure property.",
+    note: "Ingestion, validation and replay â€” correctness treated as an infrastructure property.",
     categories: ["Data Engineering"],
     tone: "cyan",
   },
@@ -141,13 +141,13 @@ const stackBands: StackBand[] = [
   },
   {
     label: "Infrastructure",
-    note: "The client runtime — framework, rendering and component infrastructure for interactive systems.",
+    note: "The client runtime â€” framework, rendering and component infrastructure for interactive systems.",
     categories: ["Frontend Engineering"],
     tone: "blue",
   },
   {
     label: "Tools & Workflow",
-    note: "CI, test harnesses and sanitizers — the quality engineering loop around every change.",
+    note: "CI, test harnesses and sanitizers â€” the quality engineering loop around every change.",
     categories: ["DevOps & Tooling"],
     tone: "cyan",
   },
@@ -194,7 +194,7 @@ export function CvTechnicalSkills() {
       number="03"
       title="Technology Stack"
       kicker="Technologies"
-      lead="Seven evidence-backed domains, arranged as a working stack. Every technology is tied to a system, a test suite, or a verified credential — never to a self-reported rating."
+      lead="Seven evidence-backed domains, arranged as a working stack. Every technology is tied to a system, a test suite, or a verified credential â€” never to a self-reported rating."
       tone="research"
       visual={
         <div>
@@ -274,7 +274,7 @@ export function CvTechnicalSkills() {
                     {band.label}
                   </span>
                   <span style={{ display: "block", marginTop: 3, fontSize: 11, color: "var(--cv-dim)" }}>
-                    {categories.map((category) => category.name).join(" · ")}
+                    {categories.map((category) => category.name).join(" Â· ")}
                   </span>
                 </span>
                 <span className="cv-label" style={{ fontSize: 9, whiteSpace: "nowrap" }}>
@@ -290,7 +290,7 @@ export function CvTechnicalSkills() {
                     textAlign: "center",
                   }}
                 >
-                  {open ? "−" : "+"}
+                  {open ? "âˆ’" : "+"}
                 </span>
               </button>
 
@@ -347,7 +347,7 @@ export function CvTechnicalSkills() {
       </div>
 
       <p style={{ marginTop: 16, fontSize: 12, color: "var(--cv-muted)", lineHeight: 1.6 }}>
-        Expand a layer — or select a pill on the globe — to read the evidence behind each technology.
+        Expand a layer â€” or select a pill on the globe â€” to read the evidence behind each technology.
       </p>
     </CvChapterSection>
   );

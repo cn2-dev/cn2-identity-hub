@@ -7,20 +7,20 @@ import PosterPlate from "@/components/viz/poster-plates";
 
 
 export const metadata: Metadata = {
-  title: 'How I Work — Bukya Naresh / CN2.dev',
+  title: 'How I Work â€” Bukya Naresh / CN2.DEV',
   description:
-    'How Bukya Naresh takes on technical work: understand the problem, define requirements, research, design, build, test, validate, deliver and iterate — with clear communication and documented results at every step.',
+    'How Bukya Naresh takes on technical work: understand the problem, define requirements, research, design, build, test, validate, deliver and iterate â€” with clear communication and documented results at every step.',
   alternates: { canonical: '/how-i-work' },
   openGraph: {
     images: ["/opengraph-image"],
-    title: 'How I Work — Bukya Naresh / CN2.dev',
+    title: 'How I Work â€” Bukya Naresh / CN2.DEV',
     description:
-      'How Bukya Naresh takes on technical work: understand the problem, define requirements, research, design, build, test, validate, deliver and iterate — with clear communication and documented results at every step.',
+      'How Bukya Naresh takes on technical work: understand the problem, define requirements, research, design, build, test, validate, deliver and iterate â€” with clear communication and documented results at every step.',
   },
 };
 
 /*
- * How I Work page — clear process for potential clients and collaborators.
+ * How I Work page â€” clear process for potential clients and collaborators.
  */
 export default function HowIWorkPage() {
   return (
@@ -50,7 +50,7 @@ export default function HowIWorkPage() {
                 edge cases, validate the results, deliver with documentation,
                 and iterate on feedback.
                 Every claim stays checkable, every limitation is documented,
-                and each figure comes with its method — so results can be
+                and each figure comes with its method â€” so results can be
                 challenged without anyone taking them on faith.
               </p>
             </Reveal>
@@ -70,21 +70,21 @@ export default function HowIWorkPage() {
         <div className='mx-auto max-w-[1440px] px-5 sm:px-8'>
           <Reveal>
             <h2 className='display text-3xl md:text-5xl'>THE PROCESS</h2>
-            <p className='label-mono text-faint'>EVIDENCE · REQUIREMENTS · TESTING · COMMUNICATION · HONESTY</p>
+            <p className='label-mono text-faint'>EVIDENCE Â· REQUIREMENTS Â· TESTING Â· COMMUNICATION Â· HONESTY</p>
           </Reveal>
           <div className='mt-12 grid gap-px bg-line md:grid-cols-2 lg:grid-cols-3'>
             {
               [
-                { step: 'DISCOVER', icon: '🔍', detail: 'Understand the genuine problem through research-first dialogue.' },
-                { step: 'DEFINE', icon: '🎯', detail: 'Set clear, measurable requirements and success criteria.' },
-                { step: 'RESEARCH', icon: '📚', detail: 'Investigate existing knowledge and identify knowledge gaps.' },
-                { step: 'SPECIFY', icon: '📝', detail: 'Create detailed technical specifications and architecture plans.' },
-                { step: 'DESIGN', icon: '🎨', detail: 'Design systems and components with precision and clarity.' },
-                { step: 'BUILD', icon: '🔧', detail: 'Build functional prototypes and minimum viable systems.' },
-                { step: 'TEST', icon: '✅', detail: 'Rigorously test against requirements and edge cases.' },
-                { step: 'VALIDATE', icon: '🔬', detail: 'Validate results with independent verification when possible.' },
-                { step: 'DELIVER', icon: '📦', detail: 'Deliver working systems with clear documentation and evidence.' },
-                { step: 'ITERATE', icon: '🔄', detail: 'Incorporate feedback and improve based on real-world usage.' },
+                { step: 'DISCOVER', icon: 'ðŸ”', detail: 'Understand the genuine problem through research-first dialogue.' },
+                { step: 'DEFINE', icon: 'ðŸŽ¯', detail: 'Set clear, measurable requirements and success criteria.' },
+                { step: 'RESEARCH', icon: 'ðŸ“š', detail: 'Investigate existing knowledge and identify knowledge gaps.' },
+                { step: 'SPECIFY', icon: 'ðŸ“', detail: 'Create detailed technical specifications and architecture plans.' },
+                { step: 'DESIGN', icon: 'ðŸŽ¨', detail: 'Design systems and components with precision and clarity.' },
+                { step: 'BUILD', icon: 'ðŸ”§', detail: 'Build functional prototypes and minimum viable systems.' },
+                { step: 'TEST', icon: 'âœ…', detail: 'Rigorously test against requirements and edge cases.' },
+                { step: 'VALIDATE', icon: 'ðŸ”¬', detail: 'Validate results with independent verification when possible.' },
+                { step: 'DELIVER', icon: 'ðŸ“¦', detail: 'Deliver working systems with clear documentation and evidence.' },
+                { step: 'ITERATE', icon: 'ðŸ”„', detail: 'Incorporate feedback and improve based on real-world usage.' },
               ].map((item, i, arr) => {
                 const next = arr[i + 1];
                 return (
@@ -106,7 +106,7 @@ export default function HowIWorkPage() {
                     {item.detail}
                   </span>
                   <span className='label-mono mt-auto pt-6 text-signal transition-transform duration-300 group-hover:translate-x-1'>
-                    {next ? 'NEXT STEP →' : 'START THE CONVERSATION →'}
+                    {next ? 'NEXT STEP â†’' : 'START THE CONVERSATION â†’'}
                   </span>
                 </Link>
               </Reveal>
@@ -128,7 +128,7 @@ export default function HowIWorkPage() {
                 <h3 className='display mt-4 text-xl'>DOCUMENTED WORK</h3>
               </Reveal>
               <p className='mt-4 text-base leading-relaxed text-muted'>
-                Every claim points to work you can open — the builds, the lab
+                Every claim points to work you can open â€” the builds, the lab
                 instruments, the research entries. Results are labelled for what
                 they are: backtested, simulated, measured, or illustrative.
               </p>
@@ -136,7 +136,7 @@ export default function HowIWorkPage() {
                 href='/proof'
                 className='label-mono mt-6 inline-block border border-line-strong px-6 py-3 text-foreground transition-colors hover:border-signal hover:text-signal'
               >
-                SEE THE PROOF →
+                SEE THE PROOF â†’
               </Link>
             </div>
             <div>
@@ -152,7 +152,7 @@ export default function HowIWorkPage() {
                 href='/research'
                 className='label-mono mt-6 inline-block border border-line-strong px-6 py-3 text-foreground transition-colors hover:border-research hover:text-research'
               >
-                SEE THE RESEARCH →
+                SEE THE RESEARCH â†’
               </Link>
             </div>
           </div>
@@ -173,19 +173,19 @@ export default function HowIWorkPage() {
                   href='/work'
                   className='label-mono border border-line-strong px-6 py-3 text-foreground transition-colors hover:border-signal hover:text-signal'
                 >
-                  BUILDS →
+                  BUILDS â†’
                 </Link>
                 <Link
                   href='/lab'
                   className='label-mono border border-line-strong px-6 py-3 text-foreground transition-colors hover:border-signal hover:text-signal'
                 >
-                  ENTER LAB →
+                  ENTER LAB â†’
                 </Link>
                 <Link
                   href='/work-with-me'
                   className='label-mono border border-line-strong px-6 py-3 text-foreground transition-colors hover:border-signal hover:text-signal'
                 >
-                  WORK WITH ME →
+                  WORK WITH ME â†’
                 </Link>
               </div>
             </div>
@@ -195,3 +195,4 @@ export default function HowIWorkPage() {
     </>
   );
 }
+

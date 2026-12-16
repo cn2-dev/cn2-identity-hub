@@ -3,7 +3,7 @@
  *
  * Hard rule for this file: nothing is listed here that was not actually earned.
  * Every entry in `credentials` is an issued certificate recorded from the
- * document itself — named provider, printed date, printed identifier, and a
+ * document itself â€” named provider, printed date, printed identifier, and a
  * verification link where the provider issues one. Fields the certificate does
  * not print are simply omitted. Certificates of participation say participation;
  * durations appear as printed.
@@ -65,7 +65,7 @@ export interface CredentialRecord {
 export const credentials: CredentialRecord[] = [
   {
     id: "cs50ai-artificial-intelligence",
-    provider: "CS50 — Harvard University",
+    provider: "CS50 â€” Harvard University",
     program: "CS50AI: Introduction to Artificial Intelligence with Python",
     state: "VERIFIED",
     date: "2026-11-11",
@@ -110,20 +110,20 @@ export const credentials: CredentialRecord[] = [
     relatedProject: "qrsip",
     relatedResearch: "promotion-gates",
     relatedCaseStudy: {
-      label: "CS50 AI — Twelve Applied AI Projects",
+      label: "CS50 AI â€” Twelve Applied AI Projects",
       href: "/works/cs50-ai",
     },
     notes: [
-      "Certificate issued November 11, 2026 — awarded from Cambridge, Massachusetts, as printed on the document.",
+      "Certificate issued November 11, 2026 â€” awarded from Cambridge, Massachusetts, as printed on the document.",
       "Signed by David J. Malan, Gordon McKay Professor of the Practice of Computer Science, Harvard University.",
       "All 12/12 projects completed.",
       "The verification URL printed on the certificate and encoded in its QR matches this record.",
-      "Not a Harvard degree — professional certificate programme.",
+      "Not a Harvard degree â€” professional certificate programme.",
     ],
   },
   {
     id: "cs50x-introduction-to-computer-science",
-    provider: "CS50 — Harvard University",
+    provider: "CS50 â€” Harvard University",
     program: "CS50x: Introduction to Computer Science",
     state: "VERIFIED",
     date: "2026-10-28",
@@ -170,10 +170,10 @@ export const credentials: CredentialRecord[] = [
     program: "Data Science Lab",
     state: "VERIFIED",
     date: "2026-10-15",
-    topics: ["Data science lab — applied, project-based completion programme"],
+    topics: ["Data science lab â€” applied, project-based completion programme"],
     skills: ["Data science applied end to end in a lab setting"],
     learned:
-      "Working through the lab end to end turned data into an analysis that had to stand on its own evidence — every step producing something inspectable, not just described.",
+      "Working through the lab end to end turned data into an analysis that had to stand on its own evidence â€” every step producing something inspectable, not just described.",
     assessment: "Certificate of Completion issued by WorldQuant University.",
     certificateUrl: "/credentials/worldquant-data-science-lab.pdf",
     verificationMethod: "CERTIFICATE DOCUMENT",
@@ -192,10 +192,10 @@ export const credentials: CredentialRecord[] = [
     date: "2026-10-11",
     credentialId: "DT1174",
     certificateImage: "/certificates/datateach-genai-internship-certificate.png",
-    topics: ["Generative AI — internship programme"],
+    topics: ["Generative AI â€” internship programme"],
     skills: ["Generative AI applied in an internship setting"],
     learned:
-      "Building with generative AI in an internship format — the difference between prompting a model and shipping something around one.",
+      "Building with generative AI in an internship format â€” the difference between prompting a model and shipping something around one.",
     assessment: "Certificate of completion issued for the internship programme.",
     verificationMethod: "CERTIFICATE DOCUMENT",
     relatedProject: "qrsip",
@@ -220,11 +220,11 @@ export const credentials: CredentialRecord[] = [
   },
   {
     id: "reliance-ai-data-engineer",
-    provider: "Reliance Foundation Skilling Academy — via Skill India Digital (NSDC)",
+    provider: "Reliance Foundation Skilling Academy â€” via Skill India Digital (NSDC)",
     program: "AI Data Engineer Certificate Programme",
     state: "VERIFIED",
     date: "2026-07-03",
-    topics: ["AI data engineering — 210-hour certificate programme"],
+    topics: ["AI data engineering â€” 210-hour certificate programme"],
     skills: ["AI data engineering"],
     learned:
       "The 210-hour programme put structure around data engineering for AI systems: pipelines designed for models, not just reports.",
@@ -238,18 +238,18 @@ export const credentials: CredentialRecord[] = [
   },
   {
     id: "sfj-generative-ai-ml",
-    provider: "SFJ Business Solutions — via Skill India Digital Hub (NSDC)",
-    program: "Introduction on Generative AI – Artificial Intelligence and Machine Learning",
+    provider: "SFJ Business Solutions â€” via Skill India Digital Hub (NSDC)",
+    program: "Introduction on Generative AI â€“ Artificial Intelligence and Machine Learning",
     state: "VERIFIED",
     date: "2026-07-03",
     topics: [
       "Generative AI",
       "Artificial intelligence and machine learning",
-      "Aligned to QP SSC/Q8108 · NSQF level 7",
+      "Aligned to QP SSC/Q8108 Â· NSQF level 7",
     ],
     skills: ["Generative AI, AI and machine learning (NSQF 7 alignment)"],
     learned:
-      "Fifteen hours structured around what generative AI is actually doing under the hood — the machine-learning foundations that keep the hype honest.",
+      "Fifteen hours structured around what generative AI is actually doing under the hood â€” the machine-learning foundations that keep the hype honest.",
     assessment: "Certificate of Participation for the 15-hour online skilling course.",
     verificationMethod: "ISSUER LINK",
     relatedProject: "qrsip",
@@ -260,14 +260,14 @@ export const credentials: CredentialRecord[] = [
   },
   {
     id: "nasscom-ai-devops-analyst",
-    provider: "NASSCOM — via Skill India Digital Hub (NSDC)",
+    provider: "NASSCOM â€” via Skill India Digital Hub (NSDC)",
     program: "AI DevOps Analyst",
     state: "VERIFIED",
     date: "2026-07-03",
-    topics: ["AI DevOps — online skilling course"],
+    topics: ["AI DevOps â€” online skilling course"],
     skills: ["AI DevOps (course exposure)"],
     learned:
-      "It gave me the vocabulary of AI delivery pipelines — the names for things I was already assembling by hand.",
+      "It gave me the vocabulary of AI delivery pipelines â€” the names for things I was already assembling by hand.",
     assessment: "Certificate of Participation for the 1-hour online skilling course.",
     verificationMethod: "ISSUER LINK",
     relatedProject: "market-data-replay",
@@ -278,13 +278,13 @@ export const credentials: CredentialRecord[] = [
   },
   {
     id: "nsdc-data-engineering-analyst",
-    provider: "National Skill Development Corporation (NSDC) — Skill India Digital Hub",
+    provider: "National Skill Development Corporation (NSDC) â€” Skill India Digital Hub",
     program: "Data Engineering Analyst",
     state: "VERIFIED",
     date: "2025-08-07",
     credentialId: "NSDC/DE/2025/100190",
     topics: [
-      "National Occupational Standards — Data Engineering and Analysis (SSC/Q1005), version 4.0",
+      "National Occupational Standards â€” Data Engineering and Analysis (SSC/Q1005), version 4.0",
     ],
     skills: ["Data engineering and analysis as defined by the Skill India occupational standard"],
     learned:
@@ -308,7 +308,7 @@ export const credentials: CredentialRecord[] = [
     topics: ["Python", "Data structures and algorithms"],
     skills: ["Data structures and algorithms implemented in Python"],
     learned:
-      "Revisiting data structures and algorithms in Python made the everyday implementation choices — when a dict, when a list, when a heap — deliberate instead of habitual.",
+      "Revisiting data structures and algorithms in Python made the everyday implementation choices â€” when a dict, when a list, when a heap â€” deliberate instead of habitual.",
     assessment: "Course completion certificate for the Python DSA track.",
     verificationMethod: "CERTIFICATE DOCUMENT",
     relatedProject: "bustub-engine",
@@ -342,7 +342,7 @@ export const credentialBadges: CredentialBadge[] = [
     status: "COMPLETED",
     image: "/images/badge-wqu-data-science-application.png",
     imageAlt:
-      "WorldQuant University digital badge — Data Science Application, Completed",
+      "WorldQuant University digital badge â€” Data Science Application, Completed",
     credentialId: "wqu-data-science-lab",
   },
 ];
@@ -351,7 +351,7 @@ export interface StudyTrack {
   id: string;
   index: string;
   title: string;
-  state: "ONGOING" | "PLANNED";
+  state: "ONGOING" | "PLANNED" | "COMPLETED";
   focus: string;
   method: string[];
   evidenceProject?: string;
@@ -362,7 +362,7 @@ export interface StudyTrack {
  * Self-directed study, evidenced by the archive.
  *
  * These are NOT credentials. They carry no provider, no certificate and no
- * assessment — they are a record of what is being studied and, crucially, of
+ * assessment â€” they are a record of what is being studied and, crucially, of
  * where that study has already produced working systems.
  */
 export const studyTracks: StudyTrack[] = [
@@ -414,7 +414,7 @@ export const studyTracks: StudyTrack[] = [
   {
     id: "systems-performance",
     index: "04",
-    title: "SYSTEMS PERFORMANCE — C11 & POSIX",
+    title: "SYSTEMS PERFORMANCE â€” C11 & POSIX",
     state: "ONGOING",
     focus:
       "Learning low-level throughput engineering: memory-mapped I/O, eliminating serialization, and measuring honestly on a published harness.",
@@ -455,6 +455,20 @@ export const studyTracks: StudyTrack[] = [
     evidenceProject: "market-data-replay",
     evidenceResearch: "decimal-arithmetic",
   },
+  {
+    id: "aws-dop-c02-training-plan",
+    index: "07",
+    title: "AWS CERTIFIED DEVOPS ENGINEER – PROFESSIONAL (DOP-C02)",
+    state: "COMPLETED",
+    focus:
+      "AWS Skill Builder training plan for the DevOps Engineer – Professional (DOP-C02) certification — completed training plan, not an active AWS certification.",
+    method: [
+      "Completed the AWS Skill Builder DevOps Engineer – Professional (DOP-C02) training plan.",
+      "Covered CI/CD, infrastructure as code, monitoring, logging, and high-availability operations on AWS.",
+      "Explicitly a completed training plan — not an issued or active AWS certification.",
+    ],
+    evidenceProject: "nanocore",
+  },
 ];
 
 export interface FormalEducationRecord {
@@ -485,38 +499,38 @@ export const formalEducation: FormalEducationRecord[] = [
   },
   {
     id: "tsbie-intermediate",
-    degree: "Intermediate (10+2) — Second Year (General)",
+    degree: "Intermediate (10+2) â€” Second Year (General)",
     institution: "Telangana State Board of Intermediate Education (TGBIE), Hyderabad",
     status: "COMPLETED",
-    standing: "March 2024 · BiPC · English Medium",
+    standing: "March 2024 Â· BiPC Â· English Medium",
     rollNumber: "2445217862",
-    score: "B Grade · 740 / 1000",
+    score: "B Grade Â· 740 / 1000",
     verificationUrl: "https://tgbie.cgg.gov.in",
-    verificationLabel: "VERIFY INTER MEMO ON TGBIE PORTAL ↗",
+    verificationLabel: "VERIFY INTER MEMO ON TGBIE PORTAL â†—",
     note: "Completed the Intermediate Public Examination (March 2024). Use Roll / Regd. No. 2445217862 on the official Telangana State Board of Intermediate Education portal to view or verify the marks memo.",
   },
   {
     id: "bse-ssc-vocational",
-    degree: "S.S.C. Vocational Course — IT / ITeS",
-    institution: "Board of Secondary Education, Telangana State · TS Model School, Sirikonda",
+    degree: "S.S.C. Vocational Course â€” IT / ITeS",
+    institution: "Board of Secondary Education, Telangana State Â· TS Model School, Sirikonda",
     status: "COMPLETED",
-    standing: "May 2022 · First Division",
+    standing: "May 2022 Â· First Division",
     rollNumber: "2205502127",
     score: "75 / 100",
     verificationUrl: "https://bse.telangana.gov.in",
-    verificationLabel: "VERIFY ON BSE TELANGANA PORTAL ↗",
+    verificationLabel: "VERIFY ON BSE TELANGANA PORTAL â†—",
     note: "Completed the S.S.C. Vocational Course in Information Technology & ITeS (May 2022). Use Roll No. 2205502127 on the official Board of Secondary Education, Telangana portal.",
   },
   {
     id: "bse-ssc-regular",
-    degree: "Secondary School Certificate (SSC — Regular)",
-    institution: "Board of Secondary Education, Telangana State · TS Model School, Sirikonda",
+    degree: "Secondary School Certificate (SSC â€” Regular)",
+    institution: "Board of Secondary Education, Telangana State Â· TS Model School, Sirikonda",
     status: "COMPLETED",
-    standing: "May 2022 · English Medium",
+    standing: "May 2022 Â· English Medium",
     rollNumber: "2205112157",
     score: "CGPA 8.7",
     verificationUrl: "https://bse.telangana.gov.in",
-    verificationLabel: "VIEW / VERIFY SSC MEMO ONLINE ↗",
+    verificationLabel: "VIEW / VERIFY SSC MEMO ONLINE â†—",
     note: "Completed the Secondary School Certificate Examination (May 2022) with 8.7 CGPA. Tap the official portal link with Roll No. 2205112157 to view or verify the SSC memo online.",
   },
 ];
@@ -528,6 +542,7 @@ export const credentialStates: { state: CredentialState; meaning: string }[] = [
   {
     state: "VERIFIED",
     meaning:
-      "Independently checkable — either through an issuer verification link, or through the issued certificate document itself, which is held and viewable here. Each record declares which of the two applies.",
+      "Independently checkable â€” either through an issuer verification link, or through the issued certificate document itself, which is held and viewable here. Each record declares which of the two applies.",
   },
 ];
+

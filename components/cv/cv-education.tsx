@@ -142,7 +142,7 @@ export function CvEducation() {
       <div className="cv-timeline">
         {studyTracks.map((track) => (
           <div className="cv-timeline-item" key={track.id}>
-            <span className="cv-timeline-date">{track.index} / 06 · ONGOING</span>
+            <span className="cv-timeline-date">{track.index} / {studyTracks.length} · {track.state}</span>
             <h3
               style={{
                 marginTop: 8,

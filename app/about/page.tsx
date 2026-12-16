@@ -12,14 +12,14 @@ import { aiStages, systemsStages } from "@/data/about";
 import { site } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "About — CN2.DEV",
+  title: "About â€” CN2.DEV",
   description:
-    "Bukya Naresh — AI-Native Systems Architect. Professional identity: systems engineering, financial technology, AI engineering. Who I am, how I think, how I work, how I use AI, my capabilities, vision, and principles.",
+    "Bukya Naresh â€” AI-Native Systems Architect. Professional identity: systems engineering, financial technology, AI engineering. Who I am, how I think, how I work, how I use AI, my capabilities, vision, and principles.",
   alternates: { canonical: "/about" },
   openGraph: {
-    title: "About — Bukya Naresh / CN2.DEV",
+    title: "About â€” Bukya Naresh / CN2.DEV",
     description:
-      "I think in systems. I build what's possible — infrastructure finance, data, software, and AI-accelerated automation.",
+      "I think in systems. I build what's possible â€” infrastructure finance, data, software, and AI-accelerated automation.",
     images: [
       {
         url: "/images/about-cosmos.png",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   },
 };
 
-/* ── Section heading shell ───────────────────────────────────────────── */
+/* â”€â”€ Section heading shell â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 
 function ChapterHead({
   eyebrow,
@@ -113,12 +113,12 @@ function CapabilityCard({
 export default function AboutPage() {
   return (
     <div className="relative min-h-screen w-full bg-background transition-colors duration-500">
-      {/* ── Continuous living computational systems universe ── */}
+      {/* â”€â”€ Continuous living computational systems universe â”€â”€ */}
       <div className="pointer-events-none fixed inset-0 z-0 overflow-hidden" aria-hidden="true">
         <SystemsUniverse />
       </div>
 
-      {/* ── Atmospheric layer ── */}
+      {/* â”€â”€ Atmospheric layer â”€â”€ */}
       <div className="pointer-events-none fixed inset-0 z-0 overflow-hidden cn2-depth-layer cn2-diffuse" data-cn2-depth="" style={{ "--cn2-depth-k": 0.4 } as React.CSSProperties} aria-hidden="true">
         <div className="absolute inset-0 grid-field opacity-70" />
         <div className="absolute -left-[20vw] -top-[10vh] h-[75vh] w-[75vw] rounded-full bg-[radial-gradient(closest-side,rgba(22,119,255,0.16),transparent)] blur-2xl" />
@@ -127,11 +127,11 @@ export default function AboutPage() {
       </div>
 
       <div className="relative z-10">
-        {/* ──────────────────────────────────────────────────────────
-             SECTION 01 — IDENTITY (Cinematic Hero)
-             ────────────────────────────────────────────────────────── */}
+        {/* â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+             SECTION 01 â€” IDENTITY (Cinematic Hero)
+             â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */}
         <section id="identity" className="relative min-h-dvh w-full overflow-hidden">
-          <div className="pointer-events-none absolute inset-y-0 left-0 z-10 hidden w-[64%] bg-gradient-to-r from-black/85 via-black/50 to-transparent md:block" aria-hidden="true" />
+          <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-[64%] bg-gradient-to-r from-black/85 via-black/50 to-transparent" aria-hidden="true" />
           <div className="pointer-events-none absolute inset-x-0 top-0 z-10 h-24 bg-gradient-to-b from-black/50 to-transparent" aria-hidden="true" />
 
           <div className="relative z-20 px-6 pb-10 pt-28 md:absolute md:left-0 md:top-0 md:flex md:h-full md:w-[54%] md:items-center md:px-14 md:pb-0 md:pt-0 lg:px-20">
@@ -151,7 +151,7 @@ export default function AboutPage() {
               </Reveal>
               <Reveal delay={140}>
                 <p className="mt-8 max-w-[26rem] text-sm leading-relaxed text-white/75">
-                  I am Bukya Naresh — an AI-Native Systems Architect who engineers
+                  I am Bukya Naresh â€” an AI-Native Systems Architect who engineers
                   AI-native systems spanning autonomous agents, full-stack platforms,
                   financial infrastructure, quantitative engines, and high-performance
                   compute.
@@ -160,7 +160,7 @@ export default function AboutPage() {
                   My work sits at the convergence of AI & intelligent systems,
                   software & digital products, computational & financial systems,
                   and enterprise & industrial infrastructure. I design, build, and
-                  validate complete systems — with evidence, not narrative.
+                  validate complete systems â€” with evidence, not narrative.
                 </p>
               </Reveal>
               <Reveal delay={220}>
@@ -169,10 +169,10 @@ export default function AboutPage() {
                     EXPLORE MY CAPABILITIES
                   </Link>
                   <Link href="#mindset" className="label-mono border border-white/25 px-4 py-2.5 text-[10px] text-white/85 transition-colors duration-300 hover:border-white/60 hover:text-white">
-                    HOW I THINK ↓
+                    HOW I THINK â†“
                   </Link>
                   <Link href="/cv" className="label-mono border border-white/25 px-4 py-2.5 text-[10px] text-white/85 transition-colors duration-300 hover:border-white/60 hover:text-white">
-                    OPEN MY CV ↗
+                    OPEN MY CV â†—
                   </Link>
                 </div>
               </Reveal>
@@ -180,28 +180,28 @@ export default function AboutPage() {
           </div>
         </section>
 
-        {/* ──────────────────────────────────────────────────────────
-             SECTION 01B — WHAT WE DO (Infrastructure Innovation)
-             ────────────────────────────────────────────────────────── */}
+        {/* â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+             SECTION 01B â€” WHAT WE DO (Infrastructure Innovation)
+             â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */}
         <section id="what-we-do" className="scroll-mt-20 border-t border-line/60 bg-background/80 backdrop-blur-md">
           <div className="mx-auto max-w-[1440px] px-5 py-20 sm:px-8 md:py-28">
             <ChapterHead
               eyebrow="WHAT WE DO"
               lines={["AI-NATIVE SYSTEMS ARCHITECTURE"]}
-              support="Architecting and building end-to-end AI-native systems — spanning autonomous agents, full-stack platforms, financial infrastructure, quantitative engines, and high-performance compute."
+              support="Architecting and building end-to-end AI-native systems â€” spanning autonomous agents, full-stack platforms, financial infrastructure, quantitative engines, and high-performance compute."
             />
           </div>
         </section>
 
-        {/* ──────────────────────────────────────────────────────────
-             SECTION 02 — WHO I AM (Identity disciplines)
-             ────────────────────────────────────────────────────────── */}
+        {/* â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+             SECTION 02 â€” WHO I AM (Identity disciplines)
+             â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */}
         <section id="what-i-do" className="scroll-mt-20 border-t border-line/60 bg-background/80 backdrop-blur-md">
           <div className="mx-auto max-w-[1440px] px-5 py-20 sm:px-8 md:py-28">
             <ChapterHead
               eyebrow="WHO I AM"
-              lines={["AI & INTELLIGENT SYSTEMS · SOFTWARE & DIGITAL PRODUCTS · COMPUTATIONAL & FINANCIAL SYSTEMS · ENTERPRISE & INDUSTRIAL SYSTEMS"]}
-              support="My disciplines connect through systems thinking. Systems intelligence, structural reasoning, software, data, and intelligent automation — I build the bridges between them so complex ideas become useful, measurable, and increasingly automated systems."
+              lines={["AI & INTELLIGENT SYSTEMS Â· SOFTWARE & DIGITAL PRODUCTS Â· COMPUTATIONAL & FINANCIAL SYSTEMS Â· ENTERPRISE & INDUSTRIAL SYSTEMS"]}
+              support="My disciplines connect through systems thinking. Systems intelligence, structural reasoning, software, data, and intelligent automation â€” I build the bridges between them so complex ideas become useful, measurable, and increasingly automated systems."
             />
             <div className="mt-16 grid gap-3 md:grid-cols-2 lg:grid-cols-4">
               {[
@@ -231,15 +231,15 @@ export default function AboutPage() {
           </div>
         </section>
 
-        {/* ──────────────────────────────────────────────────────────
-             SECTION 03 — HOW I THINK (Mindset diagram)
-             ────────────────────────────────────────────────────────── */}
+        {/* â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+             SECTION 03 â€” HOW I THINK (Mindset diagram)
+             â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */}
         <section id="mindset" className="scroll-mt-20 border-t border-line/60 bg-surface/75 backdrop-blur-md">
           <div className="mx-auto max-w-[1440px] px-5 py-20 sm:px-8 md:py-28">
             <ChapterHead
               eyebrow="HOW I THINK"
               lines={["I DON&apos;T JUST LOOK AT THE PROBLEM.", "I LOOK AT THE SYSTEM BEHIND IT."]}
-              support="I want to understand why something happens, which variables influence it, how its components interact, and what would make a solution reliable. Whether the subject is a market, a data problem, a piece of software, or an AI workflow — the underlying logic comes before the approach."
+              support="I want to understand why something happens, which variables influence it, how its components interact, and what would make a solution reliable. Whether the subject is a market, a data problem, a piece of software, or an AI workflow â€” the underlying logic comes before the approach."
             />
             <Reveal className="mt-14">
               <MindsetDiagram />
@@ -247,15 +247,15 @@ export default function AboutPage() {
           </div>
         </section>
 
-        {/* ──────────────────────────────────────────────────────────
-             SECTION 04 — HOW I WORK (Systems process chain)
-             ────────────────────────────────────────────────────────── */}
+        {/* â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+             SECTION 04 â€” HOW I WORK (Systems process chain)
+             â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */}
         <section id="how-i-work" className="scroll-mt-20 border-t border-line/60 bg-background/80 backdrop-blur-md">
           <div className="mx-auto max-w-[1440px] px-5 py-20 sm:px-8 md:py-28">
             <ChapterHead
               eyebrow="HOW I WORK"
               lines={["FROM THINKING TO EXECUTION.", "IDEAS ARE THE BEGINNING. SYSTEMS MAKE THEM USEFUL."]}
-              support="One process connects the disciplines: reasoning to implementation, implementation to evidence — follow it as you scroll, or select any stage directly."
+              support="One process connects the disciplines: reasoning to implementation, implementation to evidence â€” follow it as you scroll, or select any stage directly."
             />
             <Reveal className="mt-16">
               <ProcessChain stages={systemsStages} accent="signal" />
@@ -263,15 +263,15 @@ export default function AboutPage() {
           </div>
         </section>
 
-        {/* ──────────────────────────────────────────────────────────
-             SECTION 05 — HOW I USE AI (Human-directed AI pipeline)
-             ────────────────────────────────────────────────────────── */}
+        {/* â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+             SECTION 05 â€” HOW I USE AI (Human-directed AI pipeline)
+             â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */}
         <section id="how-i-use-ai" className="scroll-mt-20 border-t border-line/60 bg-surface/75 backdrop-blur-md">
           <div className="mx-auto max-w-[1440px] px-5 py-20 sm:px-8 md:py-28">
             <ChapterHead
               eyebrow="HOW I USE AI"
               lines={["I DEFINE THE DIRECTION.", "AI ACCELERATES THE EXECUTION."]}
-              support="I see AI as a way to extend human capability — never a replacement for understanding the problem. The objective, the constraints, and the final decision stay human; verification determines whether the work earns trust."
+              support="I see AI as a way to extend human capability â€” never a replacement for understanding the problem. The objective, the constraints, and the final decision stay human; verification determines whether the work earns trust."
             />
             <Reveal className="mt-16">
               <ProcessChain stages={aiStages} accent="research" />
@@ -279,9 +279,9 @@ export default function AboutPage() {
           </div>
         </section>
 
-        {/* ──────────────────────────────────────────────────────────
-             SECTION 06 — MY CAPABILITIES (Constellation)
-             ────────────────────────────────────────────────────────── */}
+        {/* â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+             SECTION 06 â€” MY CAPABILITIES (Constellation)
+             â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */}
         <section id="capabilities" className="scroll-mt-20 border-t border-line/60 bg-background/80 backdrop-blur-md">
           <div className="mx-auto max-w-[1440px] px-5 py-20 sm:px-8 md:py-28">
             <ChapterHead
@@ -295,15 +295,15 @@ export default function AboutPage() {
           </div>
         </section>
 
-        {/* ──────────────────────────────────────────────────────────
-             SECTION 07 — MY VISION (Vision network)
-             ────────────────────────────────────────────────────────── */}
+        {/* â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+             SECTION 07 â€” MY VISION (Vision network)
+             â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */}
         <section id="vision" className="scroll-mt-20 border-t border-line/60 bg-surface/75 backdrop-blur-md">
           <div className="mx-auto max-w-[1440px] px-5 py-20 sm:px-8 md:py-28">
             <ChapterHead
               eyebrow="MY VISION"
               lines={["FROM INDIVIDUAL TOOLS", "TO INTEGRATED INTELLIGENT SYSTEMS."]}
-              support="My long-term direction is to develop the knowledge and practical capability to build increasingly sophisticated systems that connect data, computation, decision-making, and automation — moving beyond isolated technologies toward complete, useful solutions."
+              support="My long-term direction is to develop the knowledge and practical capability to build increasingly sophisticated systems that connect data, computation, decision-making, and automation â€” moving beyond isolated technologies toward complete, useful solutions."
             />
             <Reveal className="mt-14">
               <VisionNetwork />
@@ -311,23 +311,23 @@ export default function AboutPage() {
           </div>
         </section>
 
-        {/* ──────────────────────────────────────────────────────────
-             SECTION 08 — MY PRINCIPLES (Editorial)
-             ────────────────────────────────────────────────────────── */}
+        {/* â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+             SECTION 08 â€” MY PRINCIPLES (Editorial)
+             â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */}
         <section id="principles" className="scroll-mt-20 border-t border-line/60 bg-background/80 backdrop-blur-md">
           <div className="mx-auto max-w-[1440px] px-5 py-20 sm:px-8 md:py-28">
             <ChapterHead
               eyebrow="MY PRINCIPLES"
               lines={["BUILD WITH INTENT.", "MEASURE WITH EVIDENCE."]}
-              support="The standards I want my work to reflect — not slogans, but the criteria results are held to."
+              support="The standards I want my work to reflect â€” not slogans, but the criteria results are held to."
             />
             <PrinciplesEditorial />
           </div>
         </section>
 
-        {/* ──────────────────────────────────────────────────────────
-             SECTION 09 — FINAL IDENTITY FOOTER
-             ────────────────────────────────────────────────────────── */}
+        {/* â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+             SECTION 09 â€” FINAL IDENTITY FOOTER
+             â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */}
         <footer id="site-footer" className="relative z-10 mt-20 border-t border-line/60 bg-background/95 backdrop-blur-md">
           <div className="mx-auto max-w-[1440px] px-5 py-24 sm:px-8 md:py-32 lg:px-20">
             <div className="text-center">
@@ -335,13 +335,13 @@ export default function AboutPage() {
               <h2 className="display mt-3 text-[2.4rem] leading-[1.04] text-white md:text-4xl lg:text-5xl">
                 BUKYA NARESH
               </h2>
-              <p className="label-mono mt-2 text-xs text-white/45">CN2.DEV · infrastructure DEVELOPER</p>
+              <p className="label-mono mt-2 text-xs text-white/45">CN2.DEV Â· infrastructure DEVELOPER</p>
               <div className="mt-6 flex flex-wrap justify-center gap-4">
                 <a
                   href={site.links.email}
                   className="label-mono border border-signal/70 bg-signal/10 px-4 py-2.5 text-[10px] text-white transition-colors duration-300 hover:bg-signal hover:text-white"
                 >
-                  EMAIL ↗
+                  EMAIL â†—
                 </a>
                 <a
                   href={site.links.github}
@@ -349,28 +349,28 @@ export default function AboutPage() {
                   rel="noopener noreferrer"
                   className="label-mono border border-white/25 px-4 py-2.5 text-[10px] text-white/85 transition-colors duration-300 hover:border-white/60 hover:text-white"
                 >
-                  GITHUB ↗
+                  GITHUB â†—
                 </a>
                 <a href="/contact" className="label-mono border border-white/25 px-4 py-2.5 text-[10px] text-white/85 transition-colors duration-300 hover:border-white/60 hover:text-white">
-                  CONTACT ↗
+                  CONTACT â†—
                 </a>
               </div>
               <nav aria-label="Footer destinations" className="mt-5 flex flex-wrap justify-center gap-x-5 gap-y-2">
                 <Link href="/work" className="label-mono text-[10px] text-white/55 transition-colors hover:text-signal">
-                  WORK ↗
+                  WORK â†—
                 </Link>
                 <Link href="/research" className="label-mono text-[10px] text-white/55 transition-colors hover:text-signal">
-                  RESEARCH ↗
+                  RESEARCH â†—
                 </Link>
                 <Link href="/cv" className="label-mono text-[10px] text-white/55 transition-colors hover:text-signal">
-                  CV ↗
+                  CV â†—
                 </Link>
                 <Link href="/case-studies" className="label-mono text-[10px] text-white/55 transition-colors hover:text-signal">
-                  CASE STUDIES ↗
+                  CASE STUDIES â†—
                 </Link>
               </nav>
               <p className="label-mono mt-12 text-[10px] text-white/30">
-                c 2026 CN2.DEV — all systems self-engineered
+                c 2026 CN2.DEV â€” all systems self-engineered
               </p>
             </div>
           </div>
@@ -379,3 +379,4 @@ export default function AboutPage() {
     </div>
   );
 }
+

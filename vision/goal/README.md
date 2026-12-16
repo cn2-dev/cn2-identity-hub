@@ -1,4 +1,4 @@
-# CN2.DEV — Project Vision
+# CN2.DEV â€” Project Vision
 
 **The Professional Identity Platform for Quantitative Development**
 
@@ -6,7 +6,7 @@
 
 ## Vision Statement
 
-CN2.DEV is a self-engineered digital headquarters — a professional identity platform that demonstrates engineering excellence through verifiable artifacts. Every claim made on the platform is backed by working systems, test suites, research entries, and certificates with verification links. Nothing is fabricated: no fabricated credentials, clients, metrics, or quotations.
+CN2.DEV is a self-engineered digital headquarters â€” a professional identity platform that demonstrates engineering excellence through verifiable artifacts. Every claim made on the platform is backed by working systems, test suites, research entries, and certificates with verification links. Nothing is fabricated: no fabricated credentials, clients, metrics, or quotations.
 
 The portfolio is not a collection of disconnected projects. It is a single, coherent engineering story told across multiple destinations, each with its own visual identity but unified by a single philosophy:
 
@@ -29,8 +29,8 @@ Nothing is presented as "possible" or "planned" without the artifacts to back it
 
 ### 2. Systems Thinking
 
-The portfolio is built around systems thinking — understanding how components interact, not just how individual tools behave. This is reflected in:
-- The five-part mindset cycle: Understand → Model → Build → Verify → Improve
+The portfolio is built around systems thinking â€” understanding how components interact, not just how individual tools behave. This is reflected in:
+- The five-part mindset cycle: Understand â†’ Model â†’ Build â†’ Verify â†’ Improve
 - The seven-system architecture: Quantitative Finance, Algorithmic Trading, Software Engineering, Data Infrastructure, AI & Agentic Systems, Research & Decision Systems, Financial & Business Analytics
 - The pre-trade risk gates, deterministic backtesting, point-in-time market data
 
@@ -42,9 +42,9 @@ AI is treated as an extension of human capability, never a replacement:
 - AI accelerates research, coding, analysis, documentation on defined tasks
 - Agents operate real tools under controlled permissions
 - Tests, evidence, inspection decide whether output earns trust
-- Human judgment accepts, rejects, revises — accountability is never automated
+- Human judgment accepts, rejects, revises â€” accountability is never automated
 
-### 4. Open-Source-First Engineering — Research Before Building
+### 4. Open-Source-First Engineering â€” Research Before Building
 
 CN2.DEV does not reinvent existing engineering solutions from imagination. Before building any new page, component, or subsystem, we first search and inspect existing open-source repositories, evaluate code quality, compatibility, security, and licensing, and reuse or adapt proven foundations. See [`vision/RULES.md`](../RULES.md) for the mandatory workflow and safeguards.
 
@@ -52,18 +52,18 @@ CN2.DEV does not reinvent existing engineering solutions from imagination. Befor
 
 ## Professional Identity
 
-**Bukya Naresh — AI-Native Systems Architect**
+**Bukya Naresh â€” AI-Native Systems Architect**
 
 A systems engineer who engineers software, financial infrastructure, and AI-powered systems. Every capability is demonstrated with inspectable artifacts. Every metric carries provenance. Every claim is checkable.
 
-**Professional Identity:** CN2 — AI-Native Systems Architect
+**Professional Identity:** CN2 â€” AI-Native Systems Architect
 
 **Domains:**
-1. Quantitative Development — deterministic backtesting, risk controls, point-in-time data
-2. Systems Engineering — database engines, zero-dependency C11 pipelines, full-stack platforms
-3. AI Engineering — agent orchestration, MCP, sandboxed execution, lifecycle observability
-4. Data Engineering — point-in-time correctness, deterministic replay, exact decimal arithmetic
-5. Research — quantitative research governance, hypothesis testing, promotion gates
+1. Quantitative Development â€” deterministic backtesting, risk controls, point-in-time data
+2. Systems Engineering â€” database engines, zero-dependency C11 pipelines, full-stack platforms
+3. AI Engineering â€” agent orchestration, MCP, sandboxed execution, lifecycle observability
+4. Data Engineering â€” point-in-time correctness, deterministic replay, exact decimal arithmetic
+5. Research â€” quantitative research governance, hypothesis testing, promotion gates
 
 ---
 
@@ -73,10 +73,10 @@ CN2.DEV is organized as a series of connected destinations, each with its own vi
 
 | Destination | Route | Purpose |
 |-------------|-------|---------|
-| Hub | `/` | Entrance — code-generated mathematical identity |
-| About | `/about` | Professional identity — who I am, how I think, how I work |
-| CV | `/cv` | Comprehensive engineering dossier — all 14 chapters |
-| Resume | `/resume` | Universal engineering résumé across Systems, Quant, and AI |
+| Hub | `/` | Entrance â€” code-generated mathematical identity |
+| About | `/about` | Professional identity â€” who I am, how I think, how I work |
+| CV | `/cv` | Comprehensive engineering dossier â€” all 14 chapters |
+| Resume | `/resume` | Universal engineering rÃ©sumÃ© across Systems, Quant, and AI |
 | Builds | `/builds` | Products, Projects, Independent builds directory |
 | Works | `/works` | Detailed project case studies |
 | Case Studies | `/case-studies` | Deep technical proof per project |
@@ -95,7 +95,7 @@ CN2.DEV is organized as a series of connected destinations, each with its own vi
 
 ## Engineering & Specification Rules
 
-See [`vision/RULES.md`](../RULES.md) — **all features and specs must first inspect existing open-source repositories and build from proven code rather than imagining from scratch.**
+See [`vision/RULES.md`](../RULES.md) â€” **all features and specs must first inspect existing open-source repositories and build from proven code rather than imagining from scratch.**
 
 ---
 
@@ -111,4 +111,5 @@ See [`vision/goal/specs/`](./specs/README.md).
 
 ---
 
-**CN2.DEV — AI-Native Systems Architect. Every claim backed by real artifacts.**
+**CN2.DEV â€” AI-Native Systems Architect. Every claim backed by real artifacts.**
+

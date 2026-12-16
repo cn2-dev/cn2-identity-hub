@@ -9,11 +9,11 @@ import { PartnershipModules } from "@/components/opportunities/pathway-visuals";
 export const metadata: Metadata = {
   title: "Business & Partnerships",
   description:
-    "Technical partnerships and product opportunities for infrastructure systems, market-data infrastructure and research tooling — from an independent practice.",
+    "Technical partnerships and product opportunities for infrastructure systems, market-data infrastructure and research tooling â€” from an independent practice.",
   alternates: { canonical: "/opportunities/partnerships" },
   openGraph: {
     images: ["/opengraph-image"],
-    title: "Partnerships — Bukya Naresh / CN2.dev",
+    title: "Partnerships â€” Bukya Naresh / CN2.DEV",
     description:
       "Technical partnerships and product opportunities for infrastructure systems and research infrastructure.",
   },
@@ -44,7 +44,7 @@ const PARTNERSHIP_TYPES = [
   {
     code: "04",
     title: "OPEN-SOURCE COLLABORATION",
-    focus: "Jointly maintaining critical infrastructure — deterministic simulation, exact decimal arithmetic, replay tooling.",
+    focus: "Jointly maintaining critical infrastructure â€” deterministic simulation, exact decimal arithmetic, replay tooling.",
     evidence: ["All public repositories"],
     stage: "ONGOING",
   },
@@ -81,7 +81,7 @@ export default function PartnershipsPage() {
                 <div className="relative z-10">
                   <PartnershipModules />
                   <p className="label-mono mt-3 border-t border-line pt-3 text-[10px] text-faint">
-                    PARTNERSHIP MODELS — FOUR FORMS, ONE CORE.
+                    PARTNERSHIP MODELS â€” FOUR FORMS, ONE CORE.
                   </p>
                 </div>
               </div>
@@ -95,7 +95,7 @@ export default function PartnershipsPage() {
           <Reveal>
             <h2 className="display text-3xl md:text-5xl">PARTNERSHIP MODELS</h2>
             <p className="mt-5 max-w-2xl text-base leading-relaxed text-muted">
-              Each model below builds on systems I have already built and can demonstrate —
+              Each model below builds on systems I have already built and can demonstrate â€”
               with repositories, case studies and results you can inspect directly.
             </p>
           </Reveal>
@@ -140,7 +140,7 @@ export default function PartnershipsPage() {
                   <span className="display mt-3 text-lg">{p.shortTitle}</span>
                   <p className="mt-3 text-sm leading-relaxed text-muted">{p.thesis}</p>
                   <span className="label-mono mt-auto pt-6 text-signal transition-transform duration-300 group-hover:translate-x-1">
-                    OPEN PROJECT →
+                    OPEN PROJECT â†’
                   </span>
                 </Link>
               </Reveal>
@@ -159,7 +159,7 @@ export default function PartnershipsPage() {
             <ul className="mt-8 space-y-4 max-w-3xl">
               {[
                 "No equity-for-work arrangements without a signed agreement and defined scope.",
-                "No white-labeling of systems — the archive is the proof, the brand stays CN2.DEV.",
+                "No white-labeling of systems â€” the archive is the proof, the brand stays CN2.DEV.",
                 "No NDAs that prevent publishing methodology, limitations, or negative results.",
                 "No partnerships that require misrepresenting backtests as live trading.",
                 "No 'advisor' roles where the contribution is a name on a slide deck.",
@@ -190,13 +190,13 @@ export default function PartnershipsPage() {
                   href="/contact"
                   className="label-mono border border-line-strong px-6 py-3 text-foreground transition-colors hover:border-signal hover:text-signal"
                 >
-                  CONTACT →
+                  CONTACT â†’
                 </Link>
                 <Link
                   href="/opportunities"
                   className="label-mono border border-line px-6 py-3 text-muted transition-colors hover:border-line-strong hover:text-foreground"
                 >
-                  ALL PATHWAYS →
+                  ALL PATHWAYS â†’
                 </Link>
               </div>
             </div>
@@ -206,4 +206,5 @@ export default function PartnershipsPage() {
     </>
   );
 }
+
 

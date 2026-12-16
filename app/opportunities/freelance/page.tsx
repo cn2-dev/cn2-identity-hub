@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/opportunities/freelance" },
   openGraph: {
     images: ["/opengraph-image"],
-    title: "Freelance & Contracts — Bukya Naresh / CN2.dev",
+    title: "Freelance & Contracts â€” Bukya Naresh / CN2.DEV",
     description:
       "Technical freelance and contract work: infrastructure research, market-data engineering, FinTech systems.",
   },
@@ -52,7 +52,7 @@ export default function FreelancePage() {
                 <div className="relative z-10">
                   <ScopeFlow />
                   <p className="label-mono mt-3 border-t border-line pt-3 text-[10px] text-faint">
-                    ENGAGEMENT FLOW — PROBLEM → BUILD → ARTIFACT.
+                    ENGAGEMENT FLOW â€” PROBLEM â†’ BUILD â†’ ARTIFACT.
                   </p>
                 </div>
               </div>
@@ -122,7 +122,7 @@ export default function FreelancePage() {
           <Reveal>
             <h2 className="display text-3xl md:text-5xl">ENGAGEMENT AREAS</h2>
             <p className="mt-5 max-w-2xl text-base leading-relaxed text-muted">
-              These are the areas where I can take work end to end — each one backed by systems
+              These are the areas where I can take work end to end â€” each one backed by systems
               I have already built and used in practice.
             </p>
           </Reveal>
@@ -168,7 +168,7 @@ export default function FreelancePage() {
           <Reveal>
             <h2 className="display text-3xl md:text-5xl">TOOLS I USE</h2>
             <p className="mt-5 max-w-2xl text-base leading-relaxed text-muted">
-              The same instruments that power the research — available as part of the engagement.
+              The same instruments that power the research â€” available as part of the engagement.
             </p>
           </Reveal>
           <div className="mt-12 grid gap-4 md:grid-cols-2 lg:grid-cols-5">
@@ -182,7 +182,7 @@ export default function FreelancePage() {
                   <span className="display mt-2 text-lg md:text-xl">{m.name}</span>
                   <p className="mt-2 text-sm leading-relaxed text-muted flex-1">{m.description}</p>
                   <span className="label-mono mt-4 text-signal transition-transform duration-300 group-hover:translate-x-1">
-                    OPEN INSTRUMENT →
+                    OPEN INSTRUMENT â†’
                   </span>
                 </Link>
               </Reveal>
@@ -204,13 +204,13 @@ export default function FreelancePage() {
                   href="/contact"
                   className="label-mono border border-line-strong px-6 py-3 text-foreground transition-colors hover:border-signal hover:text-signal"
                 >
-                  CONTACT →
+                  CONTACT â†’
                 </Link>
                 <Link
                   href="/opportunities"
                   className="label-mono border border-line px-6 py-3 text-muted transition-colors hover:border-line-strong hover:text-foreground"
                 >
-                  ALL PATHWAYS →
+                  ALL PATHWAYS â†’
                 </Link>
               </div>
             </div>
@@ -220,4 +220,5 @@ export default function FreelancePage() {
     </>
   );
 }
+
 

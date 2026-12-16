@@ -6,13 +6,13 @@ import MarketDepth from "@/components/visuals/market-depth";
 import { getAllWorks } from "@/data/works";
 
 export const metadata: Metadata = {
-  title: "PERSONAL BUILDS — BUILDS — Bukya Naresh / CN2.dev",
+  title: "PERSONAL BUILDS â€” BUILDS â€” Bukya Naresh / CN2.DEV",
   description:
-    "Independent systems, AI agents, tools and prototypes — personal engineering work with documented architecture and evidence.",
+    "Independent systems, AI agents, tools and prototypes â€” personal engineering work with documented architecture and evidence.",
   alternates: { canonical: "/builds/personal" },
   openGraph: {
     images: ["opengraph-image"],
-    title: "Personal Builds — BUILDS — Bukya Naresh / CN2.dev",
+    title: "Personal Builds â€” BUILDS â€” Bukya Naresh / CN2.DEV",
     description:
       "Independent systems, AI agents, tools and prototypes with documented architecture and evidence.",
   },
@@ -68,7 +68,7 @@ function PersonalBuildCardEntry({
               className="corner-ticks group inline-flex items-center gap-2 text-sm label-mono text-muted transition-colors hover:text-signal"
             >
               <span>LIVE SITE</span>
-              <span aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-1">→</span>
+              <span aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-1">â†’</span>
             </a>
           )}
           {caseStudyUrl && (
@@ -77,7 +77,7 @@ function PersonalBuildCardEntry({
               className="corner-ticks group inline-flex items-center gap-2 text-sm label-mono text-muted transition-colors hover:text-signal"
             >
               <span>CASE STUDY</span>
-              <span aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-1">→</span>
+              <span aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-1">â†’</span>
             </a>
           )}
           {repoUrl && (
@@ -88,7 +88,7 @@ function PersonalBuildCardEntry({
               className="corner-ticks group inline-flex items-center gap-2 text-sm label-mono text-signal transition-colors hover:text-white"
             >
               <span>VIEW REPOSITORY</span>
-              <span aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-1">→</span>
+              <span aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-1">â†’</span>
             </a>
           )}
         </div>
@@ -111,7 +111,7 @@ export default function PersonalPage() {
           <Reveal>
             <div className="flex flex-wrap items-baseline justify-between gap-4">
               <p className="label-mono text-signal">BUILDS / PERSONAL BUILDS</p>
-              <p className="label-mono text-faint">INDEPENDENT SYSTEMS · EXPERIMENTS · TOOLS</p>
+              <p className="label-mono text-faint">INDEPENDENT SYSTEMS Â· EXPERIMENTS Â· TOOLS</p>
             </div>
           </Reveal>
           <Reveal delay={100}>
@@ -121,7 +121,7 @@ export default function PersonalPage() {
           </Reveal>
           <Reveal delay={160}>
             <p className="mt-8 max-w-2xl text-lg leading-relaxed text-muted md:text-xl">
-              Independently developed systems, AI agents, tools and prototypes — personal engineering
+              Independently developed systems, AI agents, tools and prototypes â€” personal engineering
               work exploring new paradigms, testing ideas, and building infrastructure for future
               products and projects. Each entry documents the problem, approach, architecture and
               current status.
@@ -137,7 +137,7 @@ export default function PersonalPage() {
               PERSONAL BUILDS
             </h2>
             <p className="mt-2 label-mono text-xs text-faint">
-              {personal.length} BUILDS · ACTIVE DEVELOPMENT
+              {personal.length} BUILDS Â· ACTIVE DEVELOPMENT
             </p>
           </header>
 
@@ -163,3 +163,4 @@ export default function PersonalPage() {
     </>
   );
 }
+

@@ -7,13 +7,13 @@ import CategoryShowcaseList from "@/components/work/category-showcase-list";
 import { WORK_CATEGORIES, getWorksByCategory } from "@/data/works";
 
 export const metadata: Metadata = {
-  title: "Projects — Builds",
+  title: "Projects â€” Builds",
   description:
-    "What I've worked on, researched, and accomplished — infrastructure research engines, deterministic execution systems, and verified engineering proofs of work.",
+    "What I've worked on, researched, and accomplished â€” infrastructure research engines, deterministic execution systems, and verified engineering proofs of work.",
   alternates: { canonical: "/works/projects" },
   openGraph: {
     images: ["/opengraph-image"],
-    title: "Projects — Builds — Bukya Naresh / CN2.dev",
+    title: "Projects â€” Builds â€” Bukya Naresh / CN2.DEV",
     description: "What I've worked on, researched, and accomplished.",
   },
 };
@@ -68,14 +68,14 @@ export default function ProjectsCategoryPage() {
                   >
                     <span>EXPLORE PROJECTS CATALOGUE</span>
                     <span aria-hidden="true" className="arr-down transition-transform duration-300 group-hover:translate-y-1">
-                      ↓
+                      â†“
                     </span>
                   </a>
                   <Link
                     href="/works"
                     className="label-mono border border-line-strong px-6 py-4 text-xs text-muted transition-colors hover:border-foreground hover:text-foreground"
                   >
-                    ← RETURN TO BUILDS
+                    â† RETURN TO BUILDS
                   </Link>
                 </div>
               </Reveal>
@@ -116,4 +116,5 @@ export default function ProjectsCategoryPage() {
     </>
   );
 }
+
 

@@ -22,7 +22,7 @@ import {
  *
  * The framing matters: this is ONE public repository containing six
  * implementations, not six repositories. The page is built around that
- * distinction — the repository is the project, the six units are its
+ * distinction â€” the repository is the project, the six units are its
  * parts.
  *
  * Every claim on this page was checked against the published source.
@@ -33,7 +33,7 @@ import {
  */
 
 export const metadata: Metadata = {
-  title: "Context Engineering Labs — Six Agent Systems, One Repository",
+  title: "Context Engineering Labs â€” Six Agent Systems, One Repository",
   description:
     "Six implementations from the Hugging Face Context Engineering Course in one public repository: Agent Skills, an MCP server, a cross-agent plugin bundle, a multi-agent code-quality pipeline, an agent activity dashboard and a sandboxed execution harness. 72 automated tests, independently reproduced.",
   alternates: { canonical: "/works/context-engineering-labs" },
@@ -53,9 +53,9 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     images: ["/opengraph-image"],
-    title: "Context Engineering Labs — CN2.DEV",
+    title: "Context Engineering Labs â€” CN2.DEV",
     description:
-      "Six agent systems in one repository — skills, protocol, packaging, orchestration, observability and an execution boundary. 72 automated tests, independently reproduced.",
+      "Six agent systems in one repository â€” skills, protocol, packaging, orchestration, observability and an execution boundary. 72 automated tests, independently reproduced.",
     type: "article",
   },
 };
@@ -93,9 +93,9 @@ export default function ContextEngineeringLabsPage() {
 
               <Reveal delay={160}>
                 <p className="mt-8 max-w-2xl text-lg leading-relaxed text-muted md:text-xl">
-                  Six implementations of the agent stack — portable knowledge, a tool
+                  Six implementations of the agent stack â€” portable knowledge, a tool
                   protocol, a distribution bundle, multi-agent orchestration, lifecycle
-                  observability and a hardened execution boundary — built while studying
+                  observability and a hardened execution boundary â€” built while studying
                   the Hugging Face Context Engineering Course. They live in{" "}
                   <strong className="text-foreground">one public repository</strong>, not
                   six. The suite is 72 automated tests, and I re-ran all of them from a
@@ -106,11 +106,11 @@ export default function ContextEngineeringLabsPage() {
               <Reveal delay={220}>
                 <div className="mt-10 flex flex-wrap items-center gap-3">
                   {[
-                    "6 IMPLEMENTATIONS · 1 REPOSITORY",
+                    "6 IMPLEMENTATIONS Â· 1 REPOSITORY",
                     "72 / 72 TESTS REPRODUCED LOCALLY",
                     "MIT LICENSED",
                     "NO CERTIFICATE CLAIMED",
-                    "NOT DEPLOYED — LOCAL PROCESSES",
+                    "NOT DEPLOYED â€” LOCAL PROCESSES",
                   ].map((badge) => (
                     <span
                       key={badge}
@@ -135,7 +135,7 @@ export default function ContextEngineeringLabsPage() {
                       aria-hidden="true"
                       className="transition-transform duration-300 group-hover:translate-x-1"
                     >
-                      →
+                      â†’
                     </span>
                   </a>
                   <a
@@ -149,7 +149,7 @@ export default function ContextEngineeringLabsPage() {
                       aria-hidden="true"
                       className="transition-transform duration-300 group-hover:translate-x-1"
                     >
-                      →
+                      â†’
                     </span>
                   </a>
                   <a
@@ -163,7 +163,7 @@ export default function ContextEngineeringLabsPage() {
                       aria-hidden="true"
                       className="transition-transform duration-300 group-hover:translate-x-1"
                     >
-                      →
+                      â†’
                     </span>
                   </a>
                 </div>
@@ -181,7 +181,7 @@ export default function ContextEngineeringLabsPage() {
 
       <main className="relative mx-auto max-w-[1440px] px-5 pb-24 sm:px-8">
         {/* ================================================================
-            01 — THE VERIFICATION
+            01 â€” THE VERIFICATION
             ================================================================ */}
         <section id="verification" className="scroll-mt-28 pt-20 md:pt-28">
           <Reveal>
@@ -192,7 +192,7 @@ export default function ContextEngineeringLabsPage() {
               </h2>
             </div>
             <p className="label-mono mt-2 text-faint">
-              INDEPENDENT EXECUTION · NOT A REPEAT OF THE REPOSITORY&apos;S OWN CLAIM
+              INDEPENDENT EXECUTION Â· NOT A REPEAT OF THE REPOSITORY&apos;S OWN CLAIM
             </p>
           </Reveal>
 
@@ -202,7 +202,7 @@ export default function ContextEngineeringLabsPage() {
                 {
                   value: "72 / 72",
                   label: "TESTS PASSING",
-                  context: `RE-RUN FROM A FRESH CLONE · ${CE_LABS_REPO_META.testDuration}`,
+                  context: `RE-RUN FROM A FRESH CLONE Â· ${CE_LABS_REPO_META.testDuration}`,
                 },
                 {
                   value: "6",
@@ -212,12 +212,12 @@ export default function ContextEngineeringLabsPage() {
                 {
                   value: "1",
                   label: "PUBLIC REPOSITORY",
-                  context: "NOT SIX — ONE TREE, SIX UNITS",
+                  context: "NOT SIX â€” ONE TREE, SIX UNITS",
                 },
                 {
                   value: "MIT",
                   label: "LICENCE",
-                  context: "ROOT LICENSE FILE · SEE THE NOTE BELOW",
+                  context: "ROOT LICENSE FILE Â· SEE THE NOTE BELOW",
                 },
               ].map((m) => (
                 <div key={m.label} className="bg-background p-6 md:p-7">
@@ -268,7 +268,7 @@ export default function ContextEngineeringLabsPage() {
                       </tr>
                     ))}
                     <tr>
-                      <td className="num-mono py-3 text-xs text-signal">—</td>
+                      <td className="num-mono py-3 text-xs text-signal">â€”</td>
                       <td className="py-3 text-sm font-bold text-foreground">
                         TOTAL
                       </td>
@@ -279,7 +279,7 @@ export default function ContextEngineeringLabsPage() {
                   </tbody>
                 </table>
                 <p className="mt-5 text-xs leading-relaxed text-muted">
-                  Unit 04 contributes 11 cases from 5 test functions — four agent
+                  Unit 04 contributes 11 cases from 5 test functions â€” four agent
                   definitions are checked per host through parametrisation. Unit 06
                   defines 16 functions, one of which is a pytest fixture rather than a
                   case.
@@ -321,7 +321,7 @@ export default function ContextEngineeringLabsPage() {
         </section>
 
         {/* ================================================================
-            02 — THE STACK
+            02 â€” THE STACK
             ================================================================ */}
         <section id="stack" className="scroll-mt-28 pt-20 md:pt-28">
           <Reveal>
@@ -332,14 +332,14 @@ export default function ContextEngineeringLabsPage() {
               </h2>
             </div>
             <p className="label-mono mt-2 text-faint">
-              A STACK, NOT A LIST · EACH LAYER ANSWERS THE ONE BELOW IT
+              A STACK, NOT A LIST Â· EACH LAYER ANSWERS THE ONE BELOW IT
             </p>
           </Reveal>
 
           <Reveal delay={80}>
             <p className="mt-6 max-w-3xl text-base leading-relaxed text-muted md:text-lg">
               The units are not six unrelated exercises. Each one supplies something the
-              next one needs — knowledge a host can load, a protocol to call it through, a
+              next one needs â€” knowledge a host can load, a protocol to call it through, a
               bundle to ship it in, agents to divide the work, telemetry to see what
               happened, and a boundary for what the agent is allowed to touch. The
               architecture below is the one the repository itself documents, reduced to
@@ -368,7 +368,7 @@ export default function ContextEngineeringLabsPage() {
                         href={`#ce-lab-${lab.code}`}
                         className="link-line label-mono shrink-0 text-[10px] text-research hover:text-foreground"
                       >
-                        JUMP TO UNIT {lab.code} →
+                        JUMP TO UNIT {lab.code} â†’
                       </a>
                     )}
                   </div>
@@ -379,7 +379,7 @@ export default function ContextEngineeringLabsPage() {
         </section>
 
         {/* ================================================================
-            03 — THE UNITS
+            03 â€” THE UNITS
             ================================================================ */}
         <section id="units" className="scroll-mt-28 pt-20 md:pt-28">
           <Reveal>
@@ -398,7 +398,7 @@ export default function ContextEngineeringLabsPage() {
             <p className="mt-6 max-w-3xl text-base leading-relaxed text-muted md:text-lg">
               Filter by layer, or open a unit for the full record. Every unit links
               straight to its own source directory, README and architecture document
-              inside the repository — and every unit states where it stops matching the
+              inside the repository â€” and every unit states where it stops matching the
               description its own documentation gives it.
             </p>
           </Reveal>
@@ -409,7 +409,7 @@ export default function ContextEngineeringLabsPage() {
         </section>
 
         {/* ================================================================
-            04 — WHAT THIS IS NOT
+            04 â€” WHAT THIS IS NOT
             ================================================================ */}
         <section id="not-claimed" className="scroll-mt-28 pt-20 md:pt-28">
           <Reveal>
@@ -439,25 +439,25 @@ export default function ContextEngineeringLabsPage() {
               {
                 heading: "SIX PARTS, NOT SIX PRODUCTS",
                 body:
-                  "This is one repository with six directories in it. The unit cards link to source directories, not to separate projects. There is one package manifest at the root, one licence, one test suite and one commit history — and the site presents it that way rather than inflating it into six portfolio entries.",
+                  "This is one repository with six directories in it. The unit cards link to source directories, not to separate projects. There is one package manifest at the root, one licence, one test suite and one commit history â€” and the site presents it that way rather than inflating it into six portfolio entries.",
                 tone: "text-research" as const,
               },
               {
                 heading: "NOT ALL PRODUCTION-READY",
                 body:
-                  "The repository's own portfolio document calls every unit a “production reference”. The source does not support that. The dashboard has no server-side event stream, the plugin's analytics live in a sibling directory, the pipeline's deterministic mode is string heuristics rather than simulated agents, and the harness is an in-process boundary rather than an operating-system sandbox. Each unit's card says so specifically.",
+                  "The repository's own portfolio document calls every unit a â€œproduction referenceâ€. The source does not support that. The dashboard has no server-side event stream, the plugin's analytics live in a sibling directory, the pipeline's deterministic mode is string heuristics rather than simulated agents, and the harness is an in-process boundary rather than an operating-system sandbox. Each unit's card says so specifically.",
                 tone: "text-signal" as const,
               },
               {
                 heading: "NO USERS, NO ADOPTION",
                 body:
-                  "Nothing here has a user count, a deployment count, a latency figure or a benchmark. The repository has one star and no releases, and none of that is a result worth putting on a page. The numbers on this page are test counts, file counts and a licence — the things that can be checked.",
+                  "Nothing here has a user count, a deployment count, a latency figure or a benchmark. The repository has one star and no releases, and none of that is a result worth putting on a page. The numbers on this page are test counts, file counts and a licence â€” the things that can be checked.",
                 tone: "text-signal" as const,
               },
               {
                 heading: "COURSE ATTRIBUTION",
                 body:
-                  "The labs were built while studying the Hugging Face Context Engineering Course by Ben Burtenshaw. The upstream course material is public and the labs are an independent implementation of it — not an official artefact, and not endorsed by Hugging Face.",
+                  "The labs were built while studying the Hugging Face Context Engineering Course by Ben Burtenshaw. The upstream course material is public and the labs are an independent implementation of it â€” not an official artefact, and not endorsed by Hugging Face.",
                 tone: "text-research" as const,
               },
             ].map((item, i) => (
@@ -491,7 +491,7 @@ export default function ContextEngineeringLabsPage() {
                     rel="noopener noreferrer"
                     className="link-line label-mono text-[10px] text-muted hover:text-signal"
                   >
-                    {d.label} →
+                    {d.label} â†’
                   </a>
                 ))}
               </div>
@@ -525,14 +525,14 @@ export default function ContextEngineeringLabsPage() {
                     aria-hidden="true"
                     className="transition-transform duration-300 group-hover:translate-x-1"
                   >
-                    →
+                    â†’
                   </span>
                 </a>
                 <Link
                   href="/works/projects"
                   className="corner-ticks group inline-flex items-center gap-4 border border-line-strong px-7 py-3.5 label-mono text-xs text-foreground transition-colors hover:border-signal hover:text-signal"
                 >
-                  <span>← THE COMPLETE PROJECT CATALOGUE</span>
+                  <span>â† THE COMPLETE PROJECT CATALOGUE</span>
                 </Link>
               </div>
             </div>
@@ -543,7 +543,7 @@ export default function ContextEngineeringLabsPage() {
       <ExploreNext
         eyebrow="WHERE TO GO NEXT"
         title="THIS IS ONE RECORD AMONG SEVERAL."
-        intro="The labs are agent infrastructure. These are the neighbouring records — the systems I built to make numbers trustworthy, and the research behind them."
+        intro="The labs are agent infrastructure. These are the neighbouring records â€” the systems I built to make numbers trustworthy, and the research behind them."
         destinations={[
           {
             code: "1B",
@@ -556,14 +556,14 @@ export default function ContextEngineeringLabsPage() {
             code: "03",
             label: "WHAT I CAN CONTRIBUTE",
             description:
-              "The capability map — what I build, the evidence behind it, and where that maps onto a commercial engagement.",
+              "The capability map â€” what I build, the evidence behind it, and where that maps onto a commercial engagement.",
             href: "/about#capability-map",
           },
           {
             code: "02",
             label: "DEEP CASE STUDIES",
             description:
-              "Five flagship systems taken all the way down — problem, hypothesis, architecture, implementation, validation, results and limits.",
+              "Five flagship systems taken all the way down â€” problem, hypothesis, architecture, implementation, validation, results and limits.",
             href: "/case-studies",
           },
           {
@@ -586,4 +586,5 @@ export default function ContextEngineeringLabsPage() {
     </>
   );
 }
+
 

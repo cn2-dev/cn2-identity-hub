@@ -1,14 +1,14 @@
-# CN2.DEV — Global Engineering & Specification Rules
+# CN2.DEV â€” Global Engineering & Specification Rules
 
 These permanent rules govern all specifications, feature designs, roadmaps, and implementations under `vision/`, `specs/`, and `cn2-identity-hub`.
 
 ---
 
-## Rule 1: Open-Source-First Engineering — Research Before Building
+## Rule 1: Open-Source-First Engineering â€” Research Before Building
 
 **CN2.DEV must not reinvent existing engineering solutions without first investigating whether suitable open-source implementations already exist.**
 
-**Core Rule:** `Research existing solutions → Evaluate → Reuse or adapt → Customize → Test → Verify.`
+**Core Rule:** `Research existing solutions â†’ Evaluate â†’ Reuse or adapt â†’ Customize â†’ Test â†’ Verify.`
 
 ### Mandatory Pre-Build Workflow
 
@@ -16,7 +16,7 @@ Before implementing any new feature, component, page, interaction, visualization
 
 1. **Search Open-Source Repositories:** Search GitHub and established open-source ecosystems for existing implementations of the exact feature.
 2. **Search Established Libraries & Components:** Identify battle-tested libraries, frameworks, and reusable components.
-3. **Inspect Actual Source Code:** Read the actual implementation files—not just repository descriptions, READMEs, or screenshots.
+3. **Inspect Actual Source Code:** Read the actual implementation filesâ€”not just repository descriptions, READMEs, or screenshots.
 4. **Evaluate Suitability:** Assess maintenance status, stack compatibility, code quality, security, dependencies, performance, accessibility, and licensing.
 5. **Compare Alternatives:** Weigh the strongest candidates rather than blindly copying the first repository found.
 6. **Select the Strongest Foundation:** Identify which implementation provides the cleanest, safest base.
@@ -83,3 +83,4 @@ Never render text on the website that sounds like an AI builder, QA auditor, or 
 ### Required Standard
 - Write in clear, confident, natural first-person (`"I"`, `"my"`) or direct product/engineering prose appropriate for a professional portfolio.
 - Keep provenance labels natural and concise (e.g., `"Simulated backtest"`, `"Currently pursuing"`, `"Independent engineering practice"`).
+

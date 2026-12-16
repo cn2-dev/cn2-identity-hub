@@ -9,7 +9,7 @@ export interface ProjectMetric {
    */
   resultClass?: ResultClass;
   /**
-   * Optional provenance line — measurement context, honest limits
+   * Optional provenance line â€” measurement context, honest limits
    * ("window not documented"). Absent = nothing rendered.
    */
   provenance?: string;
@@ -36,7 +36,7 @@ export interface EvidenceItem {
 }
 
 /**
- * What a metric actually measures. Optional on every metric — an absent
+ * What a metric actually measures. Optional on every metric â€” an absent
  * class renders no badge. Deliberately has no "LIVE" member.
  */
 export type ResultClass =
@@ -48,7 +48,7 @@ export type ResultClass =
 
 /**
  * A dated verification record. Populated only from real, citable checks
- * (repository PROJECT_STATUS / CI runs) — never generated, never implied.
+ * (repository PROJECT_STATUS / CI runs) â€” never generated, never implied.
  * Absent on a project = no verification line is rendered.
  */
 export interface VerificationRecord {
@@ -102,6 +102,7 @@ export interface FlagshipProject {
    * record rather than as a public repository.
    */
   githubPrivate?: boolean;
-  /** Optional dated verification record — absent = no line rendered. */
+  /** Optional dated verification record â€” absent = no line rendered. */
   verified?: VerificationRecord;
 }
+

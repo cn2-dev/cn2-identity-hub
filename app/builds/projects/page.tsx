@@ -7,13 +7,13 @@ import ProjectCard from "@/components/work/project-card";
 import { getAllWorks } from "@/data/works";
 
 export const metadata: Metadata = {
-  title: "PROJECTS — BUILDS — Bukya Naresh / CN2.dev",
+  title: "PROJECTS â€” BUILDS â€” Bukya Naresh / CN2.DEV",
   description:
-    "Standalone engineering and infrastructure research projects — verified systems with documented architecture, testing and evidence.",
+    "Standalone engineering and infrastructure research projects â€” verified systems with documented architecture, testing and evidence.",
   alternates: { canonical: "/builds/projects" },
   openGraph: {
     images: ["opengraph-image"],
-    title: "Projects — BUILDS — Bukya Naresh / CN2.dev",
+    title: "Projects â€” BUILDS â€” Bukya Naresh / CN2.DEV",
     description:
       "Verified engineering and infrastructure projects with documented architecture and evidence.",
   },
@@ -67,7 +67,7 @@ function ProjectCardEntry({
               className="corner-ticks group inline-flex items-center gap-2 text-sm label-mono text-muted transition-colors hover:text-signal"
             >
               <span>CASE STUDY</span>
-              <span aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-1">→</span>
+              <span aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-1">â†’</span>
             </a>
           )}
           {repoUrl && (
@@ -78,7 +78,7 @@ function ProjectCardEntry({
               className="corner-ticks group inline-flex items-center gap-2 text-sm label-mono text-signal transition-colors hover:text-white"
             >
               <span>VIEW REPOSITORY</span>
-              <span aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-1">→</span>
+              <span aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-1">â†’</span>
             </a>
           )}
         </div>
@@ -111,7 +111,7 @@ export default function ProjectsPage() {
           </Reveal>
           <Reveal delay={160}>
             <p className="mt-8 max-w-2xl text-lg leading-relaxed text-muted md:text-xl">
-              Standalone engineering systems and infrastructure research projects — each documented
+              Standalone engineering systems and infrastructure research projects â€” each documented
               from problem statement through architecture, implementation, testing, and verifiable
               evidence. These are substantial bodies of work with measurable outcomes.
             </p>
@@ -126,7 +126,7 @@ export default function ProjectsPage() {
               PROJECTS
             </h2>
             <p className="mt-2 label-mono text-xs text-faint">
-              {projects.length} PROJECTS · VERIFIED ENGINEERING
+              {projects.length} PROJECTS Â· VERIFIED ENGINEERING
             </p>
           </header>
 
@@ -149,3 +149,4 @@ export default function ProjectsPage() {
     </>
   );
 }
+

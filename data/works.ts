@@ -109,11 +109,11 @@ export interface ComprehensiveWorkItem extends ArchiveProject {
 export const bustubEngineItem: ComprehensiveWorkItem = {
   id: "bustub-engine",
   index: "01",
-  title: "BusTub — Relational Database Storage & Execution Engine",
+  title: "BusTub â€” Relational Database Storage & Execution Engine",
   shortTitle: "BUSTUB ENGINE",
-  categoryLabel: "CMU 15-445/645 DATABASE SYSTEMS ARCHITECTURE • STORAGE, INDEXING, OPTIMIZER & CONCURRENCY",
+  categoryLabel: "CMU 15-445/645 DATABASE SYSTEMS ARCHITECTURE â€¢ STORAGE, INDEXING, OPTIMIZER & CONCURRENCY",
   tags: ["SYSTEMS", "ENGINEERING", "C++20", "DATABASE", "CONCURRENCY"],
-  status: "100% VERIFIED · 56/56 PASS",
+  status: "100% VERIFIED Â· 56/56 PASS",
   statusNote: "CMU 15-445/645 Academic Integrity Compliant. 0 Leaks / 0 Errors under ASan & UBSan.",
   thesis: "A disk-backed, multi-threaded relational database engine engineered from raw bytes to transactional execution under strict memory-safety, latch-crabbing, and 2PL invariants.",
   summary:
@@ -121,7 +121,7 @@ export const bustubEngineItem: ComprehensiveWorkItem = {
   metrics: [
     { value: "100%", label: "TEST SUITES VERIFIED", context: "56 / 56 PASSED ACROSS ALL 4 CORE MILESTONES" },
     { value: "0 LEAKS", label: "SANITIZER VERIFICATION", context: "CLEAN EXIT UNDER ASAN & UBSAN DETECT_LEAKS=1" },
-    { value: "4 PILLARS", label: "ENGINE ARCHITECTURE", context: "STORAGE · B+ TREE · OPTIMIZER · STRICT 2PL" },
+    { value: "4 PILLARS", label: "ENGINE ARCHITECTURE", context: "STORAGE Â· B+ TREE Â· OPTIMIZER Â· STRICT 2PL" },
   ],
   technologies: [
     "C++17 / C++20",
@@ -140,7 +140,7 @@ export const bustubEngineItem: ComprehensiveWorkItem = {
   github: "https://github.com/cn2-dev/bustub-engine",
   githubVerified: true,
   tier: 1,
-  evidenceLabel: "CMU 15-445/645 · 56/56 VERIFIED · ASAN CLEAN",
+  evidenceLabel: "CMU 15-445/645 Â· 56/56 VERIFIED Â· ASAN CLEAN",
   workCategory: "projects",
   whyIBuiltIt: [
     "Relational database internals demand simultaneous mastery of raw hardware constraints: caching 4 KB disk pages in fixed RAM frames, high-throughput concurrent tree traversal, query plan optimization, and transactional serializability.",
@@ -167,10 +167,10 @@ export const bustubEngineItem: ComprehensiveWorkItem = {
     },
   ],
   developmentJourney: [
-    { phase: "P1", title: "Storage Engine & Buffer Pool Manager", detail: "branch: p1-buffer-pool (commit: fc821a8) — 11/11 tests passed in 39.41s across LRUKReplacer, DiskScheduler, and BufferPoolManager." },
-    { phase: "P2", title: "Concurrent B+ Tree Index", detail: "branch: p2-b-plus-tree (commit: 19275ad) — 6/6 concurrent stress tests passed in 2.58s with multi-threaded latch crabbing." },
-    { phase: "P3", title: "Volcano Query Engine & Optimizer", detail: "branch: p3-query-execution (commit: a56e622) — 21/21 SQLLogicTests passed with rule-based transformations." },
-    { phase: "P4", title: "Multi-Granularity 2PL & Deadlock Detection", detail: "branch: p4-concurrency-control (commit: 0ce5626) — 11/11 concurrency suites passed with waits-for DFS victim selection." },
+    { phase: "P1", title: "Storage Engine & Buffer Pool Manager", detail: "branch: p1-buffer-pool (commit: fc821a8) â€” 11/11 tests passed in 39.41s across LRUKReplacer, DiskScheduler, and BufferPoolManager." },
+    { phase: "P2", title: "Concurrent B+ Tree Index", detail: "branch: p2-b-plus-tree (commit: 19275ad) â€” 6/6 concurrent stress tests passed in 2.58s with multi-threaded latch crabbing." },
+    { phase: "P3", title: "Volcano Query Engine & Optimizer", detail: "branch: p3-query-execution (commit: a56e622) â€” 21/21 SQLLogicTests passed with rule-based transformations." },
+    { phase: "P4", title: "Multi-Granularity 2PL & Deadlock Detection", detail: "branch: p4-concurrency-control (commit: 0ce5626) â€” 11/11 concurrency suites passed with waits-for DFS victim selection." },
   ],
   caseStudiesList: [
     {
@@ -219,18 +219,18 @@ export const bustubEngineItem: ComprehensiveWorkItem = {
   linksList: [
     { label: "ARCHITECTURE CASE STUDY", href: "/case-studies/bustub-engine", type: "docs" },
     { label: "VERIFICATION & TELEMETRY PROOF", href: "/works/bustub/WORK_PROOF.md", type: "paper" },
-    { label: "PRIVATE REPOSITORY — ACCESS RESTRICTED (CMU COMPLIANT)", href: "https://github.com/cn2-dev/bustub-engine", type: "github" },
+    { label: "PRIVATE REPOSITORY â€” ACCESS RESTRICTED (CMU COMPLIANT)", href: "https://github.com/cn2-dev/bustub-engine", type: "github" },
   ],
   detail: {
     problem: [
-      "A relational database engine must coordinate buffer management, indexing, query execution, and concurrency control under strict memory-safety and high-concurrency constraints — any flaw in one layer cascades through the entire system.",
+      "A relational database engine must coordinate buffer management, indexing, query execution, and concurrency control under strict memory-safety and high-concurrency constraints â€” any flaw in one layer cascades through the entire system.",
       "Bridging the semantic gap between raw, page-oriented block storage (4 KB disk pages) and low-latency, multi-threaded transactional SQL queries without corrupting memory, leaking page frames, or deadlocking worker threads.",
       "Designing high-concurrency index structures where concurrent node splits and merges do not introduce root-level latch contention or thread starvation.",
       "Transforming unoptimized declarative relational plans into sub-quadratic physical operator trees that execute streaming iterators without materialization overhead.",
     ],
     approach: [
       "Built each subsystem as an independently verifiable module with authentic commit hashes and test telemetry, then integrated them through a shared Transaction/ExecutionContext boundary.",
-      "Applied latch crabbing for B+ Tree concurrency, strict multi-granularity 2PL for transaction isolation, and autonomous DFS deadlock detection — each backed by dedicated test suites.",
+      "Applied latch crabbing for B+ Tree concurrency, strict multi-granularity 2PL for transaction isolation, and autonomous DFS deadlock detection â€” each backed by dedicated test suites.",
       "Validated memory safety with AddressSanitizer and UndefinedBehaviorSanitizer across all 56 test suites, with clang-tidy and Google C++ style compliance.",
     ],
     architecture: [
@@ -281,14 +281,14 @@ export const bustubEngineItem: ComprehensiveWorkItem = {
       },
     ],
     results: [
-      "P1: 11 / 11 test suites passed — LRU-K replacer, disk scheduler, buffer pool manager (including ContentionTest and DeadlockTest in 39.41s).",
+      "P1: 11 / 11 test suites passed â€” LRU-K replacer, disk scheduler, buffer pool manager (including ContentionTest and DeadlockTest in 39.41s).",
       "P2: 6 / 6 concurrent stress tests passed in 2.58s with multi-threaded latch crabbing.",
       "P3: 21 / 21 SQLLogicTest suites passed cleanly (p3.01-seqscan through p3.20-window-function).",
-      "P4: 11 / 11 concurrency suites passed — lock manager, deadlock detection, and transaction integration.",
+      "P4: 11 / 11 concurrency suites passed â€” lock manager, deadlock detection, and transaction integration.",
       "Sanitizers: 0 leaks, 0 errors, 0 races under AddressSanitizer (detect_leaks=1, strict_init_order=1) and UndefinedBehaviorSanitizer.",
     ],
     limitations: [
-      "Implementation source is private under CMU 15-445/645 academic integrity compliance — read-only reviewer access available to hiring teams upon request.",
+      "Implementation source is private under CMU 15-445/645 academic integrity compliance â€” read-only reviewer access available to hiring teams upon request.",
       "Currently operates with fixed 4 KB disk pages without variable-length compressed columnar storage.",
       "Deadlock detection runs periodically via a background daemon thread rather than synchronously at lock timeout.",
     ],
@@ -320,7 +320,7 @@ export const strataEngineItem: ComprehensiveWorkItem = {
   shortTitle: "STRATA-ENGINE",
   categoryLabel: "QUANTITATIVE STRATEGY & RISK EXECUTION PLATFORM",
   tags: ["QUANT", "ENGINEERING", "FINTECH"],
-  status: "UNPUBLISHED · NO BENCHMARK RELEASED",
+  status: "UNPUBLISHED Â· NO BENCHMARK RELEASED",
   statusNote:
     "Multi-market execution engine with an isolated pre-trade risk gate. The source repository is not published, and no latency, throughput or availability benchmark has been released.",
   thesis: "Systematic execution should enforce pre-trade capital and risk invariants before an order ever reaches exchange sockets.",
@@ -368,13 +368,13 @@ export const strataEngineItem: ComprehensiveWorkItem = {
   ],
   evidenceAndResults: [
     "No benchmark, test-suite result or runtime telemetry has been published for this build, so no latency, throughput or availability figure is claimed here.",
-    "The four-layer design — market intake, book state, invariant gate, router bus — is documented below.",
+    "The four-layer design â€” market intake, book state, invariant gate, router bus â€” is documented below.",
   ],
   screenshotsAndVisuals: [
     {
       title: "System Architecture Schematic",
       type: "schematic",
-      caption: "Multi-layered decoupled bus between state engine, risk governor, and order routing. Schematic only — no measurement data.",
+      caption: "Multi-layered decoupled bus between state engine, risk governor, and order routing. Schematic only â€” no measurement data.",
     },
   ],
   linksList: [{ label: "ARCHITECTURE DOCUMENTATION", href: "#architecture", type: "docs" }],
@@ -395,7 +395,7 @@ export const strataEngineItem: ComprehensiveWorkItem = {
     ],
     results: [
       "Design and implementation cover a four-layer pipeline: market intake, book state, invariant gate and router bus.",
-      "No measured result is published for this build — any latency, adherence or availability figure would be unsupported.",
+      "No measured result is published for this build â€” any latency, adherence or availability figure would be unsupported.",
     ],
     limitations: [
       "No public repository, benchmark harness or test log exists for this build, so performance and correctness claims cannot be inspected.",
@@ -421,7 +421,7 @@ export const systemsKernelItem: ComprehensiveWorkItem = {
   shortTitle: "SYSTEMS KERNEL",
   categoryLabel: "DESKTOP RESEARCH DAEMON & AUTONOMOUS WORKSPACE KERNEL",
   tags: ["ENGINEERING", "TOOLS", "AI"],
-  status: "PROTOTYPE · SOURCE NOT PUBLISHED",
+  status: "PROTOTYPE Â· SOURCE NOT PUBLISHED",
   statusNote: "Lightweight background daemon for quantitative workstation telemetry, process supervision, and market monitoring. Source is not published and no measurement has been released.",
   thesis:
     "Financial researchers need an autonomous workspace environment that supervises market feeds and triggers alerts without keeping the machine busy while nothing is happening.",
@@ -508,7 +508,7 @@ export const sentimentStreamItem: ComprehensiveWorkItem = {
   shortTitle: "SENTIMENT STREAM",
   categoryLabel: "REAL-TIME FINANCIAL NLP & SENTIMENT AGENT",
   tags: ["AI", "FINTECH", "RESEARCH"],
-  status: "PROTOTYPE · SOURCE NOT PUBLISHED",
+  status: "PROTOTYPE Â· SOURCE NOT PUBLISHED",
   statusNote:
     "Streaming financial news NLP engine with citation guardrails against unverifiable claims. Source is not published and no benchmark has been released.",
   thesis: "Financial sentiment analysis must extract concrete market signals and citations without speculative extrapolation.",
@@ -612,7 +612,7 @@ export const billingDataGatewayItem: ComprehensiveWorkItem = {
   github: "https://github.com/cn2-dev/billing-data-gateway",
   githubVerified: false,
   tier: 2,
-  evidenceLabel: "SELF-BENCHMARK · RELEASED",
+  evidenceLabel: "SELF-BENCHMARK Â· RELEASED",
   workCategory: "products",
   whyIBuiltIt: [
     "Billing systems need deterministic throughput without external dependency risk.",
@@ -621,7 +621,7 @@ export const billingDataGatewayItem: ComprehensiveWorkItem = {
   keyCapabilities: [
     { title: "High-Throughput Ingestion", desc: "Processes 487,421 records/second with deterministic latency." },
     { title: "Full Validation Pipeline", desc: "Audit-grade traceability for every billing record." },
-    { title: "Zero-Dependency C11", desc: "No transitive dependencies — compiles with standard C11 toolchain only." },
+    { title: "Zero-Dependency C11", desc: "No transitive dependencies â€” compiles with standard C11 toolchain only." },
   ],
   engineeringChallenges: [],
   developmentJourney: [{ phase: "v1.0", title: "Gateway Release", detail: "First production release with 487K records/second throughput." }],
@@ -689,25 +689,25 @@ export const settleIqItem: ComprehensiveWorkItem = {
 
 export const stratlabItem: ComprehensiveWorkItem = {
   id: "stratlab",
-  title: "STRATLAB — Quantitative Strategy Backtesting Platform",
+  title: "STRATLAB â€” Quantitative Strategy Backtesting Platform",
   shortTitle: "STRATLAB",
-  categoryLabel: "HARVARD CS50x FINAL CAPSTONE • QUANTITATIVE STRATEGY & ANALYTICS",
+  categoryLabel: "HARVARD CS50x FINAL CAPSTONE â€¢ QUANTITATIVE STRATEGY & ANALYTICS",
   tags: ["PYTHON", "FLASK", "SQLITE", "CHART.JS", "FINTECH", "RESEARCH"],
-  status: "PRODUCTION · 100% VERIFIED",
-  statusNote: "CS50x Final Capstone Project — Harvard University. Quantitative strategy backtesting and analytics platform.",
+  status: "PRODUCTION Â· 100% VERIFIED",
+  statusNote: "CS50x Final Capstone Project â€” Harvard University. Quantitative strategy backtesting and analytics platform.",
   thesis: "A research idea becomes knowledge only when its evidence is complete, reproducible, and verifiable under historical simulation.",
   summary:
     "StratLab is a quantitative strategy backtesting and analytics platform developed as the Harvard University CS50x Final Capstone Project. It provides deterministic historical backtesting, portfolio analytics, and interactive performance visualization with verified academic credentials.",
   metrics: [
     { value: "CS50x", label: "HARVARD CAPSTONE", context: "VERIFIED FINAL PROJECT WITH HONORS" },
     { value: "100%", label: "DETERMINISTIC SIMULATION", context: "HISTORICAL STRATEGY REPLAY & METRICS" },
-    { value: "FULL-STACK", label: "PRODUCTION STACK", context: "PYTHON · FLASK · SQLITE · CHART.JS" },
+    { value: "FULL-STACK", label: "PRODUCTION STACK", context: "PYTHON Â· FLASK Â· SQLITE Â· CHART.JS" },
   ],
   technologies: ["HTML5", "Python 3.10+", "Flask", "Bootstrap 5.3", "Chart.js 4.x", "SQLite", "MIT License"],
   github: "https://github.com/cn2-dev/stratlab",
   githubVerified: true,
   tier: 1,
-  evidenceLabel: "CS50x FINAL CAPSTONE · HARVARD ONLINE VERIFIED",
+  evidenceLabel: "CS50x FINAL CAPSTONE Â· HARVARD ONLINE VERIFIED",
   workCategory: "projects",
   whyIBuiltIt: [
     "Harvard CS50x requires a final capstone project demonstrating full-stack development skills.",
@@ -723,7 +723,7 @@ export const stratlabItem: ComprehensiveWorkItem = {
     { phase: "v1.0", title: "CS50x Final Project", detail: "StratLab algorithmic backtesting and analytics platform." },
   ],
   caseStudiesList: [],
-  evidenceAndResults: ["CS50x Final Capstone Project — verified by Harvard Online."],
+  evidenceAndResults: ["CS50x Final Capstone Project â€” verified by Harvard Online."],
   screenshotsAndVisuals: [],
   linksList: [
     { label: "GITHUB REPOSITORY", href: "https://github.com/cn2-dev/stratlab", type: "github" },
@@ -737,17 +737,17 @@ export const stratlabItem: ComprehensiveWorkItem = {
     limitations: [],
     testing: [],
     artifacts: [],
-    currentState: ["CS50x Final Project — Production."],
+    currentState: ["CS50x Final Project â€” Production."],
   },
 };
 
 /**
  * Context Engineering Labs.
  *
- * Six implementations of the agent stack — portable knowledge, an MCP
+ * Six implementations of the agent stack â€” portable knowledge, an MCP
  * server, a cross-agent plugin bundle, a multi-agent code-quality
  * pipeline, an agent activity dashboard and a sandboxed execution
- * harness — built while studying the Hugging Face Context Engineering
+ * harness â€” built while studying the Hugging Face Context Engineering
  * Course.
  *
  * One repository, six source directories. The catalogue entry says so
@@ -761,9 +761,9 @@ export const stratlabItem: ComprehensiveWorkItem = {
  */
 export const contextEngineeringLabsItem: ComprehensiveWorkItem = {
   id: "context-engineering-labs",
-  title: "Context Engineering Labs — Six Agent Systems, One Repository",
+  title: "Context Engineering Labs â€” Six Agent Systems, One Repository",
   shortTitle: "CONTEXT ENGINEERING LABS",
-  categoryLabel: "AGENT INFRASTRUCTURE · SKILLS, MCP, PLUGINS, ORCHESTRATION, OBSERVABILITY & SANDBOXING",
+  categoryLabel: "AGENT INFRASTRUCTURE Â· SKILLS, MCP, PLUGINS, ORCHESTRATION, OBSERVABILITY & SANDBOXING",
   tags: ["AI", "AGENTS", "MCP", "PYTHON", "ORCHESTRATION", "OBSERVABILITY", "SECURITY"],
   status: "72 / 72 TESTS REPRODUCED",
   statusNote:
@@ -773,7 +773,7 @@ export const contextEngineeringLabsItem: ComprehensiveWorkItem = {
   summary:
     "Six implementations of that structure in one repository, built while studying the Hugging Face Context Engineering Course: a portable Agent Skill that validates datasets before training, an MCP server exposing five analysis tools over JSON-RPC 2.0 on stdio, a cross-agent plugin bundle with three host manifests, a four-role multi-agent code-quality pipeline with deterministic and live modes, a FastAPI and Gradio dashboard that normalises agent lifecycle events, and a standard-library execution harness with path confinement, command allowlisting, write gating and SSRF preflight.",
   metrics: [
-    { value: "72 / 72", label: "TESTS PASSING", context: "RE-RUN LOCALLY FROM A FRESH CLONE · PYTEST 9.1.1" },
+    { value: "72 / 72", label: "TESTS PASSING", context: "RE-RUN LOCALLY FROM A FRESH CLONE Â· PYTEST 9.1.1" },
     { value: "6", label: "IMPLEMENTATIONS", context: "SIX SOURCE DIRECTORIES IN ONE REPOSITORY" },
     { value: "1", label: "PUBLIC REPOSITORY", context: "ONE TREE, ONE LICENCE, ONE TEST SUITE" },
   ],
@@ -790,17 +790,17 @@ export const contextEngineeringLabsItem: ComprehensiveWorkItem = {
   github: "https://github.com/cn2-dev/context-engineering-labs",
   githubVerified: true,
   tier: 1,
-  evidenceLabel: "TEST SUITE REPRODUCED LOCALLY · ONE REPOSITORY · NO CERTIFICATE CLAIMED",
+  evidenceLabel: "TEST SUITE REPRODUCED LOCALLY Â· ONE REPOSITORY Â· NO CERTIFICATE CLAIMED",
   workCategory: "projects",
   /*
    * The structural fields below are deliberately short. The deep record
    * for this build is the bespoke page at /works/context-engineering-labs
-   * — it carries the six-unit breakdown, the verification run and the
+   * â€” it carries the six-unit breakdown, the verification run and the
    * per-unit limitations in full. Repeating that content here would
    * create a second copy that could drift from the page it describes.
    */
   whyIBuiltIt: [
-    "Most agent portfolios show a prompt and a tool call. The parts that decide whether an agent is dependable in production — the packaging, the protocol, the permission boundary, the telemetry — are exactly the parts that are tedious to build and easy to skip.",
+    "Most agent portfolios show a prompt and a tool call. The parts that decide whether an agent is dependable in production â€” the packaging, the protocol, the permission boundary, the telemetry â€” are exactly the parts that are tedious to build and easy to skip.",
     "This repository builds those parts deliberately and in order: knowledge first, then the protocol to call it through, then the bundle that ships it, then the agents that divide the work, then the telemetry to see what happened, and finally the boundary that decides what the agent may touch.",
   ],
   keyCapabilities: [
@@ -809,12 +809,12 @@ export const contextEngineeringLabsItem: ComprehensiveWorkItem = {
     { title: "Cross-Agent Distribution", desc: "One bundle expressed in OpenCode/npm, Claude Code and Codex manifest formats, with three declarative skills and a JavaScript lifecycle plugin." },
     { title: "Multi-Agent Orchestration", desc: "Researcher to Implementer handoff, two reviewers fanned out on a two-worker pool, a boolean sign-off, and a live mode driving a real OpenCode server over its REST API." },
     { title: "Lifecycle Observability", desc: "A FastAPI receiver and Gradio dashboard over a bounded 500-event buffer, with an SSE bridge that normalises OpenCode, Claude and Codex payloads into one lifecycle taxonomy." },
-    { title: "Execution Boundary", desc: "Path confinement, a command allowlist with shell-token rejection, write gating over credential paths, SSRF preflight on resolved addresses, and error sanitisation — in the Python standard library only." },
+    { title: "Execution Boundary", desc: "Path confinement, a command allowlist with shell-token rejection, write gating over credential paths, SSRF preflight on resolved addresses, and error sanitisation â€” in the Python standard library only." },
   ],
   engineeringChallenges: [],
   developmentJourney: [
     { phase: "PROBLEM", title: "Problem", detail: "An agent's reliability is decided by the structure around it, not by the prompt alone." },
-    { phase: "ARCHITECTURE", title: "Architecture", detail: "Six layers: knowledge, protocol, packaging, orchestration, observability and execution boundary — each answering the one below it." },
+    { phase: "ARCHITECTURE", title: "Architecture", detail: "Six layers: knowledge, protocol, packaging, orchestration, observability and execution boundary â€” each answering the one below it." },
     { phase: "IMPLEMENTATION", title: "Implementation", detail: "Six source directories in one repository, with per-unit documentation, architecture notes, changelogs and environment templates." },
     { phase: "VALIDATION", title: "Validation", detail: "A 72-case pytest suite across the six units plus a cross-unit integration audit, re-run from a fresh clone." },
     { phase: "RESULTS", title: "Results", detail: "72 of 72 passing locally in 28.38s, including one live end-to-end test that drives a real OpenCode session." },
@@ -822,10 +822,10 @@ export const contextEngineeringLabsItem: ComprehensiveWorkItem = {
   ],
   caseStudiesList: [],
   evidenceAndResults: [
-    "72 of 72 tests pass when the suite is re-run from a fresh clone — Python 3.12.10, pytest 9.1.1, 28.38s.",
+    "72 of 72 tests pass when the suite is re-run from a fresh clone â€” Python 3.12.10, pytest 9.1.1, 28.38s.",
     "71 of the 72 cases are self-contained. The remaining one drives a live OpenCode server and has no skip marker, so it errors rather than skipping when no daemon is running.",
     "All 26 repository URLs and the 21 documentation URLs this page links to were checked over HTTP and resolve.",
-    "Unit 05 is the only part with a genuine end-to-end test against a live service; Unit 03's suite is structural — it parses manifests and reads the plugin source as text, and never executes the JavaScript.",
+    "Unit 05 is the only part with a genuine end-to-end test against a live service; Unit 03's suite is structural â€” it parses manifests and reads the plugin source as text, and never executes the JavaScript.",
     "No Hugging Face certificate is claimed. The repository's own progress document records course completion as self-reported and unverified.",
     "Nothing is deployed. The dashboard, MCP server and pipeline are local processes; the repository is source, documentation and tests.",
   ],
@@ -839,7 +839,7 @@ export const contextEngineeringLabsItem: ComprehensiveWorkItem = {
   ],
   detail: {
     problem: [
-      "Most agent portfolios demonstrate a prompt and a tool call. The structural parts that decide whether an agent is dependable — packaging, protocol, orchestration, telemetry, permission boundaries — are the tedious parts, and they are the parts that get skipped.",
+      "Most agent portfolios demonstrate a prompt and a tool call. The structural parts that decide whether an agent is dependable â€” packaging, protocol, orchestration, telemetry, permission boundaries â€” are the tedious parts, and they are the parts that get skipped.",
     ],
     approach: [
       "Build the six layers in dependency order, in one repository, with a test suite per unit and a cross-unit integration audit at the root.",
@@ -864,7 +864,7 @@ export const contextEngineeringLabsItem: ComprehensiveWorkItem = {
     ],
     testing: [
       "72 pytest cases: 10 for dataset validation, 9 for the MCP server, 6 for the plugin bundle, 11 for the multi-agent pipeline, 9 for the dashboard and forwarder, 15 for the execution harness, and 12 for the cross-unit integration audit.",
-      "71 cases are self-contained. One — the end-to-end event-forwarding test — requires a running OpenCode daemon at 127.0.0.1:28894 and a model that answers; it has no skip marker, so without one it errors rather than skipping.",
+      "71 cases are self-contained. One â€” the end-to-end event-forwarding test â€” requires a running OpenCode daemon at 127.0.0.1:28894 and a model that answers; it has no skip marker, so without one it errors rather than skipping.",
     ],
     artifacts: [
       "One public MIT-licensed repository containing six implementations, their documentation, per-unit architecture notes and changelogs.",
@@ -1188,7 +1188,7 @@ export const forgeWorkspaceItem: ComprehensiveWorkItem = {
   categoryLabel: "3-Tier Data Ingestion Platform (Private)",
   tags: ["C", "IPC", "SHARED MEMORY", "LOW LATENCY"],
   status: "PRIVATE REPOSITORY",
-  statusNote: "Private repository — access restrictions apply. Source code and implementation details are not publicly exposed.",
+  statusNote: "Private repository â€” access restrictions apply. Source code and implementation details are not publicly exposed.",
   thesis: "High-velocity data ingestion needs a 3-tier architecture with lock-free shared memory.",
   summary: "A high-velocity, ultra-low-latency 3-tier data ingestion platform written in pure C. Utilizes lock-free POSIX shared memory ring buffers, atomic pointer synchronization, and kernel-level thread scheduling.",
   metrics: [],
@@ -1214,7 +1214,7 @@ export const forgeWorkspaceItem: ComprehensiveWorkItem = {
     approach: ["Build a pure C platform using lock-free POSIX shared memory ring buffers."],
     architecture: [],
     results: [],
-    limitations: ["Private repository — source code and implementation details not publicly exposed."],
+    limitations: ["Private repository â€” source code and implementation details not publicly exposed."],
     testing: [],
     artifacts: [],
     currentState: ["Private repository under active development."],
@@ -1486,16 +1486,16 @@ export const cn2IdentityHubItem: ComprehensiveWorkItem = {
   categoryLabel: "Personal Portfolio & Identity Platform",
   tags: ["NEXT.JS", "TYPESCRIPT", "REACT", "PORTFOLIO"],
   status: "PRODUCTION",
-  statusNote: "Live at cn2-identity-hub.vercel.app — personal portfolio and identity platform.",
+  statusNote: "Live at cn2-identity-hub.vercel.app â€” personal portfolio and identity platform.",
   thesis: "A professional platform should document real work with verifiable evidence.",
   summary:
-    "Personal portfolio and identity platform — CN2.DEV is the digital headquarters documenting quantitative development, systematic trading research, engineering services, and published technical writing. Every claim is backed by real artifacts: working systems, test suites, research entries, certificates with verification links.",
+    "Personal portfolio and identity platform â€” CN2.DEV is the digital headquarters documenting quantitative development, systematic trading research, engineering services, and published technical writing. Every claim is backed by real artifacts: working systems, test suites, research entries, certificates with verification links.",
   metrics: [],
   technologies: ["Next.js 16", "TypeScript", "React 19", "Tailwind CSS", "Canvas 2D", "SVG"],
   github: "https://github.com/cn2-dev/cn2-identity-hub",
   githubVerified: true,
   tier: 1,
-  evidenceLabel: "PRODUCTION · LIVE SITE",
+  evidenceLabel: "PRODUCTION Â· LIVE SITE",
   workCategory: "personal",
   whyIBuiltIt: [
     "A professional identity platform should document work with verifiable evidence, not fabricated claims.",
@@ -1524,7 +1524,7 @@ export const cn2IdentityHubItem: ComprehensiveWorkItem = {
     limitations: [],
     testing: [],
     artifacts: [],
-    currentState: ["Production — live at cn2-identity-hub.vercel.app."],
+    currentState: ["Production â€” live at cn2-identity-hub.vercel.app."],
   },
 };
 
@@ -1537,13 +1537,13 @@ export const openVerseItem: ComprehensiveWorkItem = {
   status: "ACTIVE DEVELOPMENT",
   statusNote: "Personal AI assistant and unified workspace under development.",
   thesis: "A personal AI assistant should serve as a unified workspace, not a commercial product.",
-  summary: "Personal AI assistant and unified workspace — personal software build, not a commercial product.",
+  summary: "Personal AI assistant and unified workspace â€” personal software build, not a commercial product.",
   metrics: [],
   technologies: ["TypeScript", "AI", "Personal workspace"],
   github: "https://open-verse.go-live.me/",
   githubVerified: true,
   tier: 1,
-  evidenceLabel: "LIVE SITE · ACTIVE DEVELOPMENT",
+  evidenceLabel: "LIVE SITE Â· ACTIVE DEVELOPMENT",
   workCategory: "personal",
   whyIBuiltIt: [
     "A personal AI assistant should unify workspace tools without commercial product pressure.",
@@ -1584,6 +1584,119 @@ export const openVerseItem: ComprehensiveWorkItem = {
   },
 };
 
+export const nanoCoreItem: ComprehensiveWorkItem = {
+  id: "nanocore",
+  index: "W13",
+  title: "NANOCORE",
+  shortTitle: "NANOCORE",
+  categoryLabel: "Systems Infrastructure / AI Runtime",
+  tags: ["C11", "PYTHON", "SYSTEMS INFRASTRUCTURE", "AI RUNTIME", "SCALE-TO-ZERO"],
+  status: "VERIFIED",
+  statusNote: "Native Windows build verified via deterministic C11 unit tests and pytest integration suites (3/3).",
+  thesis:
+    "Constrained-hardware AI execution should be deterministic, memory-safe, and zero-idle — not a source of OOM crashes and idle RAM bloat.",
+  summary:
+    "Deterministic C11 + Python resource-virtualization runtime and scale-to-zero LLM supervisor. A zero-dependency C11 core library (libnanocore.dll / libnanocore.so) paired with a pure ctypes Python SDK that enforces hard OS memory ceilings, hibernates idle workers to zero RAM, and meters exact int64 CPU, RSS, and token usage.",
+  metrics: [
+    { value: "0 MB", label: "WORKER RAM AT IDLE", context: "ScaleToZeroWorker holds 0 active processes at rest" },
+    { value: "3/3", label: "INTEGRATION SUITES PASSED", context: "pytest Python SDK integration tests" },
+    { value: "6 GB", label: "RAM HARDWARE FLOOR", context: "OOM prevention via mmap streaming + q4_0 KV quantization" },
+  ],
+  technologies: ["C11", "Python (ctypes)", "Win32 Job Objects / POSIX RLIMIT_AS", "Shared Memory Ring Buffer", "mmap", "HTTP /v1/chat/completions"],
+  github: "https://github.com/cn2-dev/nanocore",
+  githubVerified: true,
+  tier: 1,
+  evidenceLabel: "VERIFIED · WEEK 13 FLAGSHIP",
+  workCategory: "products",
+  whyIBuiltIt: [
+    "Local LLMs and 24/7 inference workers on 1 GB micro-VMs and 6 GB laptops crash with OOM, burn idle RAM at rest, and drift in multi-tenant metering.",
+    "I built NanoCore to make constrained hardware predictable at the OS and C11 runtime layer.",
+  ],
+  keyCapabilities: [
+    {
+      title: "Hardware Auto-Profiler & Adaptive Router",
+      desc: "Computes safe GPU layer splits (-ngl), enforces --mmap NVMe/SSD weight streaming, applies q4_0 KV-cache quantization, and routes routine prompts to compact models while escalating complex prompts.",
+    },
+    {
+      title: "Hard OS Memory Ceilings",
+      desc: "Isolates runaway workers via OS-enforced memory limits (Job Objects on Windows, RLIMIT_AS on POSIX) over a shared-memory ring buffer (CreateFileMappingA / shm_open + mmap).",
+    },
+    {
+      title: "Scale-to-Zero Supervisor",
+      desc: "Socket-activated HTTP /v1/chat/completions supervisor holding 0 active worker processes at rest, cold-starting on demand, metering exact int64 CPU microseconds, peak RSS bytes, and tokens, and hibernating after idle timeout.",
+    },
+  ],
+  engineeringChallenges: [
+    {
+      challenge: "Preventing OOM crashes on 6 GB hardware when loading multi-billion-parameter models.",
+      solution: "Auto-profiler calculates safe -ngl layer splits, forces --mmap weight streaming, and applies q4_0 KV-cache quantization — trading raw generation tokens/sec for deterministic memory safety.",
+    },
+    {
+      challenge: "Eliminating idle RAM burn from workers that sit idle 24/7.",
+      solution: "ScaleToZeroWorker maintains zero active worker processes at rest and wakes workers only on HTTP /v1/chat/completions traffic, hibernating after the idle window expires.",
+    },
+    {
+      challenge: "Avoiding floating-point drift in multi-tenant usage accounting.",
+      solution: "All metering (CPU microseconds, peak RSS bytes, token counts) uses exact int64 integer math — zero floats.",
+    },
+  ],
+  developmentJourney: [
+    {
+      phase: "v1.0",
+      title: "NanoCore Core & Supervisor",
+      detail: "Commit bcb1fa5 — libnanocore.dll (Windows) verified; POSIX libnanocore.so source implemented; ctypes Python SDK passing 3/3 integration tests.",
+    },
+  ],
+  caseStudiesList: [
+    {
+      title: "NanoCore — Deterministic C11 + Python Resource-Virtualization Runtime",
+      summary: "Zero-dependency C11 core + ctypes Python SDK enforcing hard OS memory ceilings, scale-to-zero idle workers, and exact int64 metering for constrained-hardware AI execution.",
+      outcome: "Native Windows build and Python SDK verified via deterministic C11 unit tests (test_core.exe) and pytest integration suites (3/3 passing).",
+    },
+  ],
+  evidenceAndResults: [
+    "Deterministic C11 unit tests (test_core.exe) and Python SDK integration suites (pytest 3/3) pass on Windows (libnanocore.dll).",
+    "POSIX/Linux libnanocore.so source implemented with shm_open/mmap/RLIMIT_AS; queued for CI binary verification.",
+    "ScaleToZeroWorker holds 0 active worker processes at idle; meters exact int64 CPU µs, peak RSS bytes, and tokens.",
+  ],
+  screenshotsAndVisuals: [],
+  linksList: [
+    { label: "GITHUB REPOSITORY", href: "https://github.com/cn2-dev/nanocore", type: "github" },
+    { label: "COMMIT bcb1fa5", href: "https://github.com/cn2-dev/nanocore/commit/bcb1fa5", type: "github" },
+  ],
+  detail: {
+    problem: ["Running local LLMs and 24/7 inference workers on constrained hardware causes OOM crashes, idle RAM bloat at rest, and floating-point drift in multi-tenant usage metering."],
+    approach: ["Zero-dependency C11 core library (libnanocore) paired with a pure ctypes Python SDK: hardware auto-profiler + adaptive router, hard OS memory ceilings over a shared-memory ring buffer, and a socket-activated scale-to-zero HTTP supervisor."],
+    architecture: [
+      {
+        name: "C11 Core Library",
+        role: "Zero-dependency runtime core (libnanocore.dll / libnanocore.so)",
+        detail: ["Hard OS memory ceilings", "Shared-memory ring buffer", "mmap weight streaming"],
+      },
+      {
+        name: "Python ctypes SDK",
+        role: "Zero-dependency Python binding to the C11 core",
+        detail: ["/v1/chat/completions client", "Scale-to-zero worker control", "int64 metering"],
+      },
+      {
+        name: "Auto-Profiler & Adaptive Router",
+        role: "GPU layer splits, KV quantization, small-to-large prompt routing",
+        detail: ["-ngl layer splits", "--mmap NVMe streaming", "q4_0 KV-cache quantization"],
+      },
+      {
+        name: "Scale-to-Zero Supervisor",
+        role: "Socket-activated HTTP /v1/chat/completions worker lifecycle",
+        detail: ["0 active workers at idle", "int64 CPU µs / RSS / token metering", "Idle hibernation"],
+      },
+    ],
+    results: ["Native Windows build verified via deterministic C11 unit tests and pytest integration suites (3/3). Scale-to-zero holds 0 active workers at idle; exact int64 metering with zero float drift."],
+    limitations: ["Native Linux .so compilation pending CI/WSL2 verification before binary release."],
+    testing: ["Deterministic C11 unit tests (test_core.exe); Python ctypes SDK integration tests (pytest 3/3 passing)."],
+    artifacts: ["libnanocore.dll (Windows); libnanocore.so source (POSIX); ctypes Python SDK."],
+    currentState: ["Native Windows build verified; POSIX source implemented and queued for CI binary verification."],
+  },
+};
+
 export const ALL_WORKS: ComprehensiveWorkItem[] = [
   bustubEngineItem,
   strataEngineItem,
@@ -1614,6 +1727,7 @@ export const ALL_WORKS: ComprehensiveWorkItem[] = [
   axiomProtocolReleaseItem,
   axiomProtocolItem,
   hydraCoreItem,
+  nanoCoreItem,
 ].map((item, i) => ({
   ...item,
   index: item.index || `WK-${i + 1}`,
@@ -1635,4 +1749,5 @@ export function getWorksByCategory(cat: WorkCategoryType): ComprehensiveWorkItem
 export function getWorkItem(id: string): ComprehensiveWorkItem | undefined {
   return UNIQUE_WORKS.find((w) => w.id === id);
 }
+
 

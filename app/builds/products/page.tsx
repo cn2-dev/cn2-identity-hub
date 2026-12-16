@@ -6,13 +6,13 @@ import MarketDepth from "@/components/visuals/market-depth";
 import { getAllWorks, WORK_CATEGORIES } from "@/data/works";
 
 export const metadata: Metadata = {
-  title: "PRODUCTS & PLATFORMS — BUILDS — Bukya Naresh / CN2.dev",
+  title: "PRODUCTS & PLATFORMS â€” BUILDS â€” Bukya Naresh / CN2.DEV",
   description:
-    "Commercial products and platforms — verified systems with documented architecture, capabilities and evidence.",
+    "Commercial products and platforms â€” verified systems with documented architecture, capabilities and evidence.",
   alternates: { canonical: "/builds/products" },
   openGraph: {
     images: ["opengraph-image"],
-    title: "Products & Platforms — BUILDS — Bukya Naresh / CN2.dev",
+    title: "Products & Platforms â€” BUILDS â€” Bukya Naresh / CN2.DEV",
     description:
       "Verified commercial products and platforms with documented architecture and evidence.",
   },
@@ -70,7 +70,7 @@ function ProductEntry({
               className="corner-ticks group inline-flex items-center gap-2 text-sm label-mono text-muted transition-colors hover:text-signal"
             >
               <span>LIVE SITE</span>
-              <span aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-1">→</span>
+              <span aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-1">â†’</span>
             </a>
           )}
           {caseStudyUrl && (
@@ -79,7 +79,7 @@ function ProductEntry({
               className="corner-ticks group inline-flex items-center gap-2 text-sm label-mono text-muted transition-colors hover:text-signal"
             >
               <span>CASE STUDY</span>
-              <span aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-1">→</span>
+              <span aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-1">â†’</span>
             </a>
           )}
           {repoUrl && (
@@ -90,7 +90,7 @@ function ProductEntry({
               className="corner-ticks group inline-flex items-center gap-2 text-sm label-mono text-signal transition-colors hover:text-white"
             >
               <span>VIEW REPOSITORY</span>
-              <span aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-1">→</span>
+              <span aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-1">â†’</span>
             </a>
           )}
         </div>
@@ -113,7 +113,7 @@ export default function ProductsPage() {
           <Reveal>
             <div className="flex flex-wrap items-baseline justify-between gap-4">
               <p className="label-mono text-signal">BUILDS / PRODUCTS & PLATFORMS</p>
-              <p className="label-mono text-faint">COMMERCIAL PRODUCTS · VERIFIED DELIVERY</p>
+              <p className="label-mono text-faint">COMMERCIAL PRODUCTS Â· VERIFIED DELIVERY</p>
             </div>
           </Reveal>
           <Reveal delay={100}>
@@ -123,7 +123,7 @@ export default function ProductsPage() {
           </Reveal>
           <Reveal delay={160}>
             <p className="mt-8 max-w-2xl text-lg leading-relaxed text-muted md:text-xl">
-              Commercial products and platforms built for production use — each documented from the
+              Commercial products and platforms built for production use â€” each documented from the
               original problem through architecture, implementation, testing, and verifiable evidence.
               These are systems delivered to clients or deployed in live environments.
             </p>
@@ -138,7 +138,7 @@ export default function ProductsPage() {
               PRODUCTS & PLATFORMS
             </h2>
             <p className="mt-2 label-mono text-xs text-faint">
-              {products.length} PRODUCTS · VERIFIED ARCHITECTURES
+              {products.length} PRODUCTS Â· VERIFIED ARCHITECTURES
             </p>
           </header>
 
@@ -166,3 +166,4 @@ export default function ProductsPage() {
     </>
   );
 }
+

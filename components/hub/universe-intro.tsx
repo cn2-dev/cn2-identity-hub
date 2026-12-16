@@ -4,11 +4,11 @@ import UniversePortal from "@/components/hub/visuals/universe-portal";
 import { site } from "@/data/site";
 
 /**
- * UniverseIntro — the /hub opening experience.
+ * UniverseIntro â€” the /hub opening experience.
  *
  * "Explore the CN2.DEV universe": an atmosphere, not an explanation. A
  * data gate stands to the right, lighting a dark reflective room; the copy
- * introduces the universe in one line and offers one action — enter the
+ * introduces the universe in one line and offers one action â€” enter the
  * first destination. The portal carries gentle motion that leans with the
  * scroll (progressive enhancement; frozen under reduced motion).
  */
@@ -20,7 +20,7 @@ export default function UniverseIntro() {
       <div className="hub-portal-parallax absolute inset-0">
         <UniversePortal />
       </div>
-      {/* readability scrim — strongest where the copy sits */}
+      {/* readability scrim â€” strongest where the copy sits */}
       <div
         aria-hidden="true"
         className="absolute inset-0 bg-gradient-to-r from-background via-background/60 to-transparent lg:w-[58%]"
@@ -61,8 +61,8 @@ export default function UniverseIntro() {
           </Reveal>
           <Reveal delay={360}>
             <p className="mt-6 label-mono text-muted">
-              {site.name} <span className="text-signal">·</span> {site.identity}{" "}
-              <span className="text-faint">· {site.descriptor}</span>
+              {site.name} <span className="text-signal">Â·</span> {site.identity}{" "}
+              <span className="text-faint">Â· {site.descriptor}</span>
             </p>
           </Reveal>
           <Reveal delay={430}>
@@ -72,7 +72,7 @@ export default function UniverseIntro() {
             >
               EXPLORE THE UNIVERSE
               <span aria-hidden="true" className="arr-down transition-transform duration-300 group-hover:translate-y-1">
-                ↓
+                â†“
               </span>
             </Link>
           </Reveal>
@@ -81,3 +81,4 @@ export default function UniverseIntro() {
     </header>
   );
 }
+

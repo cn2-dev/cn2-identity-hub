@@ -28,40 +28,43 @@ const plexMono = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://cn2-identity-hub.vercel.app"),
+  metadataBase: new URL("https://cn2.is-a.dev"),
   title: {
-    default: "BUKYA NARESH — CN2.DEV",
-    template: "%s — BUKYA NARESH / CN2.DEV",
+    default: "BUKYA NARESH â€” CN2.DEV",
+    template: "%s â€” BUKYA NARESH / CN2.DEV",
   },
   description:
-    "CN2.dev — the digital headquarters of Bukya Naresh. infrastructure development through research, markets, data and engineering: deterministic systems for understanding markets.",
+    "AI-Native Systems Architect (CN2.DEV) â€” Bukya Naresh builds deterministic C11/Python runtimes, autonomous multi-agent platforms, quantitative execution engines, and low-latency systems.",
   alternates: { canonical: "/" },
   keywords: [
-    "infrastructure research",
-    "systematic trading",
-    "market data infrastructure",
-    "backtesting",
-    "risk engineering",
+    "AI-Native Systems Architect",
+    "CN2.DEV",
+    "deterministic runtimes",
+    "C11 systems engineering",
+    "autonomous multi-agent platforms",
+    "quantitative execution engines",
+    "low-latency systems",
+    "high-performance computing",
     "Bukya Naresh",
-    "CN2.dev",
     "CN2",
   ],
   authors: [{ name: "Bukya Naresh" }],
   creator: "Bukya Naresh",
   openGraph: {
+    url: "https://cn2.is-a.dev",
     images: ["/opengraph-image"],
-    title: "BUKYA NARESH — CN2.DEV",
+    title: "BUKYA NARESH â€” CN2.DEV",
     description:
-      "infrastructure development through research, markets, data and engineering.",
+      "AI-Native Systems Architect (CN2.DEV) â€” deterministic C11/Python runtimes, autonomous multi-agent platforms, quantitative execution engines, low-latency systems.",
     type: "website",
-    siteName: "BUKYA NARESH — CN2.DEV",
+    siteName: "BUKYA NARESH â€” CN2.DEV",
     locale: "en_IN",
   },
   twitter: {
     card: "summary_large_image",
-    title: "BUKYA NARESH — CN2.DEV",
+    title: "BUKYA NARESH â€” CN2.DEV",
     description:
-      "infrastructure development through research, markets, data and engineering.",
+      "AI-Native Systems Architect (CN2.DEV) â€” deterministic C11/Python runtimes, autonomous multi-agent platforms, quantitative execution engines, low-latency systems.",
   },
   robots: { index: true, follow: true },
 };
@@ -77,7 +80,7 @@ export const viewport: Viewport = {
 
 const themeInit = `(function(){try{var t=localStorage.getItem('ni-theme');if(t!=='light'&&t!=='dark'){t=window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.classList.toggle('dark',t==='dark');}catch(e){document.documentElement.classList.add('dark');}})();`;
 
-/** Structured data — only what the site can substantiate: identity and profiles. */
+/** Structured data â€” only what the site can substantiate: identity and profiles. */
 const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
@@ -92,7 +95,7 @@ const jsonLd = {
         {
             "@type": "WebSite",
             "@id": `${site.url}/#website`,
-            name: "BUKYA NARESH — CN2.DEV",
+            name: "BUKYA NARESH â€” CN2.DEV",
             url: site.url,
             publisher: { "@id": `${site.url}/#person` },
         },
@@ -135,4 +138,5 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     </html>
   );
 }
+
 

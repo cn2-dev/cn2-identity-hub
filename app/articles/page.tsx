@@ -10,17 +10,17 @@ import { site } from "@/data/site";
 export const metadata: Metadata = {
   title: "Articles",
   description:
-    "Engineering notes on infrastructure systems, market data and research infrastructure — written from work I've already done, with the limits stated.",
+    "Engineering notes on infrastructure systems, market data and research infrastructure â€” written from work I've already done, with the limits stated.",
   alternates: { canonical: "/articles" },
   openGraph: {
     images: ["/opengraph-image"],
-    title: "Articles — Bukya Naresh / CN2.dev",
+    title: "Articles â€” Bukya Naresh / CN2.DEV",
     description:
       "Engineering notes on infrastructure systems, market data and research infrastructure.",
   },
 };
 
-/** Editorial column spine — the masthead motif for this section. */
+/** Editorial column spine â€” the masthead motif for this section. */
 function ColumnSpine() {
   return (
     <svg
@@ -75,7 +75,7 @@ export default function ArticlesPage() {
           </Reveal>
           <Reveal delay={200}>
             <p className="mt-8 max-w-2xl text-lg leading-relaxed text-muted md:text-xl">
-              Engineering notes written from work I&apos;ve already built — not think-pieces. Each note
+              Engineering notes written from work I&apos;ve already built â€” not think-pieces. Each note
               draws on a working system and states clearly where its argument stops.
             </p>
           </Reveal>
@@ -98,7 +98,7 @@ export default function ArticlesPage() {
               <Link href={`/articles/${lead.id}`} className="group mt-8 grid gap-8 lg:grid-cols-[1fr_2fr] lg:gap-16">
                 <div>
                   <p className="label-mono text-faint">
-                    {lead.category} · {formatArticleDate(lead.published)} · {lead.readingTime}
+                    {lead.category} Â· {formatArticleDate(lead.published)} Â· {lead.readingTime}
                   </p>
                 </div>
                 <div>
@@ -107,7 +107,7 @@ export default function ArticlesPage() {
                   </h2>
                   <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted">{lead.dek}</p>
                   <p className="label-mono mt-8 text-signal transition-transform duration-300 group-hover:translate-x-1">
-                    READ THE NOTE →
+                    READ THE NOTE â†’
                   </p>
                 </div>
               </Link>
@@ -133,9 +133,9 @@ export default function ArticlesPage() {
                   <span className="min-w-0">
                     <span className="label-mono flex flex-wrap items-center gap-x-3 gap-y-1 text-faint">
                       <span className="text-research">{a.category}</span>
-                      <span aria-hidden="true">·</span>
+                      <span aria-hidden="true">Â·</span>
                       <span>{formatArticleDate(a.published)}</span>
-                      <span aria-hidden="true">·</span>
+                      <span aria-hidden="true">Â·</span>
                       <span>{a.readingTime}</span>
                     </span>
                     <span className="display mt-3 block text-xl md:text-3xl">{a.title}</span>
@@ -144,7 +144,7 @@ export default function ArticlesPage() {
                     </span>
                   </span>
                   <span className="label-mono self-center text-signal transition-transform duration-300 group-hover:translate-x-1">
-                    READ →
+                    READ â†’
                   </span>
                 </Link>
               </Reveal>
@@ -160,7 +160,7 @@ export default function ArticlesPage() {
             <div className="flex flex-wrap items-baseline justify-between gap-4">
               <h2 className="display text-3xl md:text-5xl">FIELD NOTES</h2>
               <p className="label-mono text-faint">
-                {notes.length} SHORT ENTRIES — SOURCE ATTACHED WHERE ONE EXISTS
+                {notes.length} SHORT ENTRIES â€” SOURCE ATTACHED WHERE ONE EXISTS
               </p>
             </div>
             <p className="mt-5 max-w-2xl text-base leading-relaxed text-muted">
@@ -178,7 +178,7 @@ export default function ArticlesPage() {
                   <p className="mt-4 text-sm leading-relaxed text-muted">{note.body}</p>
                   {note.source && (
                     <p className="label-mono mt-auto pt-6 text-[10px] text-faint">
-                      SOURCE — {note.source.toUpperCase()}
+                      SOURCE â€” {note.source.toUpperCase()}
                     </p>
                   )}
                 </article>
@@ -204,7 +204,7 @@ export default function ArticlesPage() {
                 ))}
               </div>
               <p className="mt-8 max-w-2xl text-base leading-relaxed text-muted">
-                Every note currently listed was written from a system in the archive — the note and
+                Every note currently listed was written from a system in the archive â€” the note and
                 the case study cover the same work, described at different resolutions.
               </p>
             </Reveal>
@@ -226,13 +226,13 @@ export default function ArticlesPage() {
                   href="/work"
                   className="label-mono border border-line-strong px-6 py-3 text-foreground transition-colors hover:border-signal hover:text-signal"
                 >
-                  BUILDS →
+                  BUILDS â†’
                 </Link>
                 <Link
                   href="/research"
                   className="label-mono border border-line-strong px-6 py-3 text-foreground transition-colors hover:border-research hover:text-research"
                 >
-                  RESEARCH →
+                  RESEARCH â†’
                 </Link>
                 <a
                   href={site.links.github}
@@ -240,7 +240,7 @@ export default function ArticlesPage() {
                   rel="noopener noreferrer"
                   className="label-mono border border-line px-6 py-3 text-muted transition-colors hover:border-line-strong hover:text-foreground"
                 >
-                  GITHUB →
+                  GITHUB â†’
                 </a>
               </div>
             </div>
@@ -250,4 +250,5 @@ export default function ArticlesPage() {
     </>
   );
 }
+
 

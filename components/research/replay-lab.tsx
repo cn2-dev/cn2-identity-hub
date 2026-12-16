@@ -80,8 +80,9 @@ export default function ReplayLab() {
             role="img"
             aria-label={`Point-in-time replay view at index ${t}. Candles up to index ${t} are visible; later candles are ${pitSafeMode ? "future-dated and ghosted" : "fully visible"}.`}
           >
-            <title>Point-in-time replay — information boundary at t = {t}</title>
-            {/* boundary line */}
+            {/* title rendered via aria-label above; React 19 hoists <title> to
+                <head> hoistable chunks which empties it inline on SSR, causing
+                a hydration text mismatch (#418) on client. */}
             <line
               x1={(t + 0.5) * bw}
               x2={(t + 0.5) * bw}

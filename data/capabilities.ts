@@ -36,7 +36,7 @@ export const capabilities: Capability[] = [
     name: "QUANTITATIVE RESEARCH",
     domain: "RESEARCH",
     description:
-      "Forming falsifiable market hypotheses and testing them with deterministic experiments — evidence before conclusions.",
+      "Forming falsifiable market hypotheses and testing them with deterministic experiments â€” evidence before conclusions.",
     projects: ["apex-quant-engine", "qrsip"],
     research: ["backtest-overfitting", "regime-dependence"],
     technologies: ["Hypothesis workflow", "Statistical evaluation", "Deterministic fixtures"],
@@ -72,7 +72,7 @@ export const capabilities: Capability[] = [
     name: "BACKTESTING",
     domain: "QUANT",
     description:
-      "Deterministic simulation over historical bars with explicit fees and slippage — reproducible run to run.",
+      "Deterministic simulation over historical bars with explicit fees and slippage â€” reproducible run to run.",
     projects: ["apex-quant-engine"],
     research: ["backtest-overfitting", "lookahead-bias"],
     technologies: ["Deterministic replay", "Cost modelling", "11.9M+ bar harness"],
@@ -108,7 +108,7 @@ export const capabilities: Capability[] = [
     name: "PERFORMANCE ENGINEERING",
     domain: "ENGINEERING",
     description:
-      "Low-latency systems work — memory-mapped I/O, serialization elimination and bare-metal throughput.",
+      "Low-latency systems work â€” memory-mapped I/O, serialization elimination and bare-metal throughput.",
     projects: ["billing-data-gateway"],
     research: [],
     technologies: ["C11", "POSIX API", "-O3 optimization", "Zero allocations on hot path"],
@@ -120,7 +120,7 @@ export const capabilities: Capability[] = [
     name: "AI & COMPUTATIONAL INTELLIGENCE",
     domain: "AI",
     description:
-      "Applying computational methods and generative pipelines where they carry their weight — classification, pattern detection, automation.",
+      "Applying computational methods and generative pipelines where they carry their weight â€” classification, pattern detection, automation.",
     projects: ["qrsip"],
     research: [],
     technologies: ["Python", "Automation pipelines", "Generative AI", "NSQF Level 7 AI/ML"],
@@ -137,7 +137,7 @@ export const capabilities: Capability[] = [
     research: ["decimal-arithmetic"],
     technologies: ["C", "C++", "C++20", "Memory Layout", "Pointers & Heap Management", "Valgrind", "POSIX", "AddressSanitizer", "Latch Crabbing", "Two-Phase Locking (2PL)"],
     evidence:
-      "Demonstrated through CS50x Harvard systems coursework, the zero-dependency C11 billing-data-gateway memory-mapped pipeline, and the BusTub multi-threaded relational database engine (CMU 15-445/645) with latch-crabbing B+ Trees, Volcano query execution, and multi-granularity 2PL concurrency control — verified with AddressSanitizer and UndefinedBehaviorSanitizer across 56 test suites.",
+      "Demonstrated through CS50x Harvard systems coursework, the zero-dependency C11 billing-data-gateway memory-mapped pipeline, and the BusTub multi-threaded relational database engine (CMU 15-445/645) with latch-crabbing B+ Trees, Volcano query execution, and multi-granularity 2PL concurrency control â€” verified with AddressSanitizer and UndefinedBehaviorSanitizer across 56 test suites.",
   },
   {
     id: "algorithmic-foundations",
@@ -209,10 +209,10 @@ export const techCategories: TechCategory[] = [
 
 export const techStack: TechStackItem[] = [
   /* ---- LANGUAGES ---- */
-  { name: "C", category: "LANGUAGES", accent: "blue", badgeBg: "#A8B9CC", highlight: true, provenance: "CS50x Harvard · billing-data-gateway C11" },
+  { name: "C", category: "LANGUAGES", accent: "blue", badgeBg: "#A8B9CC", highlight: true, provenance: "CS50x Harvard Â· billing-data-gateway C11" },
   { name: "C++", category: "LANGUAGES", accent: "blue", badgeBg: "#00599C", highlight: true, provenance: "High-performance systems & algorithmic trading" },
-  { name: "Python", category: "LANGUAGES", accent: "cyan", badgeBg: "#3776AB", highlight: true, provenance: "Primary research & data science language · QRSIP · ATOS" },
-  { name: "TypeScript", category: "LANGUAGES", accent: "blue", badgeBg: "#3178C6", highlight: true, provenance: "CN2.DEV platform · Typed system architectures" },
+  { name: "Python", category: "LANGUAGES", accent: "cyan", badgeBg: "#3776AB", highlight: true, provenance: "Primary research & data science language Â· QRSIP Â· ATOS" },
+  { name: "TypeScript", category: "LANGUAGES", accent: "blue", badgeBg: "#3178C6", highlight: true, provenance: "CN2.DEV platform Â· Typed system architectures" },
   { name: "JavaScript", category: "LANGUAGES", accent: "amber", badgeBg: "#F7DF1E", provenance: "Interactive web & browser instrumentation" },
   { name: "Rust", category: "LANGUAGES", accent: "red", badgeBg: "#DEA584", highlight: true, provenance: "Memory-safe systems programming & high-throughput concurrency" },
   { name: "C#", category: "LANGUAGES", accent: "violet", badgeBg: "#239120", provenance: ".NET financial tooling & desktop enterprise systems" },
@@ -309,3 +309,4 @@ export const techStack: TechStackItem[] = [
   { name: "Adobe XD", category: "DESIGN & 3D", accent: "red", badgeBg: "#FF61F6", provenance: "Interactive wireframing & user journeys" },
   { name: "Adobe Lightroom", category: "DESIGN & 3D", accent: "blue", badgeBg: "#31A8FF", provenance: "Photographic color grading & exposure control" },
 ];
+

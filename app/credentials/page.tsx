@@ -20,17 +20,17 @@ import { site } from "@/data/site";
 export const metadata: Metadata = {
   title: "Education & Credentials",
   description:
-    "Education, completed programmes and continuous learning — Bukya Naresh. Internships, courses and certifications across infrastructure finance, data and software engineering, generative AI, plus active self-directed study tracks.",
+    "Education, completed programmes and continuous learning â€” Bukya Naresh. Internships, courses and certifications across infrastructure finance, data and software engineering, generative AI, plus active self-directed study tracks.",
   alternates: { canonical: "/credentials" },
   openGraph: {
     images: ["/opengraph-image"],
-    title: "Education & Credentials — Bukya Naresh / CN2.dev",
+    title: "Education & Credentials â€” Bukya Naresh / CN2.DEV",
     description:
-      "Completed programmes, issued certificates and self-directed study — each linked to the work it produced.",
+      "Completed programmes, issued certificates and self-directed study â€” each linked to the work it produced.",
   },
 };
 
-/** Credential constellation — node count reflects credentials in each state. */
+/** Credential constellation â€” node count reflects credentials in each state. */
 function CredentialConstellation({
   credentials,
   studyCount,
@@ -100,7 +100,7 @@ function CredentialConstellation({
         fill="var(--research)"
         style={{ fontFamily: "var(--font-mono)" }}
       >
-        {studyCount} SELF-DIRECTED STUDY TRACKS — ACTIVE
+        {studyCount} SELF-DIRECTED STUDY TRACKS â€” ACTIVE
       </text>
     </svg>
   );
@@ -121,7 +121,7 @@ export default function CredentialsPage() {
                 <span className="text-signal">/</span> CONTINUOUS LEARNING
               </p>
               <p className="label-mono text-faint">
-                {formalEducation.length} ACADEMICS · {credentials.length} CERTIFICATES · {studyTracks.length} STUDY TRACKS
+                {formalEducation.length} ACADEMICS Â· {credentials.length} CERTIFICATES Â· {studyTracks.length} STUDY TRACKS
               </p>
             </div>
           </Reveal>
@@ -136,8 +136,8 @@ export default function CredentialsPage() {
           <Reveal delay={200}>
             <p className="mt-8 max-w-2xl text-lg leading-relaxed text-muted md:text-xl">
               My learning spans infrastructure finance, algorithmic trading, data, software
-              engineering and generative AI. Every record below is an issued certificate — named
-              provider, printed date, printed identifier — with the issuer&apos;s own check page or
+              engineering and generative AI. Every record below is an issued certificate â€” named
+              provider, printed date, printed identifier â€” with the issuer&apos;s own check page or
               the certificate document itself attached, and every one linked to the technical work
               it fed into.
             </p>
@@ -161,7 +161,7 @@ export default function CredentialsPage() {
                   ACADEMIC RECORD
                 </h2>
               </div>
-              <p className="label-mono text-faint">UNDERGRADUATE DEGREE · IN PROGRESS</p>
+              <p className="label-mono text-faint">UNDERGRADUATE DEGREE Â· IN PROGRESS</p>
             </div>
           </Reveal>
 
@@ -210,7 +210,7 @@ export default function CredentialsPage() {
                         rel="noopener noreferrer"
                         className="label-mono inline-flex items-center gap-2 border border-signal/70 px-4 py-2 text-xs text-signal transition-colors hover:bg-signal hover:text-white"
                       >
-                        {edu.verificationLabel ?? "VERIFY ONLINE ↗"}
+                        {edu.verificationLabel ?? "VERIFY ONLINE â†—"}
                       </a>
                     </div>
                   ) : null}
@@ -232,8 +232,8 @@ export default function CredentialsPage() {
                   INTERNSHIPS, COURSES AND TRAINING
                 </h2>
                 <p className="mt-5 max-w-2xl text-base leading-relaxed text-muted">
-                  A record of the internships, courses, and training programmes I have completed —
-                  each shown with the date printed on its certificate — followed by the self-directed
+                  A record of the internships, courses, and training programmes I have completed â€”
+                  each shown with the date printed on its certificate â€” followed by the self-directed
                   tracks I study in parallel, including the knowledge and practical experience gained
                   through each.
                 </p>
@@ -253,13 +253,13 @@ export default function CredentialsPage() {
               href="/work"
               className="label-mono border border-line-strong px-6 py-3 text-foreground transition-colors hover:border-signal hover:text-signal"
             >
-              SEE THE PROJECTS →
+              SEE THE PROJECTS â†’
             </Link>
             <Link
               href="/about#capability-map"
               className="label-mono border border-line px-6 py-3 text-muted transition-colors hover:border-line-strong hover:text-foreground"
             >
-              CAPABILITY MAP →
+              CAPABILITY MAP â†’
             </Link>
           </div>
         </div>
@@ -276,10 +276,10 @@ export default function CredentialsPage() {
                   DIGITAL BADGES I&apos;VE EARNED
                 </h2>
                 <p className="mt-5 max-w-2xl text-base leading-relaxed text-muted">
-                  A digital badge is the compact form of a completed course — issued by the programme
+                  A digital badge is the compact form of a completed course â€” issued by the programme
                   itself and easy to spot at a glance. Every badge here leads to the full
                   certificate behind it and, where the provider publishes one, to the issuer&apos;s
-                  own verification page — so anyone reviewing my work can open the original and
+                  own verification page â€” so anyone reviewing my work can open the original and
                   check every detail for themselves.
                 </p>
               </div>
@@ -324,7 +324,7 @@ export default function CredentialsPage() {
         </div>
       </section>
 
-      {/* ---- learning → practice map ---- */}
+      {/* ---- learning â†’ practice map ---- */}
       <section id="study" aria-label="Self-directed study" className="scroll-mt-28 border-b border-line">
         <div className="mx-auto max-w-[1440px] px-5 py-16 sm:px-8 md:py-24">
           <Reveal>
@@ -339,7 +339,7 @@ export default function CredentialsPage() {
                   it shows up.
                 </p>
               </div>
-              <p className="label-mono text-faint">S1–S{studyTracks.length} · HOVER OR FOCUS TO TRACE</p>
+              <p className="label-mono text-faint">S1â€“S{studyTracks.length} Â· HOVER OR FOCUS TO TRACE</p>
             </div>
           </Reveal>
 
@@ -365,19 +365,19 @@ export default function CredentialsPage() {
                   href="/about#capability-map"
                   className="label-mono border border-line-strong px-6 py-3 text-foreground transition-colors hover:border-signal hover:text-signal"
                 >
-                  CAPABILITIES →
+                  CAPABILITIES â†’
                 </Link>
                 <Link
                   href="/work"
                   className="label-mono border border-line-strong px-6 py-3 text-foreground transition-colors hover:border-signal hover:text-signal"
                 >
-                  BUILDS →
+                  BUILDS â†’
                 </Link>
                 <Link
                   href="/research"
                   className="label-mono border border-line-strong px-6 py-3 text-foreground transition-colors hover:border-signal hover:text-signal"
                 >
-                  RESEARCH →
+                  RESEARCH â†’
                 </Link>
                 <a
                   href={site.links.linkedin}
@@ -385,7 +385,7 @@ export default function CredentialsPage() {
                   rel="noopener noreferrer"
                   className="label-mono border border-line px-6 py-3 text-muted transition-colors hover:border-line-strong hover:text-foreground"
                 >
-                  LINKEDIN →
+                  LINKEDIN â†’
                 </a>
               </div>
             </div>
@@ -395,3 +395,4 @@ export default function CredentialsPage() {
     </>
   );
 }
+

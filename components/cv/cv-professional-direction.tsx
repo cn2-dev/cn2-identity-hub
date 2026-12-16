@@ -23,7 +23,7 @@ const focusAreas: FocusArea[] = [
     title: "Systems / Backend Engineering",
     subtitle: "Reliable software, databases, backend infrastructure and computational systems.",
     description:
-      "Focus on reliable software systems — database engines, data pipelines and full-stack platforms — with attention to determinism, observability and operational correctness. Components are designed to be testable, verifiable and reproducible.",
+      "Focus on reliable software systems â€” database engines, data pipelines and full-stack platforms â€” with attention to determinism, observability and operational correctness. Components are designed to be testable, verifiable and reproducible.",
     evidence: [
       "BusTub: 56/56 test suites, ASan/UBSan clean, CMU 15-445/645 compliant",
       "billing-data-gateway: 487,421 rec/s, zero-dependency C11 with POSIX mmap",
@@ -200,3 +200,4 @@ export function CvProfessionalDirection() {
     </CvChapterSection>
   );
 }
+

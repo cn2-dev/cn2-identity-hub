@@ -86,7 +86,7 @@ const evidenceCells: EvidenceCellData[] = [
   {
     value: "9",
     label: "Pipeline Stages",
-    context: "market-data-replay (raw → analytics)",
+    context: "market-data-replay (raw â†’ analytics)",
     provenance: "Point-in-time safe",
     standard: "TEST-SUITE",
     basis: "INDEPENDENT",
@@ -160,19 +160,19 @@ function EvidenceCell({ cell }: { cell: EvidenceCellData }) {
 const legend: { standard: Standard; definition: string }[] = [
   {
     standard: "BACKTEST",
-    definition: "Simulated result from historical data — not live performance.",
+    definition: "Simulated result from historical data â€” not live performance.",
   },
   {
     standard: "SIMULATION",
-    definition: "Model-based result — forward validity not implied.",
+    definition: "Model-based result â€” forward validity not implied.",
   },
   {
     standard: "SELF-BENCHMARK",
-    definition: "Self-measured on the project's own harness — not third-party verified.",
+    definition: "Self-measured on the project's own harness â€” not third-party verified.",
   },
   {
     standard: "TEST-SUITE",
-    definition: "Automated test execution — independently reproducible.",
+    definition: "Automated test execution â€” independently reproducible.",
   },
 ];
 
@@ -194,7 +194,7 @@ export function CvAchievements() {
             <CvGauge
               value="11.9M+"
               label="Bars Processed"
-              detail="apex-quant-engine · BTC / ETH / SOL"
+              detail="apex-quant-engine Â· BTC / ETH / SOL"
               percent={88}
             />
           </div>
@@ -207,7 +207,7 @@ export function CvAchievements() {
               11.9M+ bars processed across BTC, ETH and SOL.
             </p>
             <p className="cv-label" style={{ marginTop: 12, fontSize: 9, lineHeight: 1.6 }}>
-              Deterministic backtest harness · bars processed, not live execution.
+              Deterministic backtest harness Â· bars processed, not live execution.
             </p>
             <span className="cv-status" data-tone="red" style={{ marginTop: 12 }}>
               BACKTEST
@@ -262,9 +262,10 @@ export function CvAchievements() {
           ))}
         </div>
         <p className="cv-label" style={{ marginTop: 14, fontSize: 9, lineHeight: 1.6 }}>
-          Green status = independently reproducible · blue = self-measured · red = simulated / backtest.
+          Green status = independently reproducible Â· blue = self-measured Â· red = simulated / backtest.
         </p>
       </div>
     </CvChapterSection>
   );
 }
+

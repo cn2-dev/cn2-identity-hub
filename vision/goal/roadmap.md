@@ -1,4 +1,4 @@
-# Roadmap — CN2.DEV
+# Roadmap â€” CN2.DEV
 
 **Status:** Active Development  
 **Owner:** Bukya Naresh  
@@ -9,7 +9,7 @@
 
 ## Vision
 
-Build CN2.DEV into a verifiable engineering portfolio across **Quantitative Systems, AI Engineering, and Backend Infrastructure** — every claim backed by reproducible artifacts, every module adapted from audited open-source foundations rather than built from imagination, and every capability demonstrated with working code.
+Build CN2.DEV into a verifiable engineering portfolio across **Quantitative Systems, AI Engineering, and Backend Infrastructure** â€” every claim backed by reproducible artifacts, every module adapted from audited open-source foundations rather than built from imagination, and every capability demonstrated with working code.
 
 ---
 
@@ -24,34 +24,34 @@ Before writing code for any page, component, or subsystem in this roadmap, follo
 
 ## Status & Maturity Definitions
 
-- **Execution Status:** `Planned` · `Research` · `Design` · `In Progress` · `Testing` · `Verified` · `Deployed` · `Blocked` · `Deferred`
-- **Product Maturity:** `Production` · `Functional` · `Prototype` · `Research` · `Archived`
+- **Execution Status:** `Planned` Â· `Research` Â· `Design` Â· `In Progress` Â· `Testing` Â· `Verified` Â· `Deployed` Â· `Blocked` Â· `Deferred`
+- **Product Maturity:** `Production` Â· `Functional` Â· `Prototype` Â· `Research` Â· `Archived`
 
 ---
 
 ## Completed Releases (Implemented, Tested, Verified & Deployed)
 
-### v1.0 — Identity Foundation (`Deployed`)
-- `/identity` — Personal portrait and professional introduction
-- `/about` — Engineering philosophy, systems thinking, and principles
-- `/cv` — Engineering dossier across structured chapters
-- `/resume` — Universal engineering résumé (replaced 3-direction selector; legacy `/resume/*` URLs redirect `308`)
+### v1.0 â€” Identity Foundation (`Deployed`)
+- `/identity` â€” Personal portrait and professional introduction
+- `/about` â€” Engineering philosophy, systems thinking, and principles
+- `/cv` â€” Engineering dossier across structured chapters
+- `/resume` â€” Universal engineering rÃ©sumÃ© (replaced 3-direction selector; legacy `/resume/*` URLs redirect `308`)
 
-### v1.1 — Products & Projects Catalogue (`Deployed`)
-- `/builds/products`, `/works/products` — Catalogue across commercial and platform systems (maturity labeled per item: `Production`, `Active Development`, `Prototype`, `Private`)
-- `/works/projects` — Verified standalone engineering projects
-- `/works/personal-builds` — Independent personal systems
+### v1.1 â€” Products & Projects Catalogue (`Deployed`)
+- `/builds/products`, `/works/products` â€” Catalogue across commercial and platform systems (maturity labeled per item: `Production`, `Active Development`, `Prototype`, `Private`)
+- `/works/projects` â€” Verified standalone engineering projects
+- `/works/personal-builds` â€” Independent personal systems
 
-### v1.2 / v1.2.1 — Evidence Layer (`Deployed` · `Verified`)
-- `/credentials` — Formal education (`B.Com Computers — BRAOU, specialized in AI, Automation, Multitasking & Finance / Quant`), 10 verified certificates (issuer links & certificate documents), and 6 self-directed study tracks
-- `/works/context-engineering-labs` — Six agent-stack implementations (`72/72` `pytest` tests reproduced)
-- `/works/cs50-ai` — Harvard CS50AI canonical case study (`12/12` verified projects)
-- `/case-studies/*` — Technical proof and architecture breakdowns for flagship builds
-- `/research` — Documented quantitative research entries with methods, findings, and explicit limitations
+### v1.2 / v1.2.1 â€” Evidence Layer (`Deployed` Â· `Verified`)
+- `/credentials` â€” Formal education (`B.Com Computers â€” BRAOU, specialized in AI, Automation, Multitasking & Finance / Quant`), 10 verified certificates (issuer links & certificate documents), and 6 self-directed study tracks
+- `/works/context-engineering-labs` â€” Six agent-stack implementations (`72/72` `pytest` tests reproduced)
+- `/works/cs50-ai` â€” Harvard CS50AI canonical case study (`12/12` verified projects)
+- `/case-studies/*` â€” Technical proof and architecture breakdowns for flagship builds
+- `/research` â€” Documented quantitative research entries with methods, findings, and explicit limitations
 
 ---
 
-## Active & Upcoming — Q1 2027
+## Active & Upcoming â€” Q1 2027
 
 | Item | Description & Scope | Reference OSS / Upstream Base | Status |
 |------|---------------------|-------------------------------|--------|
@@ -64,18 +64,18 @@ Before writing code for any page, component, or subsystem in this roadmap, follo
 
 ---
 
-## Roadmap — Q2 2027
+## Roadmap â€” Q2 2027
 
 | Item | Description & Scope | Reference OSS / Upstream Base | Status |
 |------|---------------------|-------------------------------|--------|
 | **CI/CD Status Aggregator** | Aggregate build and `pytest` status across public `cn2-dev` repos with explicit refresh cadence and missing-data handling | GitHub REST/GraphQL API + `shields.io` patterns | `Planned` |
 | **PWA & Offline Reading** | Installable Progressive Web App for mobile portfolio and dossier browsing (replaces separate native mobile app) | `@serwist/next` / `shadowwalker/next-pwa` | `Planned` |
-| **Internationalization (i18n)** | Localized routing for key overview and universal résumé pages | `amannn/next-intl` | `Deferred` |
+| **Internationalization (i18n)** | Localized routing for key overview and universal rÃ©sumÃ© pages | `amannn/next-intl` | `Deferred` |
 | **Client & Deliverable Portal** | Authenticated read-only milestone/artifact tracker for freelance engagements | NextAuth / Google OAuth + Supabase RLS | `Planned` |
 
 ---
 
-## Roadmap — Q3 2027+
+## Roadmap â€” Q3 2027+
 
 | Item | Description & Scope | Reference OSS / Upstream Base | Status |
 |------|---------------------|-------------------------------|--------|
@@ -107,31 +107,32 @@ Before writing code for any page, component, or subsystem in this roadmap, follo
 ### Performance & Accessibility
 | Metric | Verified Current | Target | Verification Source |
 |--------|------------------|--------|---------------------|
-| Core Web Vitals (LCP / CLS / INP) | Audit in progress | `LCP < 2.0s` · `CLS < 0.1` · `INP < 200ms` | Lighthouse CI artifact |
+| Core Web Vitals (LCP / CLS / INP) | Audit in progress | `LCP < 2.0s` Â· `CLS < 0.1` Â· `INP < 200ms` | Lighthouse CI artifact |
 | Accessibility (WCAG 2.1 AA) | Audit in progress | `0` critical/serious violations | `axe-core` CI artifact |
 
 ---
 
 ## Principles
 
-1. **Open-source-first engineering** — Research, inspect, and adapt proven open-source implementations before writing custom code (`vision/RULES.md`).
-2. **Evidence first** — Never mark a release or metric complete without a deployed URL, test log, or CI artifact.
-3. **No synthetic metrics** — All numbers come from real test suites, benchmarks, and verification runs.
-4. **Transparent limitations** — Every project and research entry states its constraints and failure modes explicitly.
-5. **Open when owned & permitted** — Public release is default only for code owned by CN2 where licensing permits; private academic repos (`bustub-engine`), secrets, and third-party IP remain protected.
-6. **Accessible & performant** — WCAG 2.1 AA minimum release requirement; Core Web Vitals (`LCP < 2.0s`, `CLS < 0.1`, `INP < 200ms`).
-7. **Maintainable single source of truth** — Portfolio content is driven strictly from typed data modules (`data/works.ts`, `data/archive.ts`, `data/credentials.ts`, `data/research.ts`, `data/about.ts`, `data/career.ts`, `data/capabilities.ts`, `app/resume/resume-data.ts`).
+1. **Open-source-first engineering** â€” Research, inspect, and adapt proven open-source implementations before writing custom code (`vision/RULES.md`).
+2. **Evidence first** â€” Never mark a release or metric complete without a deployed URL, test log, or CI artifact.
+3. **No synthetic metrics** â€” All numbers come from real test suites, benchmarks, and verification runs.
+4. **Transparent limitations** â€” Every project and research entry states its constraints and failure modes explicitly.
+5. **Open when owned & permitted** â€” Public release is default only for code owned by CN2 where licensing permits; private academic repos (`bustub-engine`), secrets, and third-party IP remain protected.
+6. **Accessible & performant** â€” WCAG 2.1 AA minimum release requirement; Core Web Vitals (`LCP < 2.0s`, `CLS < 0.1`, `INP < 200ms`).
+7. **Maintainable single source of truth** â€” Portfolio content is driven strictly from typed data modules (`data/works.ts`, `data/archive.ts`, `data/credentials.ts`, `data/research.ts`, `data/about.ts`, `data/career.ts`, `data/capabilities.ts`, `app/resume/resume-data.ts`).
 
 ---
 
 ## Contact
 
-**Bukya Naresh** — CN2 (AI-Native Systems Architect · Systems & AI Engineering)  
+**Bukya Naresh** â€” CN2 (AI-Native Systems Architect Â· Systems & AI Engineering)  
 Email: bukyanaresh2003@gmail.com  
 GitHub: https://github.com/cn2-dev  
 LinkedIn: https://www.linkedin.com/in/bukya-cn2-dev  
 ORCID: https://orcid.org/0009-0007-7269-1583  
 Portfolio: https://cn2.is-a.dev  
 CV: https://cn2.is-a.dev/cv  
-Résumé: https://cn2.is-a.dev/resume
+RÃ©sumÃ©: https://cn2.is-a.dev/resume
+
 

@@ -17,7 +17,7 @@ export interface WorkOption {
 }
 
 const RELATIONSHIP_CHOICES: { value: string; label: string }[] = [
-    { value: "client", label: "Client — commissioned work" },
+    { value: "client", label: "Client â€” commissioned work" },
     { value: "collaborator", label: "Collaborator" },
     { value: "researcher", label: "Research collaborator" },
     { value: "colleague", label: "Colleague" },
@@ -165,7 +165,7 @@ export default function ReviewForm({ workOptions }: { workOptions: WorkOption[] 
                 setErrors({ form: data?.message || "Something went wrong. Please try again." });
             }
         } catch {
-            setErrors({ form: "Network error — please try again." });
+            setErrors({ form: "Network error â€” please try again." });
         } finally {
             setSending(false);
         }
@@ -180,7 +180,7 @@ export default function ReviewForm({ workOptions }: { workOptions: WorkOption[] 
                 </p>
                 <p className="mt-5 max-w-xl text-sm leading-relaxed text-muted">
                     {done.published
-                        ? "Thank you — it appears with the attribution you chose, and it now sits beside the work it is about."
+                        ? "Thank you â€” it appears with the attribution you chose, and it now sits beside the work it is about."
                         : "Thank you. It stays with me as feedback for improvement; it will appear publicly only after it has been reviewed, with your permission intact."}
                 </p>
                 {done.published && (
@@ -188,7 +188,7 @@ export default function ReviewForm({ workOptions }: { workOptions: WorkOption[] 
                         href="#voices"
                         className="label-mono mt-6 inline-block border border-line-strong px-6 py-3 text-foreground transition-colors hover:border-signal hover:text-signal"
                     >
-                        READ IT ABOVE →
+                        READ IT ABOVE â†’
                     </a>
                 )}
             </div>
@@ -197,7 +197,7 @@ export default function ReviewForm({ workOptions }: { workOptions: WorkOption[] 
 
     return (
         <form onSubmit={onSubmit} noValidate className="relative border border-line bg-surface/50 p-6 md:p-10">
-            {/* honeypot — invisible to people, attractive to bots */}
+            {/* honeypot â€” invisible to people, attractive to bots */}
             <div aria-hidden="true" className="absolute -left-[9999px] top-0 h-px w-px overflow-hidden">
                 <label htmlFor="rv-website">Leave this field empty</label>
                 <input
@@ -234,7 +234,7 @@ export default function ReviewForm({ workOptions }: { workOptions: WorkOption[] 
                         required
                     />
                 </Field>
-                <Field id="rv-org" label="ORGANIZATION" hint="Optional — only include it if you are comfortable with it being shown." error={errors.organization}>
+                <Field id="rv-org" label="ORGANIZATION" hint="Optional â€” only include it if you are comfortable with it being shown." error={errors.organization}>
                     <input
                         id="rv-org"
                         className={INPUT_CLS}
@@ -364,7 +364,7 @@ export default function ReviewForm({ workOptions }: { workOptions: WorkOption[] 
                 <Field
                     id="rv-feedback"
                     label="YOUR FEEDBACK *"
-                    hint={`${form.feedback.trim().length}/800 characters — your own words about the experience.`}
+                    hint={`${form.feedback.trim().length}/800 characters â€” your own words about the experience.`}
                     error={errors.feedback}
                 >
                     <textarea
@@ -410,7 +410,7 @@ export default function ReviewForm({ workOptions }: { workOptions: WorkOption[] 
                 >
                     {sending ? "SENDING" : "SHARE YOUR EXPERIENCE"}
                     <span className={`transition-transform ${sending ? "" : "arr-live"}`} aria-hidden="true">
-                        →
+                        â†’
                     </span>
                 </button>
                 <p className="label-mono max-w-md text-[10px] leading-relaxed text-faint">
@@ -421,3 +421,4 @@ export default function ReviewForm({ workOptions }: { workOptions: WorkOption[] 
         </form>
     );
 }
+

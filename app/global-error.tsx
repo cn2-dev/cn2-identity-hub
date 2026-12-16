@@ -4,7 +4,7 @@ import Link from "next/link";
 
 /**
  * Root-layout error boundary. Replaces the whole document, so it carries its
- * own <html>/<body> and inline styles — no global CSS reaches it. The default
+ * own <html>/<body> and inline styles â€” no global CSS reaches it. The default
  * dark treatment matches the site's identity even without the stylesheet.
  */
 export default function GlobalError({
@@ -30,7 +30,7 @@ export default function GlobalError({
             >
                 <main style={{ padding: "3rem 1.5rem", maxWidth: "38rem" }}>
                     <p style={{ color: "#e6392a", letterSpacing: "0.22em", fontSize: 11, margin: 0 }}>
-                        CN2.DEV — CRITICAL ERROR
+                        CN2.DEV â€” CRITICAL ERROR
                     </p>
                     <h1
                         style={{
@@ -44,7 +44,7 @@ export default function GlobalError({
                     </h1>
                     <p style={{ color: "#A7B4C8", lineHeight: 1.7, marginTop: "1.25rem" }}>
                         The root layout failed to render. Retrying reloads it. If it keeps
-                        happening, something is wrong at the deployment level — the digest below
+                        happening, something is wrong at the deployment level â€” the digest below
                         identifies this error in the server logs.
                     </p>
                     {error?.digest && (
@@ -66,7 +66,7 @@ export default function GlobalError({
                                 fontFamily: "inherit",
                             }}
                         >
-                            TRY AGAIN →
+                            TRY AGAIN â†’
                         </button>
                         <Link
                             href="/"
@@ -80,7 +80,7 @@ export default function GlobalError({
                                 fontFamily: "inherit",
                             }}
                         >
-                            GO TO THE ENTRANCE →
+                            GO TO THE ENTRANCE â†’
                         </Link>
                     </div>
                 </main>
@@ -88,3 +88,4 @@ export default function GlobalError({
         </html>
     );
 }
+

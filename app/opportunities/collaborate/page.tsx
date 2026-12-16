@@ -9,11 +9,11 @@ import { ResearchConvergence } from "@/components/opportunities/pathway-visuals"
 export const metadata: Metadata = {
   title: "Research Collaboration",
   description:
-    "Open to research collaboration on market structure, backtesting, data integrity, risk engineering, and infrastructure methods — with collaborators who value reproducible results and transparent methodology.",
+    "Open to research collaboration on market structure, backtesting, data integrity, risk engineering, and infrastructure methods â€” with collaborators who value reproducible results and transparent methodology.",
   alternates: { canonical: "/opportunities/collaborate" },
   openGraph: {
     images: ["/opengraph-image"],
-    title: "Research Collaboration — Bukya Naresh / CN2.dev",
+    title: "Research Collaboration â€” Bukya Naresh / CN2.DEV",
     description:
       "Joint experiments, open research, and technical collaboration on infrastructure methods and market structure.",
   },
@@ -87,14 +87,14 @@ export default function CollaboratePage() {
             <div className="mt-8 grid gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
               <p className="max-w-2xl text-lg leading-relaxed text-muted md:text-xl">
                 I&apos;m open to research collaboration on market structure, backtesting, data
-                integrity, risk engineering, and infrastructure methods — work where the question
+                integrity, risk engineering, and infrastructure methods â€” work where the question
                 is registered up front and the methodology stays transparent.
               </p>
               <div className="viz-frame p-4 md:p-6">
                 <div className="relative z-10">
                   <ResearchConvergence />
                   <p className="label-mono mt-3 border-t border-line pt-3 text-[10px] text-faint">
-                    COLLABORATION MODEL — REGISTERED QUESTIONS, SHOWN METHOD.
+                    COLLABORATION MODEL â€” REGISTERED QUESTIONS, SHOWN METHOD.
                   </p>
                 </div>
               </div>
@@ -132,11 +132,11 @@ export default function CollaboratePage() {
                         "label-mono border border-line px-2 py-1 text-[10px] text-muted transition-colors hover:border-research hover:text-research";
                       return link.external ? (
                         <a key={r} href={link.href} target="_blank" rel="noopener noreferrer" className={cls}>
-                          {r.toUpperCase()} ↗
+                          {r.toUpperCase()} â†—
                         </a>
                       ) : (
                         <Link key={r} href={link.href} className={cls}>
-                          {r.toUpperCase()} →
+                          {r.toUpperCase()} â†’
                         </Link>
                       );
                     })}
@@ -160,7 +160,7 @@ export default function CollaboratePage() {
                 { n: "01", t: "REGISTER THE HYPOTHESIS", d: "Every collaboration starts with a falsifiable question, registered before data is touched." },
                 { n: "02", t: "AGREE THE EVIDENCE", d: "What artifact would prove the result? Fixed before any code runs." },
                 { n: "03", t: "RUN THE EXPERIMENT", d: "Deterministic code, explicit costs, reproducible artifacts." },
-                { n: "04", t: "PROMOTION GATE", d: "Verification against the artifact. The gate refuses to bend — that is the feature." },
+                { n: "04", t: "PROMOTION GATE", d: "Verification against the artifact. The gate refuses to bend â€” that is the feature." },
               ].map((s) => (
                 <div key={s.n} className="bg-background p-6">
                   <span className="num-mono text-xs text-research">{s.n}</span>
@@ -178,7 +178,7 @@ export default function CollaboratePage() {
           <Reveal>
             <h2 className="display text-3xl md:text-5xl">OPEN RESEARCH ENTRIES</h2>
             <p className="mt-5 max-w-2xl text-base leading-relaxed text-muted">
-              These ongoing entries are open to external contribution — the question is registered,
+              These ongoing entries are open to external contribution â€” the question is registered,
               the answer does not exist yet.
             </p>
           </Reveal>
@@ -196,11 +196,11 @@ export default function CollaboratePage() {
                     <h3 className="display mt-3 text-xl md:text-2xl">{r.title}</h3>
                     <p className="mt-4 text-sm leading-relaxed text-muted">{r.result}</p>
                     <p className="mt-4 border-t border-line pt-4 text-sm leading-relaxed text-faint">
-                      <span className="label-mono text-[10px] text-signal">LIMITATION — </span>
+                      <span className="label-mono text-[10px] text-signal">LIMITATION â€” </span>
                       {r.limitation}
                     </p>
                     <span className="label-mono mt-auto pt-6 text-research transition-transform duration-300 group-hover:translate-x-1">
-                      READ THE ENTRY →
+                      READ THE ENTRY â†’
                     </span>
                   </Link>
                 </Reveal>
@@ -222,13 +222,13 @@ export default function CollaboratePage() {
                   href="/contact"
                   className="label-mono border border-line-strong px-6 py-3 text-foreground transition-colors hover:border-signal hover:text-signal"
                 >
-                  CONTACT →
+                  CONTACT â†’
                 </Link>
                 <Link
                   href="/opportunities"
                   className="label-mono border border-line px-6 py-3 text-muted transition-colors hover:border-line-strong hover:text-foreground"
                 >
-                  ALL PATHWAYS →
+                  ALL PATHWAYS â†’
                 </Link>
               </div>
             </div>
@@ -238,5 +238,6 @@ export default function CollaboratePage() {
     </>
   );
 }
+
 
 

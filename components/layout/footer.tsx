@@ -11,7 +11,7 @@ export default function Footer() {
      reference shows no footer beneath the hero. Hiding it here keeps that
      page non-scrolling; every other route keeps the full index.
 
-     The identity portrait page (/identity) is a single photo page — it ends
+     The identity portrait page (/identity) is a single photo page â€” it ends
      at BACK TO HOME with nothing beneath it. The about page (/about) is the
      same idea at full viewport height: the cosmic photograph IS the page. */
   if (pathname === "/" || pathname === "/identity" || pathname === "/about") return null;
@@ -82,7 +82,7 @@ export default function Footer() {
 
         <div className="mt-16 flex flex-col gap-3 border-t border-line pt-6 sm:flex-row sm:items-center sm:justify-between">
           <p className="num-mono text-[10px] text-muted">
-            c 2026 {site.name} — all systems self-engineered
+            c 2026 {site.name} â€” all systems self-engineered
             <span className="ml-4 inline-flex gap-3">
               <Link href="/privacy" className="transition-colors hover:text-signal">
                 PRIVACY
@@ -93,10 +93,11 @@ export default function Footer() {
             </span>
           </p>
           <p className="num-mono text-[10px] text-muted">
-            status / research · domain / CN2.dev · mode / building
+            status / research Â· domain / CN2.DEV Â· mode / building
           </p>
         </div>
       </div>
     </footer>
   );
 }
+

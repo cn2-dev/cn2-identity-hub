@@ -17,15 +17,15 @@ import { archiveProjects } from '@/data/archive';
 import { serviceOfferings } from '@/data/services';
 
 const DESCRIPTION =
-    'Feedback and testimonials from collaborators, clients and peers — published with their permission, attributed to real people, carrying their own ratings.';
+    'Feedback and testimonials from collaborators, clients and peers â€” published with their permission, attributed to real people, carrying their own ratings.';
 
 export const metadata: Metadata = {
-    title: 'Testimonials — Bukya Naresh / CN2.dev',
+    title: 'Testimonials â€” Bukya Naresh / CN2.DEV',
     description: DESCRIPTION,
     alternates: { canonical: '/testimonials' },
     openGraph: {
         images: ["/opengraph-image"],
-        title: 'Testimonials — Bukya Naresh / CN2.dev',
+        title: 'Testimonials â€” Bukya Naresh / CN2.DEV',
         description: DESCRIPTION,
     },
 };
@@ -65,10 +65,10 @@ function toView(t: (typeof publishedTestimonials)[number]): TestimonialView {
 }
 
 /*
- * Testimonials — the trust surface. Fills only with real, consented
+ * Testimonials â€” the trust surface. Fills only with real, consented
  * reviews (written through the form on this page); the empty state is a
  * designed first-class screen, never placeholder quotes. No aggregate
- * score is ever shown — each review carries its author's own rating.
+ * score is ever shown â€” each review carries its author's own rating.
  */
 export default function TestimonialsPage() {
     const [featured, ...rest] = publishedTestimonials;
@@ -105,7 +105,7 @@ export default function TestimonialsPage() {
                     <div className="mt-8 grid gap-8 lg:grid-cols-[1.25fr_1fr] lg:items-end lg:gap-14">
                         <Reveal delay={200}>
                             <p className="max-w-2xl text-lg leading-relaxed text-muted md:text-xl">
-                                Feedback from the people I&apos;ve worked with — collaborators, clients
+                                Feedback from the people I&apos;ve worked with â€” collaborators, clients
                                 and peers. Each testimonial is published with the person&apos;s chosen
                                 attribution, their own rating and the context of the work, shared with
                                 their permission.
@@ -115,7 +115,7 @@ export default function TestimonialsPage() {
                             <PosterPlate
                                 variant="reserve"
                                 label="PLATE / RESERVED"
-                                alt="Illustration: a quiet night sky where eight faint stars ring one bright star — the reserved place a new testimonial will occupy."
+                                alt="Illustration: a quiet night sky where eight faint stars ring one bright star â€” the reserved place a new testimonial will occupy."
                             />
                         </Reveal>
                     </div>
@@ -161,7 +161,7 @@ export default function TestimonialsPage() {
                                                         href={featuredView.workHref}
                                                         className='label-mono text-[10px] text-signal transition-colors hover:text-foreground'
                                                     >
-                                                        {featuredView.workLabel} →
+                                                        {featuredView.workLabel} â†’
                                                     </Link>
                                                 )}
                                             </div>
@@ -180,7 +180,7 @@ export default function TestimonialsPage() {
                             )}
                         </>
                     ) : (
-                        /* No published reviews yet — designed empty state, no invented quotes. */
+                        /* No published reviews yet â€” designed empty state, no invented quotes. */
                         <Reveal delay={80}>
                             <div className='mt-12 border border-line bg-surface/40 p-8 md:p-16'>
                                 <p className='label-mono text-faint'>AWAITING THE FIRST PUBLISHED REVIEW</p>
@@ -196,7 +196,7 @@ export default function TestimonialsPage() {
                                 >
                                     SHARE YOUR EXPERIENCE
                                     <span className='arr-live' aria-hidden='true'>
-                                        →
+                                        â†’
                                     </span>
                                 </a>
                             </div>
@@ -215,12 +215,12 @@ export default function TestimonialsPage() {
                         </div>
                         <p className='mt-8 max-w-2xl text-base leading-relaxed text-muted md:text-lg'>
                             Your feedback helps me understand what I&apos;m doing well and where I can
-                            improve — and it helps others know what working together is actually like.
+                            improve â€” and it helps others know what working together is actually like.
                         </p>
                         <ul className='mt-8 grid max-w-3xl gap-3'>
                             {[
                                 'Published only with your permission and the attribution you choose.',
-                                'Your rating is shown exactly as you give it — I never edit it.',
+                                'Your rating is shown exactly as you give it â€” I never edit it.',
                                 'Below a 4-star rating, or without publication consent, feedback stays private and is used only to improve the work.',
                             ].map((line) => (
                                 <li key={line} className='flex gap-3 text-sm leading-relaxed text-muted'>
@@ -260,7 +260,7 @@ export default function TestimonialsPage() {
                                 href='/proof'
                                 className='label-mono mt-6 inline-block border border-line-strong px-6 py-3 text-foreground transition-colors hover:border-signal hover:text-signal'
                             >
-                                VIEW PROOF →
+                                VIEW PROOF â†’
                             </Link>
                         </div>
                         <div>
@@ -269,20 +269,20 @@ export default function TestimonialsPage() {
                             </Reveal>
                             <p className='mt-4 text-base leading-relaxed text-muted'>
                                 My research entries and engineering articles are open for
-                                technical review and discussion — another way to judge the
+                                technical review and discussion â€” another way to judge the
                                 work directly.
                             </p>
                             <Link
                                 href='/research'
                                 className='label-mono mt-6 inline-block border border-line-strong px-5 py-3 text-foreground transition-colors hover:border-research hover:text-research'
                             >
-                                VIEW RESEARCH →
+                                VIEW RESEARCH â†’
                             </Link>
                             <Link
                                 href='/articles'
                                 className='label-mono mt-6 inline-block border border-line-strong px-5 py-3 text-foreground transition-colors hover:border-signal hover:text-signal'
                             >
-                                VIEW ARTICLES →
+                                VIEW ARTICLES â†’
                             </Link>
                         </div>
                     </div>
@@ -303,19 +303,19 @@ export default function TestimonialsPage() {
                                     href='/contact'
                                     className='label-mono border border-line-strong px-6 py-3 text-foreground transition-colors hover:border-signal hover:text-signal'
                                 >
-                                    CONTACT →
+                                    CONTACT â†’
                                 </Link>
                                 <Link
                                     href='/about'
                                     className='label-mono border border-line-strong px-6 py-3 text-foreground transition-colors hover:border-signal hover:text-signal'
                                 >
-                                    ABOUT →
+                                    ABOUT â†’
                                 </Link>
                                 <Link
                                     href='/work-with-me'
                                     className='label-mono border border-line-strong px-6 py-3 text-foreground transition-colors hover:border-signal hover:text-signal'
                                 >
-                                    WORK WITH ME →
+                                    WORK WITH ME â†’
                                 </Link>
                             </div>
                         </div>
@@ -325,3 +325,4 @@ export default function TestimonialsPage() {
         </>
     );
 }
+

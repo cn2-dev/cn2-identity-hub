@@ -6,15 +6,15 @@ import MarketDepth from "@/components/visuals/market-depth";
 import CategoryDoors from "@/components/work/category-doors";
 
 export const metadata: Metadata = {
-  title: "BUILDS — Bukya Naresh / CN2.dev",
+  title: "BUILDS â€” Bukya Naresh / CN2.DEV",
   description:
-    "Products, engineering projects and independent builds — every system documented from problem through architecture to verifiable evidence.",
+    "Products, engineering projects and independent builds â€” every system documented from problem through architecture to verifiable evidence.",
   alternates: { canonical: "/builds" },
   openGraph: {
     images: ["opengraph-image"],
-    title: "Builds — Bukya Naresh / CN2.dev",
+    title: "Builds â€” Bukya Naresh / CN2.DEV",
     description:
-      "Products, projects, and independent builds — verified systems and engineering evidence.",
+      "Products, projects, and independent builds â€” verified systems and engineering evidence.",
   },
 };
 
@@ -29,7 +29,7 @@ export default function BuildsPage() {
           <Reveal>
             <div className="flex flex-wrap items-baseline justify-between gap-4">
               <p className="label-mono text-signal">BUILDS DIRECTORY</p>
-              <p className="label-mono text-faint">3 CORE DISCIPLINES · VERIFIED SYSTEMS & PLATFORMS</p>
+              <p className="label-mono text-faint">3 CORE DISCIPLINES Â· VERIFIED SYSTEMS & PLATFORMS</p>
             </div>
           </Reveal>
           <Reveal delay={100}>
@@ -43,13 +43,13 @@ export default function BuildsPage() {
                 PRODUCTS. PROJECTS. INDEPENDENT BUILDS.
               </p>
               <p className="label-mono text-xs text-faint">
-                THREE CATEGORIES · ONE VERIFIED RECORD
+                THREE CATEGORIES Â· ONE VERIFIED RECORD
               </p>
             </div>
           </Reveal>
           <Reveal delay={220}>
             <p className="mt-8 max-w-2xl text-lg leading-relaxed text-muted md:text-xl">
-              Explore the products, software systems, and technical work I&apos;m developing —
+              Explore the products, software systems, and technical work I&apos;m developing â€”
               structured across commercial products, engineering projects, and independent builds.
               Every system is documented from the original problem to the architecture, implementation,
               experiments, and evidence.

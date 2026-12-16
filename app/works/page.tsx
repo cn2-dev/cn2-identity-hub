@@ -9,15 +9,15 @@ import { career } from "@/data/career";
 import { site } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "BUILDS — Bukya Naresh / CN2.dev",
+  title: "BUILDS â€” Bukya Naresh / CN2.DEV",
   description:
     "Products, engineering projects and independent builds - every system documented from the original problem through architecture and implementation to verifiable evidence.",
   alternates: { canonical: "/builds" },
   openGraph: {
     images: ["/opengraph-image"],
-    title: "Builds — Bukya Naresh / CN2.dev",
+    title: "Builds â€” Bukya Naresh / CN2.DEV",
     description:
-      "Products, projects, and independent builds — infrastructure systems, market-data infrastructure, research tooling and financial data engines.",
+      "Products, projects, and independent builds â€” infrastructure systems, market-data infrastructure, research tooling and financial data engines.",
   },
 };
 
@@ -35,7 +35,7 @@ export default function WorksPage() {
                 BUILDS DIRECTORY
               </p>
               <p className="label-mono text-faint">
-                3 CORE DISCIPLINES · VERIFIED SYSTEMS &amp; PLATFORMS
+                3 CORE DISCIPLINES Â· VERIFIED SYSTEMS &amp; PLATFORMS
               </p>
             </div>
           </Reveal>
@@ -50,13 +50,13 @@ export default function WorksPage() {
                 PRODUCTS. PROJECTS. INDEPENDENT BUILDS.
               </p>
               <p className="label-mono text-xs text-faint">
-                THREE CATEGORIES · ONE VERIFIED RECORD
+                THREE CATEGORIES Â· ONE VERIFIED RECORD
               </p>
             </div>
           </Reveal>
           <Reveal delay={220}>
             <p className="mt-8 max-w-2xl text-lg leading-relaxed text-muted md:text-xl">
-              Explore the products, software systems, and technical work I&apos;m developing —
+              Explore the products, software systems, and technical work I&apos;m developing â€”
               structured across commercial products, engineering projects, and independent builds.
               Every system is documented from the original problem to the architecture, implementation,
               experiments, and evidence.
@@ -68,19 +68,19 @@ export default function WorksPage() {
                 href="/works/products"
                 className="label-mono border border-signal bg-signal/10 px-6 py-3 text-signal transition-colors hover:bg-signal hover:text-white"
               >
-                PRODUCTS &amp; BUILD SYSTEMS →
+                PRODUCTS &amp; BUILD SYSTEMS â†’
               </Link>
               <Link
                 href="/works/projects"
                 className="label-mono border border-research bg-research/10 px-6 py-3 text-research transition-colors hover:bg-research hover:text-white"
               >
-                PROJECTS →
+                PROJECTS â†’
               </Link>
               <Link
                 href="/works/personal-builds"
                 className="label-mono border border-cyan-500/40 bg-cyan-500/10 px-6 py-3 text-cyan-500 dark:text-cyan-400 transition-colors hover:bg-cyan-500 hover:text-black"
               >
-                INDEPENDENT BUILDS →
+                INDEPENDENT BUILDS â†’
               </Link>
             </div>
           </Reveal>
@@ -90,13 +90,13 @@ export default function WorksPage() {
                 href="/research"
                 className="label-mono border border-line-strong px-5 py-2.5 text-xs text-foreground transition-colors hover:border-research hover:text-research"
               >
-                THE RESEARCH BEHIND THEM →
+                THE RESEARCH BEHIND THEM â†’
               </Link>
               <Link
                 href="/about#capability-map"
                 className="label-mono border border-line-strong px-5 py-2.5 text-xs text-foreground transition-colors hover:border-signal hover:text-signal"
               >
-                WHAT I CAN CONTRIBUTE →
+                WHAT I CAN CONTRIBUTE â†’
               </Link>
             </div>
           </Reveal>
@@ -116,11 +116,11 @@ export default function WorksPage() {
             <Reveal delay={80}>
               <div className="grid gap-6 sm:grid-cols-2">
                 <p className="text-base leading-relaxed text-muted">
-                  Results are labelled by how they were produced —{" "}
+                  Results are labelled by how they were produced â€”{" "}
                   <span className="text-foreground">BACKTEST</span>,{" "}
                   <span className="text-foreground">SIMULATION</span>,{" "}
                   <span className="text-foreground">SELF-BENCHMARK</span> or{" "}
-                  <span className="text-foreground">TEST SUITE</span> — so a simulated figure is
+                  <span className="text-foreground">TEST SUITE</span> â€” so a simulated figure is
                   never read as live trading.
                 </p>
                 <p className="text-base leading-relaxed text-muted">
@@ -142,7 +142,7 @@ export default function WorksPage() {
           <Reveal>
             <div className="flex flex-wrap items-baseline justify-between gap-4">
               <h2 className="display text-3xl md:text-5xl">THE RECORD</h2>
-              <p className="label-mono text-faint">SELECTED SYSTEMS · SOLE ARCHITECT &amp; ENGINEER</p>
+              <p className="label-mono text-faint">SELECTED SYSTEMS Â· SOLE ARCHITECT &amp; ENGINEER</p>
             </div>
             <p className="mt-6 max-w-2xl text-base leading-relaxed text-muted">
               A sequence of systems I built end to end, each with its own results and a link to
@@ -178,14 +178,14 @@ export default function WorksPage() {
                             rel="noopener noreferrer"
                             className="link-line label-mono mt-4 inline-block text-[10px] text-foreground transition-colors hover:text-signal"
                           >
-                            REPOSITORY ↗
+                            REPOSITORY â†—
                           </a>
                         ) : (
                           <Link
                             href={item.href}
                             className="link-line label-mono mt-4 inline-block text-[10px] text-foreground transition-colors hover:text-signal"
                           >
-                            OPEN PROJECT →
+                            OPEN PROJECT â†’
                           </Link>
                         )}
                       </div>
@@ -207,7 +207,7 @@ export default function WorksPage() {
                 <p className="label-mono text-faint">SOURCE OF EVIDENCE</p>
                 <h2 className="display mt-3 text-2xl md:text-4xl">REPOSITORY IS THE RECORD</h2>
                 <p className="mt-4 text-base leading-relaxed text-muted">
-                  Case studies summarise. The repositories are the actual artifact — commit history,
+                  Case studies summarise. The repositories are the actual artifact â€” commit history,
                   test suites and build configuration included.
                 </p>
               </div>
@@ -217,7 +217,7 @@ export default function WorksPage() {
                 rel="noopener noreferrer"
                 className="label-mono border border-line-strong px-6 py-4 text-foreground transition-colors hover:border-signal hover:text-signal"
               >
-                GITHUB — ALL REPOSITORIES →
+                GITHUB â€” ALL REPOSITORIES â†’
               </a>
             </div>
           </Reveal>
@@ -226,4 +226,5 @@ export default function WorksPage() {
     </>
   );
 }
+
 

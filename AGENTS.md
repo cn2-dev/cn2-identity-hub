@@ -12,3 +12,4 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 ## CN2.DEV Engineering Rules
 
 Before implementing any new feature, page, component, or subsystem in this repository, read and follow the **Open-Source-First Engineering** rule in [`vision/RULES.md`](vision/RULES.md) and check [`vision/goal/roadmap.md`](vision/goal/roadmap.md).
+

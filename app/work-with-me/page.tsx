@@ -10,11 +10,11 @@ import PosterPlate from "@/components/viz/poster-plates";
 export const metadata: Metadata = {
   title: "Work With Me",
   description:
-    "Open to infrastructure research, market-data systems, FinTech engineering, research tooling and technical collaboration — scoped by deliverable.",
+    "Open to infrastructure research, market-data systems, FinTech engineering, research tooling and technical collaboration â€” scoped by deliverable.",
   alternates: { canonical: "/work-with-me" },
   openGraph: {
     images: ["/opengraph-image"],
-    title: "Work With Me — Bukya Naresh / CN2.dev",
+    title: "Work With Me â€” Bukya Naresh / CN2.DEV",
     description:
       "infrastructure research, market-data systems, FinTech engineering and technical collaboration.",
   },
@@ -95,7 +95,7 @@ export default function WorkWithMePage() {
             <div>
               <Reveal delay={200}>
                 <p className="max-w-2xl text-lg leading-relaxed text-muted md:text-xl">
-                  Research-grade engineering for infrastructure problems. This is an individual practice —
+                  Research-grade engineering for infrastructure problems. This is an individual practice â€”
                   one person, named on every deliverable, no agency and no bench behind the curtain.
                 </p>
               </Reveal>
@@ -116,7 +116,7 @@ export default function WorkWithMePage() {
         </div>
       </header>
 
-      {/* ---- what you need → what I build → what you get ---- */}
+      {/* ---- what you need â†’ what I build â†’ what you get ---- */}
       <section aria-label="Scope alignment" className="border-b border-line">
         <div className="mx-auto max-w-[1440px] px-5 py-16 sm:px-8 md:py-24">
           <Reveal>
@@ -158,7 +158,7 @@ export default function WorkWithMePage() {
           <Reveal>
             <h2 className="display text-3xl md:text-5xl">ENGAGEMENT AREAS</h2>
             <p className="mt-5 max-w-2xl text-base leading-relaxed text-muted">
-              These are the areas where I can take work end to end — each one backed by systems
+              These are the areas where I can take work end to end â€” each one backed by systems
               I have already built and used in practice.
             </p>
           </Reveal>
@@ -177,13 +177,13 @@ export default function WorkWithMePage() {
               href="/about#capability-map"
               className="label-mono border border-line-strong px-6 py-3 text-foreground transition-colors hover:border-signal hover:text-signal"
             >
-              FULL CAPABILITY MAP →
+              FULL CAPABILITY MAP â†’
             </Link>
             <Link
               href="/work"
               className="label-mono border border-line px-6 py-3 text-muted transition-colors hover:border-line-strong hover:text-foreground"
             >
-              SEE THE EVIDENCE →
+              SEE THE EVIDENCE â†’
             </Link>
           </div>
         </div>
@@ -194,9 +194,9 @@ export default function WorkWithMePage() {
         <div className="mx-auto max-w-[1440px] px-5 py-16 sm:px-8 md:py-24">
           <Reveal>
             <p className="label-mono text-faint">CURRENTLY OPEN TO</p>
-            <h2 className="display mt-4 text-3xl md:text-5xl">OPEN TO · AVAILABLE FOR · INTERESTED IN</h2>
+            <h2 className="display mt-4 text-3xl md:text-5xl">OPEN TO Â· AVAILABLE FOR Â· INTERESTED IN</h2>
             <p className="mt-5 max-w-2xl text-base leading-relaxed text-muted">
-              These are the shapes of work I am actively open to right now — roles, contracts
+              These are the shapes of work I am actively open to right now â€” roles, contracts
               and collaborations where infrastructure thinking and solid engineering matter.
             </p>
           </Reveal>
@@ -277,7 +277,7 @@ export default function WorkWithMePage() {
           </Reveal>
           <Reveal delay={200}>
             <p className="mx-auto mt-6 max-w-xl text-lg leading-relaxed text-muted">
-              Describe the problem, the data, and what would count as success — that is
+              Describe the problem, the data, and what would count as success â€” that is
               enough to start a conversation.
             </p>
           </Reveal>
@@ -287,13 +287,13 @@ export default function WorkWithMePage() {
                 href={site.links.email}
                 className="corner-ticks label-mono border border-line-strong bg-surface px-8 py-5 text-foreground transition-colors hover:border-signal hover:text-signal"
               >
-                EMAIL — {site.email.toUpperCase()}
+                EMAIL â€” {site.email.toUpperCase()}
               </a>
               <Link
                 href="/cv"
                 className="label-mono border border-line px-8 py-5 text-muted transition-colors hover:border-line-strong hover:text-foreground"
               >
-                CV →
+                CV â†’
               </Link>
               <a
                 href={site.links.linkedin}
@@ -301,7 +301,7 @@ export default function WorkWithMePage() {
                 rel="noopener noreferrer"
                 className="label-mono border border-line px-8 py-5 text-muted transition-colors hover:border-line-strong hover:text-foreground"
               >
-                LINKEDIN →
+                LINKEDIN â†’
               </a>
               <a
                 href={site.links.github}
@@ -309,7 +309,7 @@ export default function WorkWithMePage() {
                 rel="noopener noreferrer"
                 className="label-mono border border-line px-8 py-5 text-muted transition-colors hover:border-line-strong hover:text-foreground"
               >
-                GITHUB →
+                GITHUB â†’
               </a>
             </div>
           </Reveal>
@@ -327,4 +327,5 @@ export default function WorkWithMePage() {
     </>
   );
 }
+
 

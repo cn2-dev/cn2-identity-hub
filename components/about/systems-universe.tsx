@@ -271,16 +271,26 @@ export default function SystemsUniverse() {
         ctx.lineWidth = 1;
         ctx.stroke();
 
-        // Monospace Typography Labels
+        // Monospace Typography Labels — clamped so labels never collide with the
+        // left hero text column (desktop) and never clip past the right viewport edge.
         ctx.font = isPrimary
           ? "bold 11px ui-monospace, 'SF Mono', monospace"
           : "10px ui-monospace, 'SF Mono', monospace";
+        const labelW = ctx.measureText(n.label).width;
+        const subW = ctx.measureText(n.sub).width;
+        const textW = Math.max(labelW, subW);
+
+        const isDesktop = width >= 768;
+        const leftBound = isDesktop ? width * 0.52 : 6; // clear left hero column
+        let lx = pr.px + 12;
+        lx = Math.min(Math.max(lx, leftBound), width - textW - 6);
+
         ctx.fillStyle = isPrimary ? "#ffffff" : "rgba(255, 255, 255, 0.85)";
-        ctx.fillText(n.label, pr.px + 12, pr.py - 2);
+        ctx.fillText(n.label, lx, pr.py - 2);
 
         ctx.font = "9px ui-monospace, 'SF Mono', monospace";
         ctx.fillStyle = isPrimary ? "rgba(255, 80, 80, 0.85)" : "rgba(0, 240, 255, 0.65)";
-        ctx.fillText(n.sub, pr.px + 12, pr.py + 11);
+        ctx.fillText(n.sub, lx, pr.py + 11);
       }
 
       if (!reducedMotion) {

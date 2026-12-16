@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/opportunities" },
   openGraph: {
     images: ["/opengraph-image"],
-    title: "Careers & Collaboration — Bukya Naresh / CN2.dev",
+    title: "Careers & Collaboration â€” Bukya Naresh / CN2.DEV",
     description:
       "infrastructure research, market-data engineering, freelance contracts, research collaboration and technical partnerships.",
   },
@@ -73,7 +73,7 @@ const PATHWAYS = [
     label: "RESEARCH COLLABORATION",
     title: "JOINT EXPERIMENTS & OPEN RESEARCH",
     description:
-      "Open to research collaboration on market structure, backtesting, data integrity, risk engineering, and infrastructure methods — with collaborators who value reproducible results and transparent methodology.",
+      "Open to research collaboration on market structure, backtesting, data integrity, risk engineering, and infrastructure methods â€” with collaborators who value reproducible results and transparent methodology.",
     status: "OPEN",
     evidence: [
       { label: "RESEARCH", href: "/research" },
@@ -142,7 +142,7 @@ export default function OpportunitiesPage() {
                     pathways={PATHWAYS.map((p) => ({ code: p.code, label: p.label, status: p.status }))}
                   />
                   <p className="label-mono mt-3 border-t border-line pt-3 text-[10px] text-faint">
-                    PATHWAY MAP — FOUR ROUTES, ONE STANDARD OF EVIDENCE.
+                    PATHWAY MAP â€” FOUR ROUTES, ONE STANDARD OF EVIDENCE.
                   </p>
                 </div>
               </div>
@@ -185,7 +185,7 @@ export default function OpportunitiesPage() {
                           href={e.href}
                           className="label-mono border border-line px-2 py-1 text-[10px] text-muted transition-colors hover:border-signal hover:text-signal"
                         >
-                          {e.label} →
+                          {e.label} â†’
                         </Link>
                       ))}
                     </div>
@@ -194,7 +194,7 @@ export default function OpportunitiesPage() {
                     href={p.href}
                     className="label-mono mt-6 text-signal transition-transform duration-300 group-hover:translate-x-1"
                   >
-                    OPEN PATHWAY →
+                    OPEN PATHWAY â†’
                   </Link>
                 </article>
               </Reveal>
@@ -216,7 +216,7 @@ export default function OpportunitiesPage() {
           </Reveal>
           <Reveal delay={200}>
             <p className="mx-auto mt-6 max-w-xl text-lg leading-relaxed text-muted">
-              Describe the problem, the data, and what would count as success — that is
+              Describe the problem, the data, and what would count as success â€” that is
               enough to start a conversation.
             </p>
           </Reveal>
@@ -226,13 +226,13 @@ export default function OpportunitiesPage() {
                 href={site.links.email}
                 className="corner-ticks label-mono border border-line-strong bg-surface px-8 py-5 text-foreground transition-colors hover:border-signal hover:text-signal"
               >
-                EMAIL — {site.email.toUpperCase()}
+                EMAIL â€” {site.email.toUpperCase()}
               </a>
               <Link
                 href="/cv"
                 className="label-mono border border-line px-8 py-5 text-muted transition-colors hover:border-line-strong hover:text-foreground"
               >
-                CV →
+                CV â†’
               </Link>
               <a
                 href={site.links.linkedin}
@@ -240,7 +240,7 @@ export default function OpportunitiesPage() {
                 rel="noopener noreferrer"
                 className="label-mono border border-line px-8 py-5 text-muted transition-colors hover:border-line-strong hover:text-foreground"
               >
-                LINKEDIN →
+                LINKEDIN â†’
               </a>
               <a
                 href={site.links.github}
@@ -248,7 +248,7 @@ export default function OpportunitiesPage() {
                 rel="noopener noreferrer"
                 className="label-mono border border-line px-8 py-5 text-muted transition-colors hover:border-line-strong hover:text-foreground"
               >
-                GITHUB →
+                GITHUB â†’
               </a>
             </div>
           </Reveal>
@@ -268,19 +268,19 @@ export default function OpportunitiesPage() {
                   href="/proof"
                   className="label-mono border border-line-strong px-6 py-3 text-foreground transition-colors hover:border-signal hover:text-signal"
                 >
-                  PROOF →
+                  PROOF â†’
                 </Link>
                 <Link
                   href="/work"
                   className="label-mono border border-line-strong px-6 py-3 text-foreground transition-colors hover:border-signal hover:text-signal"
                 >
-                  BUILDS →
+                  BUILDS â†’
                 </Link>
                 <Link
                   href="/about"
                   className="label-mono border border-line px-6 py-3 text-muted transition-colors hover:border-line-strong hover:text-foreground"
                 >
-                  ABOUT →
+                  ABOUT â†’
                 </Link>
               </div>
             </div>
@@ -290,4 +290,5 @@ export default function OpportunitiesPage() {
     </>
   );
 }
+
 

@@ -9,20 +9,20 @@ import ServiceStudio from '@/components/services/service-studio';
 
 
 export const metadata: Metadata = {
-  title: 'Services — Bukya Naresh / CN2.dev',
+  title: 'Services â€” Bukya Naresh / CN2.DEV',
   description:
     'Defined-scope technical services: research prototypes, market-data tooling, infrastructure analysis, data pipelines, and AI-assisted automation.',
   alternates: { canonical: '/services' },
   openGraph: {
     images: ["/opengraph-image"],
-    title: 'Services — Bukya Naresh / CN2.dev',
+    title: 'Services â€” Bukya Naresh / CN2.DEV',
     description:
       'Defined-scope technical services: research prototypes, market-data tooling, infrastructure analysis, data pipelines, and AI-assisted automation.',
   },
 };
 
 /*
- * Services page — client-facing offerings grounded in actual evidence.
+ * Services page â€” client-facing offerings grounded in actual evidence.
  * The hero band shows how an engagement flows; the studio below lets a
  * visitor step through each offering and see what it actually delivers.
  */
@@ -69,7 +69,7 @@ export default function ServicesPage() {
         <div className='mx-auto max-w-[1440px] px-5 sm:px-8'>
           <Reveal>
             <h2 className='display text-3xl md:text-5xl'>HOW I CAN HELP</h2>
-            <p className='label-mono text-faint'>DEFINED SCOPE · REPRODUCIBLE DELIVERABLES · WRITTEN LIMITS
+            <p className='label-mono text-faint'>DEFINED SCOPE Â· REPRODUCIBLE DELIVERABLES Â· WRITTEN LIMITS
             </p>
           </Reveal>
           <Reveal delay={100}>
@@ -99,14 +99,14 @@ export default function ServicesPage() {
           </ol>
           <div className='mt-8 flex flex-wrap items-baseline justify-between gap-4'>
             <p className='label-mono text-faint'>
-              Each stage has a clear output — requirements, tests, working software and
-              written limits — so you always know what was built and what it proves.
+              Each stage has a clear output â€” requirements, tests, working software and
+              written limits â€” so you always know what was built and what it proves.
             </p>
             <Link
               href='/how-i-work'
               className='label-mono border border-line-strong px-6 py-3 text-foreground transition-colors hover:border-signal hover:text-signal'
             >
-              LEARN HOW I WORK →
+              LEARN HOW I WORK â†’
             </Link>
           </div>
         </div>
@@ -133,7 +133,7 @@ export default function ServicesPage() {
                 href='/opportunities/freelance'
                 className='label-mono mt-6 inline-block border border-line-strong px-5 py-3 text-foreground transition-colors hover:border-signal hover:text-signal'
               >
-                EXPLORE COLLABORATION →
+                EXPLORE COLLABORATION â†’
               </Link>
             </div>
             <div>
@@ -142,14 +142,14 @@ export default function ServicesPage() {
               </Reveal>
               <p className='mt-4 text-base leading-relaxed text-muted'>
                 I&apos;m open to research collaboration on market structure, backtesting,
-                data integrity, risk engineering, and infrastructure methods — working with
+                data integrity, risk engineering, and infrastructure methods â€” working with
                 people who value reproducible results and transparent methodology.
               </p>
               <Link
                 href='/research'
                 className='label-mono mt-6 inline-block border border-line-strong px-5 py-3 text-foreground transition-colors hover:border-research hover:text-research'
               >
-                EXPLORE RESEARCH →
+                EXPLORE RESEARCH â†’
               </Link>
             </div>
           </div>
@@ -170,19 +170,19 @@ export default function ServicesPage() {
                   href='/proof'
                   className='label-mono border border-line-strong px-6 py-3 text-foreground transition-colors hover:border-signal hover:text-signal'
                 >
-                  PROOF →
+                  PROOF â†’
                 </Link>
                 <Link
                   href='/about'
                   className='label-mono border border-line-strong px-6 py-3 text-foreground transition-colors hover:border-signal hover:text-signal'
                 >
-                  ABOUT →
+                  ABOUT â†’
                 </Link>
                 <Link
                   href='/contact'
                   className='label-mono border border-line-strong px-6 py-3 text-foreground transition-colors hover:border-signal hover:text-signal'
                 >
-                  CONTACT →
+                  CONTACT â†’
                 </Link>
               </div>
             </div>
@@ -192,4 +192,5 @@ export default function ServicesPage() {
     </>
   );
 }
+
 

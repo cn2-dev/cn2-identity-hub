@@ -69,14 +69,14 @@ export function CvDownload() {
           Download CV (PDF)
         </h3>
         <p style={{ marginTop: 10, fontSize: 13, lineHeight: 1.65, color: "var(--cv-muted)" }}>
-          A print-ready copy of the full record — evidence, project detail and provenance — generated directly from
+          A print-ready copy of the full record â€” evidence, project detail and provenance â€” generated directly from
           this page.
         </p>
         <button type="button" className="cv-action" onClick={() => window.print()} style={{ marginTop: 18, width: "100%" }}>
           Download CV (PDF)
         </button>
         <p className="cv-label" style={{ marginTop: 12, fontSize: 9, lineHeight: 1.6 }}>
-          Opens your browser print dialog. Choose “Save as PDF” in the destination dropdown.
+          Opens your browser print dialog. Choose â€œSave as PDFâ€ in the destination dropdown.
         </p>
         <hr className="cv-rule" style={{ margin: "16px 0 14px" }} />
         <p className="cv-label" style={{ fontSize: 9 }}>Permanent URL</p>
@@ -93,3 +93,4 @@ export function CvDownload() {
     </CvChapterSection>
   );
 }
+

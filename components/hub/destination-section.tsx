@@ -4,13 +4,13 @@ import Reveal from "@/components/ui/reveal";
 import type { HubDestination } from "@/data/hub";
 
 /**
- * DestinationSection — one full-screen stop in the CN2.DEV universe.
+ * DestinationSection â€” one full-screen stop in the CN2.DEV universe.
  *
  * One destination, one immersive introduction, one clear action: the ENTER
  * button sits right beside the introduction and opens the destination's
  * complete page. Under the composition, the destination's own sub-destinations
  * are listed as cards, so a visitor knows what is inside before they walk
- * in. No counters, no statistics — a short invitation, a single prominent
+ * in. No counters, no statistics â€” a short invitation, a single prominent
  * action, and the real routes behind it, with the destination's own scene
  * filling the rest of the composition. Copy and visual alternate sides down
  * the journey; each stop carries its own ambient light and a subtle scroll
@@ -20,7 +20,7 @@ import type { HubDestination } from "@/data/hub";
 
 interface Props {
   destination: HubDestination;
-  /** Which column the copy sits on — the visual takes the other side. */
+  /** Which column the copy sits on â€” the visual takes the other side. */
   contentSide: "left" | "right";
   /** Ambient background layer classes for this stop. */
   ambient: string;
@@ -76,7 +76,7 @@ export default function DestinationSection({ destination, contentSide, ambient, 
                 >
                   <span>{destination.action}</span>
                   <span aria-hidden="true" className="arr-live transition-transform duration-300 group-hover:translate-x-1">
-                    →
+                    â†’
                   </span>
                 </Link>
               </Reveal>
@@ -106,3 +106,4 @@ export default function DestinationSection({ destination, contentSide, ambient, 
     </section>
   );
 }
+

@@ -29,7 +29,7 @@ export async function generateMetadata({
     alternates: { canonical: `/services/${service.slug}` },
     openGraph: {
       images: ["/opengraph-image"],
-      title: `${service.promise.split(".")[0]} — Bukya Naresh / CN2.dev`,
+      title: `${service.promise.split(".")[0]} — Bukya Naresh / CN2.DEV`,
       description: service.promise,
     },
   };

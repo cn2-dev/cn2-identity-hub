@@ -1,4 +1,4 @@
-# CN2.DEV — Technical Specification
+# CN2.DEV â€” Technical Specification
 
 **Version:** 1.0  
 **Status:** Draft  
@@ -9,7 +9,7 @@
 
 ## 1. Overview
 
-CN2.DEV is a multi-route professional portfolio platform covering quantitative development, systematic trading research, engineering services, and published technical writing. Every claim on the site is backed by real artifacts — working systems, test suites, research entries, certificates with verification links — and nothing is invented: no fabricated credentials, clients, metrics, or quotations.
+CN2.DEV is a multi-route professional portfolio platform covering quantitative development, systematic trading research, engineering services, and published technical writing. Every claim on the site is backed by real artifacts â€” working systems, test suites, research entries, certificates with verification links â€” and nothing is invented: no fabricated credentials, clients, metrics, or quotations.
 
 All specifications and new features follow the **Open-Source-First Engineering** rule in [`vision/RULES.md`](../RULES.md).
 
@@ -35,21 +35,21 @@ All specifications and new features follow the **Open-Source-First Engineering**
 ```
 Route Hierarchy:
 /
-├── /about — Professional identity experience
-├── /cv — Comprehensive engineering dossier (14 chapters)
-├── /resume — Universal engineering résumé
-├── /works → Products, Projects, Personal Builds catalogue
-├── /works/[project] — Individual work project pages
-├── /case-studies/[project] — Deep technical case studies
-├── /research/[entry] — Research entries with method/findings
-├── /lab — Runnable quantitative instruments
-├── /services — Service offerings
-├── /credentials — Verified certificates
-├── /opportunities — Career/freelance/collaboration
-├── /identity — Personal portrait and identity
-├── /contact — Contact form
-├── /testimonials — Consented reviews
-├── /privacy, /terms — Legal pages
+â”œâ”€â”€ /about â€” Professional identity experience
+â”œâ”€â”€ /cv â€” Comprehensive engineering dossier (14 chapters)
+â”œâ”€â”€ /resume â€” Universal engineering rÃ©sumÃ©
+â”œâ”€â”€ /works â†’ Products, Projects, Personal Builds catalogue
+â”œâ”€â”€ /works/[project] â€” Individual work project pages
+â”œâ”€â”€ /case-studies/[project] â€” Deep technical case studies
+â”œâ”€â”€ /research/[entry] â€” Research entries with method/findings
+â”œâ”€â”€ /lab â€” Runnable quantitative instruments
+â”œâ”€â”€ /services â€” Service offerings
+â”œâ”€â”€ /credentials â€” Verified certificates
+â”œâ”€â”€ /opportunities â€” Career/freelance/collaboration
+â”œâ”€â”€ /identity â€” Personal portrait and identity
+â”œâ”€â”€ /contact â€” Contact form
+â”œâ”€â”€ /testimonials â€” Consented reviews
+â”œâ”€â”€ /privacy, /terms â€” Legal pages
 ```
 
 ### 2.3 Data Architecture
@@ -120,9 +120,9 @@ All work data is centralized in `data/` directory TypeScript modules:
 
 | Route | Purpose |
 |-------|---------|
-| `/` | Entrance — code-generated mathematical identity |
-| `/hub` | Headquarters — master index with 8 animated destination scenes |
-| `/works` | Catalogue — Products & Platforms, Projects, Personal Builds |
+| `/` | Entrance â€” code-generated mathematical identity |
+| `/hub` | Headquarters â€” master index with 8 animated destination scenes |
+| `/works` | Catalogue â€” Products & Platforms, Projects, Personal Builds |
 | `/works/[project]` | Individual work project pages |
 | `/works/products` | Commercial products catalogue |
 | `/works/projects` | Standalone projects catalogue |
@@ -132,26 +132,26 @@ All work data is centralized in `data/` directory TypeScript modules:
 | `/research/[research]` | Research entries with methods, findings |
 | `/lab` | Runnable quantitative instruments |
 | `/lab/experiments` | Experiment runner |
-| `/lab/risk` — Risk simulator |
-| `/lab/market-replay` — Point-in-time replay |
-| `/lab/strategy` — Strategy viewer |
-| `/services` — Service offerings |
-| `/credentials` — Verified certificates |
-| `/opportunities` — Career, freelance, collaboration |
-| `/opportunities/career` — Career opportunities |
-| `/opportunities/freelance` — Freelance engagements |
-| `/opportunities/collaborate` — Collaboration pathways |
-| `/opportunities/partnerships` — Partnership pathways |
-| `/identity` — Personal portrait and identity |
-| `/contact` — Contact form |
-| `/privacy`, `/terms` — Legal pages |
-| `/about` — Professional identity experience |
-| `/cv` — Comprehensive engineering dossier (14 chapters) |
-| `/resume` — Targeted career presentations |
-| `/testimonials` — Consented reviews |
-| `/proof` — Verification proof |
-| `/links` — Centralized links |
-| `/work-with-me` — Engagement pathway |
+| `/lab/risk` â€” Risk simulator |
+| `/lab/market-replay` â€” Point-in-time replay |
+| `/lab/strategy` â€” Strategy viewer |
+| `/services` â€” Service offerings |
+| `/credentials` â€” Verified certificates |
+| `/opportunities` â€” Career, freelance, collaboration |
+| `/opportunities/career` â€” Career opportunities |
+| `/opportunities/freelance` â€” Freelance engagements |
+| `/opportunities/collaborate` â€” Collaboration pathways |
+| `/opportunities/partnerships` â€” Partnership pathways |
+| `/identity` â€” Personal portrait and identity |
+| `/contact` â€” Contact form |
+| `/privacy`, `/terms` â€” Legal pages |
+| `/about` â€” Professional identity experience |
+| `/cv` â€” Comprehensive engineering dossier (14 chapters) |
+| `/resume` â€” Targeted career presentations |
+| `/testimonials` â€” Consented reviews |
+| `/proof` â€” Verification proof |
+| `/links` â€” Centralized links |
+| `/work-with-me` â€” Engagement pathway |
 
 ### 4.2 Dynamic Routes
 
@@ -170,11 +170,11 @@ All work data is centralized in `data/` directory TypeScript modules:
 
 Every claim on the site must be backed by:
 
-1. **Working systems** — Live repositories, deployed applications
-2. **Test suites** — Automated tests with pass rates
-3. **Research entries** — Methods, findings, limitations
-4. **Certificates** — Verification links, certificate documents
-5. **Case studies** — Full architecture, results, limitations
+1. **Working systems** â€” Live repositories, deployed applications
+2. **Test suites** â€” Automated tests with pass rates
+3. **Research entries** â€” Methods, findings, limitations
+4. **Certificates** â€” Verification links, certificate documents
+5. **Case studies** â€” Full architecture, results, limitations
 
 ### 5.2 Provenance Labels
 
@@ -182,9 +182,9 @@ Every metric carries a provenance label:
 
 | Label | Meaning |
 |-------|---------|
-| TEST-SUITE | Automated test execution — independently reproducible |
+| TEST-SUITE | Automated test execution â€” independently reproducible |
 | SELF-BENCHMARK | Self-measured on project's own harness |
-| SIMULATION | Model-based result — forward validity not implied |
+| SIMULATION | Model-based result â€” forward validity not implied |
 | BACKTEST | Simulated result from historical data |
 
 ### 5.3 Status Labels
@@ -205,8 +205,8 @@ Every metric carries a provenance label:
 
 The site targets WCAG 2.1 AA compliance:
 
-- Color contrast ≥ 4.5:1 for normal text
-- Color contrast ≥ 3:1 for large text
+- Color contrast â‰¥ 4.5:1 for normal text
+- Color contrast â‰¥ 3:1 for large text
 - Keyboard navigable
 - Focus visible states
 - Reduced motion support
@@ -237,7 +237,7 @@ The site targets WCAG 2.1 AA compliance:
 
 ## Contact
 
-**Bukya Naresh** — AI-Native Systems Architect  
+**Bukya Naresh** â€” AI-Native Systems Architect  
 Email: bukyanaresh2003@gmail.com  
 GitHub: https://github.com/cn2-dev  
 LinkedIn: https://www.linkedin.com/in/bukya-cn2-dev  
@@ -247,5 +247,6 @@ CV: https://cn2.is-a.dev/cv
 
 ---
 
-**CN2.DEV — AI-Native Systems Architect. Every claim backed by real artifacts.**
+**CN2.DEV â€” AI-Native Systems Architect. Every claim backed by real artifacts.**
+
 

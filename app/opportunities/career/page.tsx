@@ -8,13 +8,13 @@ import { studyTracks } from "@/data/credentials";
 import { RecordSpine } from "@/components/opportunities/pathway-visuals";
 
 export const metadata: Metadata = {
-  title: "Career — Employment Opportunities",
+  title: "Career â€” Employment Opportunities",
   description:
     "Self-directed study record, built systems and CV for infrastructure development and research roles.",
   alternates: { canonical: "/opportunities/career" },
   openGraph: {
     images: ["/opengraph-image"],
-    title: "Career — Bukya Naresh / CN2.dev",
+    title: "Career â€” Bukya Naresh / CN2.DEV",
     description:
       "infrastructure development and research roles. Study record, built systems and CV.",
   },
@@ -51,7 +51,7 @@ export default function CareerPage() {
                 <div className="relative z-10">
                   <RecordSpine />
                   <p className="label-mono mt-3 border-t border-line pt-3 text-[10px] text-faint">
-                    CAREER PATH — STUDY, SYSTEMS, RECORD.
+                    CAREER PATH â€” STUDY, SYSTEMS, RECORD.
                   </p>
                 </div>
               </div>
@@ -66,7 +66,7 @@ export default function CareerPage() {
             <p className="label-mono text-signal">EDUCATION &amp; STUDY</p>
             <h2 className="display mt-4 text-3xl md:text-5xl">ACTIVE STUDY TRACKS</h2>
             <p className="mt-5 max-w-2xl text-base leading-relaxed text-muted">
-              These are self-directed study tracks rather than formal qualifications — each
+              These are self-directed study tracks rather than formal qualifications â€” each
               one has produced working systems you can inspect.
             </p>
           </Reveal>
@@ -84,7 +84,7 @@ export default function CareerPage() {
                       href="/credentials#study"
                       className="link-line label-mono mt-4 inline-block text-[10px] text-foreground transition-colors hover:text-signal"
                     >
-                      FULL STUDY RECORD →
+                      FULL STUDY RECORD â†’
                     </Link>
                   </div>
                 </div>
@@ -100,7 +100,7 @@ export default function CareerPage() {
             <p className="label-mono text-signal">PROJECT EXPERIENCE</p>
             <h2 className="display mt-4 text-3xl md:text-5xl">SYSTEMS BUILT</h2>
             <p className="mt-5 max-w-2xl text-base leading-relaxed text-muted">
-              This is a record of systems I designed and built end to end — not employment history.
+              This is a record of systems I designed and built end to end â€” not employment history.
               Each entry links to the project so the work can be inspected directly.
             </p>
           </Reveal>
@@ -133,14 +133,14 @@ export default function CareerPage() {
                         rel="noopener noreferrer"
                         className="link-line label-mono mt-4 inline-block text-[10px] text-foreground transition-colors hover:text-signal"
                       >
-                        REPOSITORY ↗
+                        REPOSITORY â†—
                       </a>
                     ) : (
                       <Link
                         href={exp.href}
                         className="link-line label-mono mt-4 inline-block text-[10px] text-foreground transition-colors hover:text-signal"
                       >
-                        OPEN PROJECT →
+                        OPEN PROJECT â†’
                       </Link>
                     )}
                   </div>
@@ -160,14 +160,14 @@ export default function CareerPage() {
           <Reveal delay={120}>
             <div className="card-depth mt-8 corner-ticks border border-line bg-surface p-6 md:p-10">
               <p className="text-base leading-relaxed text-muted md:text-lg">
-                The full record — capability, work and study — laid out so it can be read on screen or
+                The full record â€” capability, work and study â€” laid out so it can be read on screen or
                 printed to PDF from the browser.
               </p>
               <Link
                 href="/cv"
                 className="label-mono mt-6 inline-block border border-line-strong px-6 py-3 text-foreground transition-colors hover:border-signal hover:text-signal"
               >
-                VIEW THE CV →
+                VIEW THE CV â†’
               </Link>
             </div>
           </Reveal>
@@ -187,13 +187,13 @@ export default function CareerPage() {
                   href="/contact"
                   className="label-mono border border-line-strong px-6 py-3 text-foreground transition-colors hover:border-signal hover:text-signal"
                 >
-                  CONTACT →
+                  CONTACT â†’
                 </Link>
                 <Link
                   href="/opportunities"
                   className="label-mono border border-line px-6 py-3 text-muted transition-colors hover:border-line-strong hover:text-foreground"
                 >
-                  ALL PATHWAYS →
+                  ALL PATHWAYS â†’
                 </Link>
               </div>
             </div>
@@ -203,4 +203,5 @@ export default function CareerPage() {
     </>
   );
 }
+
 

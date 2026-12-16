@@ -1,12 +1,12 @@
 import { ImageResponse } from "next/og";
 
 /**
- * Site-wide share card (1200×630). Every route inherits it unless it defines
+ * Site-wide share card (1200Ã—630). Every route inherits it unless it defines
  * its own. Dark, restrained, brand-accurate: the wordmark, the descriptor and
- * the WORK line — no invented imagery, no unverifiable claims.
+ * the WORK line â€” no invented imagery, no unverifiable claims.
  */
 
-export const alt = "CN2.DEV — Bukya Naresh, AI-Native Systems Architect. Products. Projects. Engineering.";
+export const alt = "CN2.DEV â€” Bukya Naresh, AI-Native Systems Architect. Products. Projects. Engineering.";
 export const size = {
     width: 1200,
     height: 630,
@@ -54,7 +54,7 @@ export default function OpenGraphImage() {
                         infrastructure DEVELOPER
                     </div>
                     <div style={{ fontSize: 24, color: "#8B99AF", letterSpacing: 2 }}>
-                        RESEARCH · DATA · SYSTEMS
+                        RESEARCH Â· DATA Â· SYSTEMS
                     </div>
                 </div>
             </div>
@@ -62,4 +62,5 @@ export default function OpenGraphImage() {
         { ...size }
     );
 }
+
 

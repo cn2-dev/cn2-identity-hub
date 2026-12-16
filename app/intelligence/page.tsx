@@ -12,17 +12,17 @@ import { flagshipProjects } from "@/data/projects";
 export const metadata: Metadata = {
     title: "Intelligence",
     description:
-        "The knowledge graph behind the work — how quant, markets, data, risk, AI and engineering relate, with the mental models, decision systems and research notes that connect them.",
+        "The knowledge graph behind the work â€” how quant, markets, data, risk, AI and engineering relate, with the mental models, decision systems and research notes that connect them.",
     alternates: { canonical: "/intelligence" },
     openGraph: {
         images: ["/opengraph-image"],
-        title: "Intelligence — Bukya Naresh / CN2.dev",
+        title: "Intelligence â€” Bukya Naresh / CN2.DEV",
         description:
             "An interactive knowledge graph of the practice areas and the notes that connect them.",
     },
 };
 
-/** Each node with the labels it connects to — the graph in text, for depth and a11y. */
+/** Each node with the labels it connects to â€” the graph in text, for depth and a11y. */
 const relationships = knowledgeNodes.map((n) => ({
     id: n.id,
     label: n.label,
@@ -46,7 +46,7 @@ export default function IntelligencePage() {
                                 DOMAIN <span className="text-research">/</span> INTELLIGENCE
                             </p>
                             <p className="label-mono text-faint">
-                                {knowledgeNodes.length} NODES · {knowledgeEdges.length} RELATIONS
+                                {knowledgeNodes.length} NODES Â· {knowledgeEdges.length} RELATIONS
                             </p>
                         </div>
                     </Reveal>
@@ -55,7 +55,7 @@ export default function IntelligencePage() {
                     </Reveal>
                     <Reveal delay={200}>
                         <p className="mt-8 max-w-2xl text-lg leading-relaxed text-muted md:text-xl">
-                            The map behind my work — a graph of how the practice areas relate, with the
+                            The map behind my work â€” a graph of how the practice areas relate, with the
                             mental models, decision systems and research notes that sit on the
                             connections. Hover a node to isolate what it touches.
                         </p>
@@ -141,7 +141,7 @@ export default function IntelligencePage() {
                                     <span className="display mt-3 text-lg">{p.shortTitle}</span>
                                     <span className="mt-3 text-sm leading-relaxed text-muted">{p.thesis}</span>
                                     <span className="label-mono mt-auto pt-6 text-research transition-transform duration-300 group-hover:translate-x-1">
-                                        OPEN PROJECT →
+                                        OPEN PROJECT â†’
                                     </span>
                                 </Link>
                             </Reveal>
@@ -164,26 +164,26 @@ export default function IntelligencePage() {
                                     href="/research"
                                     className="label-mono border border-line-strong px-6 py-3 text-foreground transition-colors hover:border-research hover:text-research"
                                 >
-                                    RESEARCH ARCHIVE →
+                                    RESEARCH ARCHIVE â†’
                                 </Link>
                                 <Link
                                     href="/case-studies"
                                     className="label-mono border border-line-strong px-6 py-3 text-foreground transition-colors hover:border-signal hover:text-signal"
                                 >
-                                    CASE STUDIES →
+                                    CASE STUDIES â†’
                                 </Link>
                                 <Link
                                     href="/lab"
                                     className="label-mono border border-line px-6 py-3 text-muted transition-colors hover:border-line-strong hover:text-foreground"
                                 >
-                                    LAB →
+                                    LAB â†’
                                 </Link>
                             </div>
                         </div>
                     </Reveal>
                     <Reveal delay={80}>
                         <p className="label-mono mt-10 max-w-3xl text-[10px] leading-relaxed text-faint">
-                            {researchEntries.length} RESEARCH ENTRIES CARRY THE FULL QUESTION → EVIDENCE → LIMITATION
+                            {researchEntries.length} RESEARCH ENTRIES CARRY THE FULL QUESTION â†’ EVIDENCE â†’ LIMITATION
                             CHAIN. THE GRAPH ABOVE IS THE STRUCTURE; THE ARCHIVE IS THE PROOF.
                         </p>
                     </Reveal>
@@ -192,3 +192,4 @@ export default function IntelligencePage() {
         </>
     );
 }
+

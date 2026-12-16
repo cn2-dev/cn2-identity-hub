@@ -9,7 +9,7 @@ import { site } from "@/data/site";
 export const metadata: Metadata = {
   title: "Links",
   description:
-    "BUKYA NARESH / CN2.DEV — GitHub, LinkedIn, email, CV, builds, research and lab in one place.",
+    "BUKYA NARESH / CN2.DEV â€” GitHub, LinkedIn, email, CV, builds, research and lab in one place.",
   alternates: { canonical: "/links" },
 };
 
@@ -100,7 +100,7 @@ export default function LinksPage() {
                           aria-hidden="true"
                           className="shrink-0 text-muted transition-colors group-hover:text-signal"
                         >
-                          {row.kind === "external" ? "↗" : "→"}
+                          {row.kind === "external" ? "â†—" : "â†’"}
                         </span>
                       </>
                     );
@@ -144,7 +144,7 @@ export default function LinksPage() {
 
             <Reveal delay={180}>
               <div className="mt-10 border-t border-line pt-6">
-                <p className="label-mono text-faint">EMAIL — COPYABLE</p>
+                <p className="label-mono text-faint">EMAIL â€” COPYABLE</p>
                 <p className="mt-2 select-all break-words text-sm text-muted">{site.email}</p>
               </div>
             </Reveal>
@@ -156,10 +156,11 @@ export default function LinksPage() {
         <div className="mx-auto flex max-w-[1440px] flex-wrap items-baseline justify-between gap-4 px-5 py-12 sm:px-8 md:py-16">
           <p className="label-mono text-faint">{site.status}</p>
           <Link href="/" className="link-line label-mono text-muted">
-            {site.system} / HOME →
+            {site.system} / HOME â†’
           </Link>
         </div>
       </section>
     </>
   );
 }
+

@@ -6,7 +6,7 @@ import { CvChapterSection } from "@/components/cv/cv-layout";
 import { CvGlobe, type CvOrbitNode } from "@/components/cv/cv-visuals";
 
 /**
- * Chapter — Contributions
+ * Chapter â€” Contributions
  * An interactive map of the seven areas built, with their evidence and related
  * areas. Selecting an area reveals the problems it addressed, the evidence
  * behind it and the areas it connects to.
@@ -356,7 +356,7 @@ export function CvProfessionalArchitecture() {
                     color: "var(--cv-muted)",
                   }}
                 >
-                  Choose an area in the map — or from the list above — to read
+                  Choose an area in the map â€” or from the list above â€” to read
                   what was built, the problems it addressed, its evidence and
                   related areas.
                 </p>
@@ -368,3 +368,4 @@ export function CvProfessionalArchitecture() {
     </CvChapterSection>
   );
 }
+

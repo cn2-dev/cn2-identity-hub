@@ -3,7 +3,7 @@ import { ArrowUpRight } from "lucide-react";
 import Reveal from "@/components/ui/reveal";
 import { audiences } from "@/data/about";
 
-/* Audience pathways — every destination is a real route on CN2.DEV. */
+/* Audience pathways â€” every destination is a real route on CN2.DEV. */
 
 export default function CollaborationPaths() {
   return (
@@ -30,3 +30,4 @@ export default function CollaborationPaths() {
     </>
   );
 }
+

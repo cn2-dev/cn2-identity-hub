@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     alternates: { canonical: "/contact" },
     openGraph: {
         images: ["/opengraph-image"],
-        title: "Contact — Bukya Naresh / CN2.dev",
+        title: "Contact â€” Bukya Naresh / CN2.DEV",
         description: "Direct contact for infrastructure research, market-data systems and FinTech engineering.",
     },
 };
@@ -154,7 +154,7 @@ export default function ContactPage() {
                                 href="/work-with-me"
                                 className="group flex h-full flex-col bg-background p-6 transition-colors hover:bg-surface"
                             >
-                                <span className="label-mono text-foreground group-hover:text-signal">WORK WITH ME →</span>
+                                <span className="label-mono text-foreground group-hover:text-signal">WORK WITH ME â†’</span>
                                 <span className="mt-3 text-sm leading-relaxed text-muted">
                                     Engagement areas, scope and how a project starts.
                                 </span>
@@ -165,9 +165,9 @@ export default function ContactPage() {
                                 href="/cv"
                                 className="group flex h-full flex-col bg-background p-6 transition-colors hover:bg-surface"
                             >
-                                <span className="label-mono text-foreground group-hover:text-signal">CV →</span>
+                                <span className="label-mono text-foreground group-hover:text-signal">CV â†’</span>
                                 <span className="mt-3 text-sm leading-relaxed text-muted">
-                                    The full record — capability, work and study.
+                                    The full record â€” capability, work and study.
                                 </span>
                             </Link>
                         </Reveal>
@@ -176,7 +176,7 @@ export default function ContactPage() {
                                 href="/opportunities"
                                 className="group flex h-full flex-col bg-background p-6 transition-colors hover:bg-surface"
                             >
-                                <span className="label-mono text-foreground group-hover:text-signal">CAREERS & COLLABORATION →</span>
+                                <span className="label-mono text-foreground group-hover:text-signal">CAREERS & COLLABORATION â†’</span>
                                 <span className="mt-3 text-sm leading-relaxed text-muted">
                                     Employment, freelance, research and partnership pathways.
                                 </span>
@@ -187,7 +187,7 @@ export default function ContactPage() {
                                 href="/links"
                                 className="group flex h-full flex-col bg-background p-6 transition-colors hover:bg-surface"
                             >
-                                <span className="label-mono text-foreground group-hover:text-signal">LINKS →</span>
+                                <span className="label-mono text-foreground group-hover:text-signal">LINKS â†’</span>
                                 <span className="mt-3 text-sm leading-relaxed text-muted">
                                     Every CN2.DEV destination and profile, indexed in one place.
                                 </span>
@@ -199,10 +199,10 @@ export default function ContactPage() {
                                 className="group flex h-full flex-col justify-center bg-background p-6 transition-colors hover:bg-surface md:flex-row md:items-center md:justify-between md:gap-8 md:p-8"
                             >
                                 <span className="label-mono text-foreground group-hover:text-signal">
-                                    LEAVE FEEDBACK →
+                                    LEAVE FEEDBACK â†’
                                 </span>
                                 <span className="mt-3 max-w-2xl text-sm leading-relaxed text-muted md:mt-0">
-                                    Worked with me or used the work? Share your experience and rating —
+                                    Worked with me or used the work? Share your experience and rating â€”
                                     it helps others know what collaboration is actually like.
                                 </span>
                             </Link>
@@ -213,4 +213,5 @@ export default function ContactPage() {
         </>
     );
 }
+
 
