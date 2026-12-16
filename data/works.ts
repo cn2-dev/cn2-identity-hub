@@ -32,19 +32,19 @@ export const WORK_CATEGORIES: Record<WorkCategoryType, CategoryMeta> = {
     title: "PRODUCTS",
     slug: "products",
     badge: "COMMERCIAL & PLATFORM SYSTEMS",
-    tagline: "Quantitative systems, FinOps tools, and high-performance infrastructure.",
+    tagline: "Systems platforms, FinOps tools, and high-performance infrastructure.",
     description:
-      "Production software products, quantitative platforms, financial data engines, and systems infrastructure engineered for deployment and commercial viability.",
+      "Production software products, systems platforms, data engines, and infrastructure engineered for deployment and commercial viability.",
     accent: "signal",
   },
   projects: {
     id: "projects",
     title: "PROJECTS",
     slug: "projects",
-    badge: "ENGINEERING & QUANTITATIVE PROOF",
+    badge: "ENGINEERING & SYSTEMS PROOF",
     tagline: "Verified standalone projects and research builds.",
     description:
-      "Standalone quantitative projects and research builds with documented architecture and evidence.",
+      "Standalone engineering projects and research builds with documented architecture and evidence.",
     accent: "research",
   },
   personal: {

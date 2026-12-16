@@ -61,18 +61,19 @@ export interface Capability {
 
 export const capabilities: Capability[] = [
   {
-    id: "quant-finance",
-    label: "QUANTITATIVE FINANCE",
-    title: "Quantitative Finance & Research",
+    id: "hpc",
+    label: "HIGH-PERFORMANCE COMPUTING",
+    title: "High-Performance Computing",
     purpose:
-      "Mathematical and data-driven investigation of financial questions — strategies, risk, and the evidence behind them.",
+      "Engines and pipelines engineered for throughput, latency, and exactness — measurement before claims.",
     problems: [
-      "Strategy hypotheses and how to test them honestly",
-      "Backtesting, simulation, and the limits of historical results",
-      "Risk, drawdown, and performance measurement",
+      "Where time actually goes: profiling before optimizing",
+      "Memory layout, caching, and parallel workloads",
+      "Keeping results deterministic under load",
     ],
-    status: "RESEARCH DIRECTION",
-    evidence: [{ label: "READ THE RESEARCH", href: "/research" }],
+    status: "DEMONSTRATED",
+    work: "Billing Data Gateway · Apex Quant Engine",
+    evidence: [{ label: "OPEN THE WORK", href: "/work" }],
   },
   {
     id: "algo-trading",
@@ -268,9 +269,9 @@ export interface VisionNode {
 
 export const visionNodes: VisionNode[] = [
   {
-    id: "quant-systems",
-    label: "QUANTITATIVE SYSTEMS",
-    body: "Complete research and trading infrastructure — from hypothesis to measured result.",
+    id: "hpc-systems",
+    label: "HIGH-PERFORMANCE COMPUTING",
+    body: "Engines, kernels, and pipelines engineered for throughput, latency, and exactness.",
   },
   {
     id: "fin-intelligence",
@@ -301,7 +302,7 @@ export const visionNodes: VisionNode[] = [
 
 /* node coordinates (percent of the desktop constellation box) + web edges */
 export const visionLayout: Record<string, { x: number; y: number }> = {
-  "quant-systems": { x: 12, y: 50 },
+  "hpc-systems": { x: 12, y: 50 },
   "fin-intelligence": { x: 34, y: 20 },
   "data-infra": { x: 34, y: 80 },
   "ai-agents": { x: 66, y: 20 },
@@ -310,9 +311,9 @@ export const visionLayout: Record<string, { x: number; y: number }> = {
 };
 
 export const visionEdges: [string, string][] = [
-  ["quant-systems", "fin-intelligence"],
-  ["quant-systems", "data-infra"],
-  ["quant-systems", "decision-systems"],
+  ["hpc-systems", "fin-intelligence"],
+  ["hpc-systems", "data-infra"],
+  ["hpc-systems", "decision-systems"],
   ["fin-intelligence", "ai-agents"],
   ["data-infra", "ai-agents"],
   ["data-infra", "automation"],

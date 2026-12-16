@@ -55,9 +55,9 @@ export default function IdentityPage() {
 
             <Reveal delay={220}>
               <p className="label-mono mt-4 text-muted">
-                AUTOMATION <span className="text-signal">·</span> DATA
-                <span className="text-signal"> ·</span> FINANCE
-                <span className="text-signal"> ·</span> TRADING SYSTEMS
+                AI <span className="text-signal">·</span> SYSTEMS
+                <span className="text-signal"> ·</span> HIGH-PERFORMANCE COMPUTE
+                <span className="text-signal"> ·</span> FULL-STACK
               </p>
             </Reveal>
           </div>

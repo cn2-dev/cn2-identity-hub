@@ -3,10 +3,10 @@
 import { useState, type ReactNode } from "react";
 import Link from "next/link";
 import {
-  Activity,
   BarChart3,
   Bot,
   Code,
+  Cpu,
   Database,
   FlaskConical,
   Network,
@@ -28,7 +28,7 @@ import { CvHexTile } from "@/components/cv/cv-visuals";
  */
 
 const hexIcons: Record<string, ReactNode> = {
-  "quant-finance": <Activity size={22} strokeWidth={1.4} />,
+  "hpc": <Cpu size={22} strokeWidth={1.4} />,
   "algo-trading": <BarChart3 size={22} strokeWidth={1.4} />,
   "ai-agents": <Bot size={22} strokeWidth={1.4} />,
   "software-eng": <Code size={22} strokeWidth={1.4} />,
@@ -38,7 +38,7 @@ const hexIcons: Record<string, ReactNode> = {
 };
 
 const shortLabels: Record<string, string> = {
-  "quant-finance": "Quant Finance",
+  "hpc": "HPC Systems",
   "algo-trading": "Algo Trading",
   "ai-agents": "AI Systems",
   "software-eng": "Software",

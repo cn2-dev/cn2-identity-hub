@@ -25,7 +25,7 @@ export interface ServiceCategoryMeta {
 export const serviceCategories: Record<ServiceCategory, ServiceCategoryMeta> = {
   research: {
     id: "research",
-    label: "QUANTITATIVE RESEARCH",
+    label: "RESEARCH & PROTOTYPES",
     schematic: "strategy-eval",
   },
   data: { id: "data", label: "DATA ENGINEERING", schematic: "pipeline" },
@@ -61,6 +61,38 @@ export interface ServiceOffering {
 }
 
 const SERVICES: ServiceOffering[] = [
+  {
+    slug: "performance-engineering",
+    capabilityId: "performance-engineering",
+    category: "systems",
+    promise: "Throughput and latency work where the measurement methodology is part of the deliverable.",
+    audience:
+      "Code that is measurably too slow, where the first deliverable is a profile and the second is a guarded, measured improvement.",
+    problems: [
+      "Performance claims without reproducible measurement: no hardware, no dataset, no harness.",
+      "Premature optimisation of the wrong layer because the profile was never taken.",
+      "Numeric code that changed behaviour when compiler flags or dependency versions moved.",
+    ],
+    process: [
+      "PROFILE BEFORE TOUCHING CODE",
+      "OPTIMISE THE ACTUAL BOTTLENECK",
+      "MEASURE BEFORE AND AFTER",
+      "GUARD THE GAIN IN CI",
+    ],
+    deliverables: [
+      "A profiling-driven analysis identifying the actual bottleneck before any optimisation.",
+      "An optimisation pass with before/after measurements from the same harness and hardware.",
+      "A benchmark suite committed alongside the code so regressions are caught in CI.",
+    ],
+    outOfScope: [
+      "Hardware procurement or infrastructure redesign.",
+      "Optimisation of third-party code you do not own.",
+    ],
+    limitations: [
+      "Every figure carries its measurement context — results do not transfer silently between environments.",
+      "Optimisation trades readability for speed; the tradeoff is documented, not hidden.",
+    ],
+  },
   {
     slug: "quantitative-research-prototypes",
     capabilityId: "quant-research",
@@ -258,38 +290,6 @@ const SERVICES: ServiceOffering[] = [
     limitations: [
       "Benchmarks are measured on stated hardware with stated data; other environments will differ.",
       "Throughput figures describe the engine, not end-to-end system latency under production load.",
-    ],
-  },
-  {
-    slug: "performance-engineering",
-    capabilityId: "performance-engineering",
-    category: "systems",
-    promise: "Throughput and latency work where the measurement methodology is part of the deliverable.",
-    audience:
-      "Code that is measurably too slow, where the first deliverable is a profile and the second is a guarded, measured improvement.",
-    problems: [
-      "Performance claims without reproducible measurement: no hardware, no dataset, no harness.",
-      "Premature optimisation of the wrong layer because the profile was never taken.",
-      "Numeric code that changed behaviour when compiler flags or dependency versions moved.",
-    ],
-    process: [
-      "PROFILE BEFORE TOUCHING CODE",
-      "OPTIMISE THE ACTUAL BOTTLENECK",
-      "MEASURE BEFORE AND AFTER",
-      "GUARD THE GAIN IN CI",
-    ],
-    deliverables: [
-      "A profiling-driven analysis identifying the actual bottleneck before any optimisation.",
-      "An optimisation pass with before/after measurements from the same harness and hardware.",
-      "A benchmark suite committed alongside the code so regressions are caught in CI.",
-    ],
-    outOfScope: [
-      "Hardware procurement or infrastructure redesign.",
-      "Optimisation of third-party code you do not own.",
-    ],
-    limitations: [
-      "Every figure carries its measurement context — results do not transfer silently between environments.",
-      "Optimisation trades readability for speed; the tradeoff is documented, not hidden.",
     ],
   },
   {

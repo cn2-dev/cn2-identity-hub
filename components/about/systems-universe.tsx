@@ -7,8 +7,8 @@ import React, { useEffect, useRef } from "react";
  *
  * Replaces the photographic about-cosmos.png image with a real-time, interactive,
  * mathematically grounded systems visualization:
- * - Interconnected systems nodes (Deterministic Order Flow, Statistical Inference,
- *   High-Throughput Replay, Risk Constraints).
+ * - Interconnected systems nodes (Decision Core, Data Pipelines, High-Performance
+ *   Compute, Execution Kernel, Invariant Governor, Evaluation & Proof).
  * - Animated trajectory pulses and flowing vectors.
  * - Deep coordinate grid perspective and responsive camera parallax.
  * - Full prefers-reduced-motion support.
@@ -42,11 +42,11 @@ export default function SystemsUniverse() {
 
     const nodes: Node[] = [
       { x: 0, y: -60, z: 0, label: "DECISION CORE", sub: "Deterministic Logic", isPrimary: true },
-      { x: -280, y: 70, z: 80, label: "MARKET PIPELINES", sub: "Tick Ingestion & WAL" },
-      { x: 280, y: 60, z: 60, label: "RISK GOVERNOR", sub: "Pre-Trade Invariants" },
-      { x: -170, y: -190, z: -80, label: "QUANTITATIVE RESEARCH", sub: "Lookahead-Free Search" },
+      { x: -280, y: 70, z: 80, label: "DATA PIPELINES", sub: "Streaming & WAL" },
+      { x: 280, y: 60, z: 60, label: "INVARIANT GOVERNOR", sub: "Admission Control" },
+      { x: -170, y: -190, z: -80, label: "HIGH-PERFORMANCE COMPUTE", sub: "Parallel & Vectorized" },
       { x: 190, y: -180, z: -70, label: "EXECUTION KERNEL", sub: "Sub-Millisecond Engine" },
-      { x: 0, y: 200, z: 120, label: "EVALUATION & PROOF", sub: "Walk-Forward Verification" },
+      { x: 0, y: 200, z: 120, label: "EVALUATION & PROOF", sub: "Reproducible Benchmarks" },
     ];
 
     interface Pulse {
