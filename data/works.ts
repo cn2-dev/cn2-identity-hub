@@ -1586,7 +1586,7 @@ export const openVerseItem: ComprehensiveWorkItem = {
 
 export const nanoCoreItem: ComprehensiveWorkItem = {
   id: "nanocore",
-  index: "W13",
+  index: "01",
   title: "NANOCORE",
   shortTitle: "NANOCORE",
   categoryLabel: "Systems Infrastructure / AI Runtime",
@@ -1606,7 +1606,7 @@ export const nanoCoreItem: ComprehensiveWorkItem = {
   github: "https://github.com/cn2-dev/nanocore",
   githubVerified: true,
   tier: 1,
-  evidenceLabel: "VERIFIED · WEEK 13 FLAGSHIP",
+  evidenceLabel: "VERIFIED · SYSTEMS INFRASTRUCTURE",
   workCategory: "products",
   whyIBuiltIt: [
     "Local LLMs and 24/7 inference workers on 1 GB micro-VMs and 6 GB laptops crash with OOM, burn idle RAM at rest, and drift in multi-tenant metering.",
