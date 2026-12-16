@@ -1,14 +1,35 @@
 # CN2.DEV
 
+[![CI](https://github.com/cn2-dev/cn2-identity-hub/actions/workflows/ci.yml/badge.svg)](https://github.com/cn2-dev/cn2-identity-hub/actions/workflows/ci.yml)
+![Next.js](https://img.shields.io/badge/Next.js-16-000000?logo=next.js&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-production-000000?logo=vercel&logoColor=white)
+
 **The digital headquarters of Bukya Naresh — AI-Native Systems Architect**
 
 [Live site](https://cn2.is-a.dev) · [GitHub](https://github.com/cn2-dev/cn2-identity-hub) · [ORCID](https://orcid.org/0009-0007-7269-1583) · [Contra](https://contra.com/naresh_cn2)
 
-CN2.DEV is a multi-route professional platform covering quantitative development, systematic trading research, engineering services, and published technical writing. Every claim on the site is backed by real artifacts — working systems, test suites, research entries, certificates with verification links — and nothing is invented: no fabricated credentials, clients, metrics, or quotations.
+CN2.DEV is a multi-route professional platform covering AI-native systems engineering, high-performance software, research, and published technical writing. Every claim on the site is backed by real artifacts — working systems, test suites, research entries, certificates with verification links — and nothing is invented: no fabricated credentials, clients, metrics, or quotations.
 
-> **Current release `v1.2.1`** — 125 static routes · 305/305 automated assertions green · CI runs on every push to `main`.
+> **Current release `v1.3.0`** — 108 static routes · 301/301 automated assertions green · CI runs on every push to `main`.
 
 ---
+
+## Screenshots
+
+Rendered from the production build at [cn2.is-a.dev](https://cn2.is-a.dev).
+
+| Entrance — `AI-NATIVE SYSTEMS ARCHITECT` | Systems Universe — computational architecture diagram |
+|---|---|
+| ![Entrance](docs/screenshots/home.jpg) | ![Systems Universe](docs/screenshots/about.jpg) |
+
+| Builds Directory — verified systems & platforms | Services — client-facing offerings |
+|---|---|
+| ![Builds Directory](docs/screenshots/works.jpg) | ![Services](docs/screenshots/services.jpg) |
+
+| Identity — profile surface |
+|---|
+| ![Identity](docs/screenshots/identity.jpg) |
 
 ## Professional Identity
 
@@ -91,6 +112,19 @@ Two generations of URL coexist and both resolve. Legacy paths redirect permanent
 ---
 
 ## Release history
+
+### v1.3.0 — Systems-first positioning, AI-Native Systems Architect identity
+
+**Changed**
+
+- **Identity** — one designation everywhere: **AI-Native Systems Architect** (focus: AI · autonomous systems · full-stack · financial & compute). No CEO/founder or holding-company branding anywhere on the site.
+- **Positioning** — diagrams and copy across the whole site lead with computer systems, high-performance computing and AI: the `/about` systems-universe diagram (Decision Core · Data Pipelines · Invariant Governor · High-Performance Compute · Execution Kernel · Evaluation & Proof), the capability constellation, `/identity` disciplines, `/works` category badges, and `/services` (opens on Performance Engineering). Quantitative work stays wherever it is factual proof — project case studies, research entries, and reproducible metrics.
+- **Navigation** — minimal top bar: brand lockup, HOME, brand-red ABOUT, CONTACT pill, plus search and theme toggles.
+- **Documentation** — screenshots of the live site added below the header, and this release history.
+
+**Fixed**
+
+- Stale counters in the README and CV copy: **108 static routes** and **301/301 assertions** (previously stated 125 / 305).
 
 ### v1.2.1 — Professional identity experiences: About, CV, Résumé
 
@@ -182,12 +216,12 @@ The rendered-output suites live in `scripts/qa/` and run against any build serve
 | Suite | What it asserts | Result |
 |---|---|---|
 | `live-check.ps1` | Site-wide assertions — motion, accessibility, minimal navigation bar, enquiry form, trust pages, 404, permanent redirects, share-card head tags, landmarks | 133 / 133 |
-| `hub-check.ps1` | Hub-universe assertions — portal gate, 8 destination scenes, action links, region labelling, compiled CSS | 56 / 56 |
+| `hub-check.ps1` | Hub-universe assertions — portal gate, 8 destination scenes, action links, region labelling, compiled CSS | 52 / 52 |
 | `world-check.ps1` | Project-world assertions — systems architecture, case studies, evidence schema, quantitative lab | 88 / 88 |
 | `api-check.ps1` | End-to-end API checks — reviews + enquiries + health + rate limiters | 18 / 18 |
-| `link-check.ps1` | Crawls seed routes and resolves every internal destination | 4 / 4 (92 destinations) |
+| `link-check.ps1` | Crawls seed routes and resolves every internal destination | 4 / 4 (99 destinations) |
 | `token-check.ps1` | Static design-token contrast — every text token ≥ 4.5:1 on every surface in both themes | 6 / 6 |
-| **Total** | **Continuous automated verification** | **305 / 305** |
+| **Total** | **Continuous automated verification** | **301 / 301** |
 
 ```powershell
 npm run build; npm start          # serve the production build on :3000

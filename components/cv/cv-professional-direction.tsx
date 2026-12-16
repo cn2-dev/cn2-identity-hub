@@ -27,7 +27,7 @@ const focusAreas: FocusArea[] = [
     evidence: [
       "BusTub: 56/56 test suites, ASan/UBSan clean, CMU 15-445/645 compliant",
       "billing-data-gateway: 487,421 rec/s, zero-dependency C11 with POSIX mmap",
-      "CN2.DEV: 95+ static routes, 305/305 QA assertions, production on Vercel",
+      "CN2.DEV: 108 static routes, 301/301 QA assertions, production on Vercel",
       "qrsip: 352 deterministic tests, CI security validation",
     ],
     projects: ["bustub-engine", "billing-data-gateway", "qrsip", "cn2-identity-hub"],

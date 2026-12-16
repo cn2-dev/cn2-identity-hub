@@ -92,7 +92,7 @@ const evidenceCells: EvidenceCellData[] = [
     basis: "INDEPENDENT",
   },
   {
-    value: "305/305",
+    value: "301/301",
     label: "QA Assertions",
     context: "CN2.DEV automated verification",
     provenance: "live-check + hub-check + world-check",

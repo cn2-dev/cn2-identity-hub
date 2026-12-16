@@ -95,7 +95,7 @@ const skillCategories: SkillCategory[] = [
     description: "CI/CD, testing, and quality engineering infrastructure.",
     accent: "signal",
     skills: [
-      { name: "GitHub Actions", evidence: "CN2.DEV CI (305/305 assertions), qrsip CI security" },
+      { name: "GitHub Actions", evidence: "CN2.DEV CI (301/301 assertions), qrsip CI security" },
       { name: "pytest", evidence: "qrsip (352 tests), market-data-replay (70 tests)" },
       { name: "GoogleTest / SQLLogicTest", evidence: "bustub-engine (56 test suites)" },
       { name: "Playwright", evidence: "CN2.DEV QA suites" },

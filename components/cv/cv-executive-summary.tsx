@@ -21,7 +21,7 @@ const facts = [
   { value: "8", label: "verified systems" },
   { value: "10", label: "certificates issued" },
   { value: "7", label: "documented research investigations" },
-  { value: "305/305", label: "assertions green" },
+  { value: "301/301", label: "assertions green" },
 ];
 
 const networkNodes = [
