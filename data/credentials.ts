@@ -314,6 +314,28 @@ export const credentials: CredentialRecord[] = [
     relatedProject: "bustub-engine",
     notes: ["The certificate carries an Unstop verification QR."],
   },
+  {
+    id: "hf-agents-unit1",
+    provider: "Hugging Face (AI Agents Course)",
+    program: "Fundamentals of Agents — Certificate of Achievement (Unit 1)",
+    state: "VERIFIED",
+    date: "2026-12-17",
+    certificateImage: "/certificates/hf-agents-unit1.webp",
+    topics: ["AI agents", "agent fundamentals", "agentic workflows", "large language models"],
+    skills: ["AI agent design", "agentic systems", "prompt engineering"],
+    learned:
+      "Completed Unit 1 of the Hugging Face AI Agents Course, covering the fundamentals of agentic systems: how large language models can be orchestrated into autonomous agents that reason, plan, and act through tool use and structured workflows.",
+    assessment:
+      "Certificate of Achievement issued by Hugging Face for the AI Agents Course, Unit 1. Score: 100.0% (Passed).",
+    verificationMethod: "CERTIFICATE DOCUMENT",
+    credentialId: "naresh-cn2",
+    notes: [
+      "Certificate issued December 17, 2026.",
+      "Recipient: Bukya Naresh (naresh-cn2).",
+      "Score: 100.0% — Passed.",
+      "The certificate document is held locally and viewable via the internal viewer.",
+    ],
+  },
 ];
 
 /** Issuer-issued digital badges, displayed as issued (image + printed labels). */
