@@ -1662,7 +1662,6 @@ export const nanoCoreItem: ComprehensiveWorkItem = {
   screenshotsAndVisuals: [],
   linksList: [
     { label: "GITHUB REPOSITORY", href: "https://github.com/cn2-dev/nanocore", type: "github" },
-    { label: "COMMIT bcb1fa5", href: "https://github.com/cn2-dev/nanocore/commit/bcb1fa5", type: "github" },
   ],
   detail: {
     problem: ["Running local LLMs and 24/7 inference workers on constrained hardware causes OOM crashes, idle RAM bloat at rest, and floating-point drift in multi-tenant usage metering."],
