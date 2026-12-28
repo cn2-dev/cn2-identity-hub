@@ -34,8 +34,8 @@ export function CvHero() {
       className="cv-hero-scene"
       number="00"
       title="Bukya Naresh"
-      kicker="AI-Native Systems Architect"
-      lead="Systems engineering, financial technology, data engineering and AI — one connected technical practice."
+      kicker="AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems"
+      lead="Multi-agent orchestration, financial & AI workflow automation, systems architecture, and C11 runtime engineering — one connected technical practice."
       tone="signal"
       visual={
         <div className="cv-portrait-frame">
@@ -85,17 +85,16 @@ export function CvHero() {
               letterSpacing: "0.04em",
             }}
           >
-            Systems Engineering · Financial Technology · AI Engineering ·
-            Software Engineering · Data Engineering · Research &amp;
-            Computational Systems
+            AI-Native Systems Architect · Multi-Agent Orchestration · Production AI Systems ·
+            Financial & AI Workflow Automation · Systems Architecture · C11 Runtime Engineering
           </p>
         </Reveal>
 
         <Reveal delay={80}>
           <p className="cv-statement">
-            Independent AI-Native Systems Architect building software, financial
-            infrastructure and AI-assisted systems. The work is documented with
-            inspectable artifacts and verification links.
+            AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems
+            building software, financial infrastructure and AI-assisted systems. The work is
+            documented with inspectable artifacts and verification links.
           </p>
         </Reveal>
 

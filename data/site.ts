@@ -6,7 +6,7 @@ export const site = {
   /** System tag used in technical chrome. */
   system: "CN2",
   descriptor: "AI-NATIVE SYSTEMS ARCHITECT",
-  subtitle: "AI Â· AUTONOMOUS SYSTEMS Â· FULL-STACK Â· FINANCIAL & COMPUTE",
+  subtitle: "MULTI-AGENT ORCHESTRATION Â· PRODUCTION AI SYSTEMS Â· FINANCIAL & AI WORKFLOW AUTOMATION",
   description:
     "AI-Native Systems Architect (CN2.DEV) — deterministic C11/Python runtimes, autonomous multi-agent platforms, quantitative execution engines, low-latency systems.",
   status: "OPEN TO SELECTED WORK Â· SYSTEMS Â· COLLABORATION",
@@ -19,8 +19,8 @@ export const site = {
     contra: "https://contra.com/naresh_cn2",
     twitter: "https://x.com/mr_cn2",
     email: "mailto:bukyanaresh2003@gmail.com",
-    phone: "tel:+919490004978",
-    whatsapp: "https://wa.me/919490004978",
+    phone: "tel:+91XXXXXXXXXX",
+    whatsapp: "https://wa.me/XXXXXXXXXX",
   },
   repos: {
     apex: "https://github.com/cn2-dev/apex-quant-engine",

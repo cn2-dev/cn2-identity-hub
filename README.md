@@ -117,7 +117,7 @@ Two generations of URL coexist and both resolve. Legacy paths redirect permanent
 
 **Changed**
 
-- **Identity** â€” one designation everywhere: **AI-Native Systems Architect** (focus: AI Â· autonomous systems Â· full-stack Â· financial & compute). No CEO/founder or holding-company branding anywhere on the site.
+- **Identity** â€” one designation everywhere: **AI-Native Systems Architect** (focus: AI Â· autonomous systems Â· full-stack Â· financial & compute). No executive-title or holding-company branding anywhere on the site.
 - **Positioning** â€” diagrams and copy across the whole site lead with computer systems, high-performance computing and AI: the `/about` systems-universe diagram (Decision Core Â· Data Pipelines Â· Invariant Governor Â· High-Performance Compute Â· Execution Kernel Â· Evaluation & Proof), the capability constellation, `/identity` disciplines, `/works` category badges, and `/services` (opens on Performance Engineering). Quantitative work stays wherever it is factual proof â€” project case studies, research entries, and reproducible metrics.
 - **Navigation** â€” minimal top bar: brand lockup, HOME, brand-red ABOUT, CONTACT pill, plus search and theme toggles.
 - **Documentation** â€” screenshots of the live site added below the header, and this release history.

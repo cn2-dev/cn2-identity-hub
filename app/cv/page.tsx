@@ -18,9 +18,9 @@ import { CvDownload } from "@/components/cv/cv-download";
 import "./cv.css";
 
 export const metadata: Metadata = {
-  title: "CV â€” Bukya Naresh â€” AI-Native Systems Architect â€” CN2.DEV",
+  title: "CV â€” AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems â€” CN2.DEV",
   description:
-    "Bukya Naresh â€” AI-Native Systems Architect. Fourteen-chapter interactive CV covering systems engineering, infrastructure development, data infrastructure, research and verified evidence.",
+    "AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems. Fourteen-chapter interactive CV covering systems architecture, agent orchestration, financial & AI workflow automation, research and verified evidence.",
   alternates: { canonical: "/cv" },
 };
 

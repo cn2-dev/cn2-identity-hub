@@ -9,15 +9,15 @@ import ServiceStudio from '@/components/services/service-studio';
 
 
 export const metadata: Metadata = {
-  title: 'Services â€” Bukya Naresh / CN2.DEV',
+  title: 'Services â€” AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems — CN2.DEV',
   description:
-    'Defined-scope technical services: research prototypes, market-data tooling, infrastructure analysis, data pipelines, and AI-assisted automation.',
+    'Level 1 B2B Offer: Financial and AI Workflow Automation for Businesses â€” reconciliation & reporting automation, financial data processing, workflow automation, API integrations, and operational dashboards. Defined-scope technical services grounded in verifiable evidence.',
   alternates: { canonical: '/services' },
   openGraph: {
     images: ["/opengraph-image"],
-    title: 'Services â€” Bukya Naresh / CN2.DEV',
+    title: 'Services â€” AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems — CN2.DEV',
     description:
-      'Defined-scope technical services: research prototypes, market-data tooling, infrastructure analysis, data pipelines, and AI-assisted automation.',
+      'Level 1 B2B Offer: Financial and AI Workflow Automation for Businesses â€” reconciliation & reporting automation, financial data processing, workflow automation, API integrations, and operational dashboards.',
   },
 };
 
@@ -45,13 +45,13 @@ export default function ServicesPage() {
             </div>
           </Reveal>
           <Reveal delay={100}>
-            <KineticText className='display mt-8 text-[clamp(3rem,10vw,8rem)]'>COMPLEX PROBLEMS. PRACTICAL SOLUTIONS.</KineticText>
+            <KineticText className='display mt-8 text-[clamp(3rem,10vw,8rem)]'>FINANCIAL AND AI WORKFLOW AUTOMATION FOR BUSINESSES</KineticText>
           </Reveal>
           <Reveal delay={200}>
             <p className='mt-8 max-w-2xl text-lg leading-relaxed text-muted md:text-xl'>
-              I work across infrastructure research, data engineering, software development,
-              and AI-assisted automation. Explore the types of technical problems I can help
-              investigate, design, and solve.
+              Level 1 B2B Offer. Reconciliation &amp; reporting automation, financial data processing,
+              workflow automation, API integrations, and operational dashboards â€” delivered as
+              defined-scope technical services with reproducible artifacts and written limits.
             </p>
           </Reveal>
           <Reveal delay={280} focus>
@@ -109,6 +109,50 @@ export default function ServicesPage() {
               LEARN HOW I WORK â†’
             </Link>
           </div>
+        </div>
+      </section>
+
+      {/* ---- 4-layer architectural blueprint & production reliability standard ---- */}
+      <section aria-label='Architectural blueprint and reliability standard' className='border-t border-line'>
+        <div className='mx-auto max-w-[1440px] px-5 py-16 sm:px-8 md:py-24'>
+          <Reveal>
+            <div className='flex flex-wrap items-baseline justify-between gap-4 border-b border-line pb-6'>
+              <div>
+                <p className='label-mono text-signal'>ENGINEERING STANDARD</p>
+                <h2 className='display mt-2 text-3xl md:text-5xl text-foreground'>
+                  4-LAYER ARCHITECTURAL BLUEPRINT
+                </h2>
+                <p className='mt-4 max-w-2xl text-base leading-relaxed text-muted md:text-lg'>
+                  Every system I build follows the same four layers, from infrastructure
+                  to interface, so nothing is ad hoc and every boundary is inspectable.
+                </p>
+              </div>
+            </div>
+          </Reveal>
+          <Reveal delay={80}>
+            <div className='mt-12 grid gap-6 md:grid-cols-4'>
+              {[['Compute & Data Layer', 'OS memory ceilings, shared-memory ring buffers, SQLite WAL metering, mmap weight streaming.'], ['Deterministic Core', 'C11 runtime core, deterministic execution, int64 metering, zero-float accounting, pre-trade risk gates.'], ['AI & Agent Layer', 'Multi-agent orchestration, MCP tool standardization, LLM evals, human-in-the-loop gates, cost/latency controls.'], ['Full-Stack Interface Layer', 'HTTP /v1/chat/completions API, operational dashboards, reporting automation, client-facing portals.']].map(([name, desc], i) => (
+                <div key={name} className='border border-line bg-surface p-6 rounded-lg card-depth'>
+                  <h3 className='font-mono text-sm font-bold text-foreground mb-2'>{name}</h3>
+                  <p className='text-sm leading-relaxed text-muted'>{desc}</p>
+                </div>
+              ))}
+            </div>
+          </Reveal>
+          <Reveal delay={160}>
+            <div className='mt-12 border border-line bg-surface/50 p-6 rounded-lg'>
+              <p className='label-mono text-research'>PRODUCTION RELIABILITY STANDARD</p>
+              <h3 className='display mt-2 text-2xl md:text-3xl text-foreground mb-6'>Eight non-negotiable controls</h3>
+              <div className='grid gap-4 md:grid-cols-2 lg:grid-cols-4'>
+                {[['Unique agent identities', 'Every agent carries a verifiable identity; no anonymous automation.'], ['Least-privilege permissions', 'Agents and workers hold only the permissions they need, enforced at the OS layer.'], ['MCP tool standardization', 'Tool calls go through standardized Model Context Protocol interfaces, not ad hoc scripts.'], ['Legacy-system integration', 'Adapters bridge modern agents to existing C11/C++ and mainframe systems without rewriting them.'], ['Observability & logging', 'Every request, metering event, and state transition is logged for audit and replay.'], ['LLM evals', 'Model outputs are evaluated against deterministic fixtures before they reach production paths.'], ['Cost / latency controls', 'Token, CPU, and latency budgets are enforced per request and per tenant.'], ['Human-in-the-loop gates', 'State-changing actions require explicit human approval; nothing executes autonomously by default.']].map(([name, desc], i) => (
+                  <div key={name} className='border-b border-line/50 pb-3 last:border-b-0'>
+                    <p className='font-mono text-xs font-bold text-foreground mb-1'>{name}</p>
+                    <p className='text-xs text-muted leading-relaxed'>{desc}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </Reveal>
         </div>
       </section>
 

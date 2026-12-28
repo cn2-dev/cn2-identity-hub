@@ -5,6 +5,7 @@ import { automatedTradingOs } from "./automated-trading-os";
 import { marketDataReplay } from "./market-data-replay";
 import { qrsip } from "./qrsip";
 import { openVerse } from "./open-verse";
+import { nanoCore } from "./nanocore";
 
 export type {
   FlagshipProject,
@@ -23,6 +24,7 @@ export const flagshipProjects: FlagshipProject[] = [
   marketDataReplay,
   qrsip,
   openVerse,
+  nanoCore,
 ];
 
 export function getProject(id: string): FlagshipProject | undefined {

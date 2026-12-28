@@ -7,13 +7,14 @@ import { site } from "@/data/site";
 import { ArrowLeft } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Identity",
+  title: "Identity â€” AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems — CN2.Dev",
   description:
-    "The person behind CN2.DEV â€” Bukya Naresh. Signed portrait, identity, and professional introduction.",
+    "The person behind CN2.DEV â€” Bukya Naresh. AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems. Signed portrait, identity, and professional introduction.",
   alternates: { canonical: "/identity" },
   openGraph: {
-    title: "Identity â€” Bukya Naresh / CN2.DEV",
-    description: "The person behind CN2.DEV â€” Bukya Naresh.",
+    title: "Identity â€” AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems — CN2.Dev",
+    description:
+      "The person behind CN2.DEV â€” Bukya Naresh. AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems.",
     images: [
       {
         url: "/images/portrait-identity-2026.png",
@@ -50,7 +51,7 @@ export default function IdentityPage() {
             </Reveal>
 
             <Reveal delay={160}>
-              <p className="label-mono mt-6 text-foreground">AI-NATIVE SYSTEMS ARCHITECT</p>
+              <p className="label-mono mt-6 text-foreground">AI-NATIVE SYSTEMS ARCHITECT | MULTI-AGENT ORCHESTRATION & PRODUCTION AI SYSTEMS</p>
             </Reveal>
 
             <Reveal delay={220}>

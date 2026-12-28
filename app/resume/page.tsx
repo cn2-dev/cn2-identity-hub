@@ -7,10 +7,10 @@ import ResumePrintButton from "./resume-print-button";
 import "./resume.css";
 
 export const metadata: Metadata = {
-  title: "RÃ©sumÃ© â€” Bukya Naresh (CN2) â€” CN2.DEV",
+  title: 'RÃ©sumÃ© â€” AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems â€” CN2.DEV',
   description:
-    "Universal engineering rÃ©sumÃ© for Bukya Naresh (CN2): Systems Engineering, Financial Technology, and AI Engineering â€” backed by verified projects, test suites, and credentials.",
-  alternates: { canonical: "/resume" },
+    'Engineering rÃ©sumÃ© for Bukya Naresh: AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems â€” systems architecture, agent orchestration, financial & AI workflow automation, backed by verified projects, test suites, and credentials.',
+  alternates: { canonical: '/resume' },
 };
 
 function shortDate(iso?: string) {

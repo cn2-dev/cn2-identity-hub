@@ -73,7 +73,7 @@ function Get-Path([string]$path) {
 
 $now = [DateTimeOffset]::UtcNow.ToUnixTimeMilliseconds()
 $tpl = @{
-    name = "Suite Tester"; role = "Founder"; organization = ""; relationship = "client"
+    name = "Suite Tester"; role = "Systems Architect"; organization = ""; relationship = "client"
     work = "crypto-platform"; workKind = "project"; rating = 5
     feedback = "Automated suite feedback with enough words to pass validation."
     attribution = "full"; consent = $true; website = ""; startedMs = ($now - 5000)

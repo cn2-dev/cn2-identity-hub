@@ -3,14 +3,16 @@ import { site } from '@/data/site';
 import EntryHero from '@/components/home/entry-hero';
 
 export const metadata: Metadata = {
-  title: `${site.name} â€” ${site.identity}`,
-  description: site.description,
+  title: "AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems — CN2.Dev",
+  description:
+    "AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems — CN2.Dev. Bukya Naresh builds deterministic C11/Python runtimes, autonomous multi-agent platforms, quantitative execution engines, and low-latency systems.",
   alternates: { canonical: '/' },
   openGraph: {
     url: site.url,
     images: ["/opengraph-image"],
-    title: `${site.name} â€” ${site.identity}`,
-    description: site.description,
+    title: "AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems — CN2.Dev",
+    description:
+      "AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems — CN2.Dev. Bukya Naresh builds deterministic C11/Python runtimes, autonomous multi-agent platforms, quantitative execution engines, and low-latency systems.",
     type: 'website',
   },
 };

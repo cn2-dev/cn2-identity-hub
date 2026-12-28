@@ -30,11 +30,11 @@ const plexMono = IBM_Plex_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL("https://cn2.is-a.dev"),
   title: {
-    default: "BUKYA NARESH â€” CN2.DEV",
-    template: "%s â€” BUKYA NARESH / CN2.DEV",
+    default: "AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems — CN2.Dev",
+    template: "%s â€” AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems — CN2.Dev",
   },
   description:
-    "AI-Native Systems Architect (CN2.DEV) â€” Bukya Naresh builds deterministic C11/Python runtimes, autonomous multi-agent platforms, quantitative execution engines, and low-latency systems.",
+    "AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems — CN2.Dev. Bukya Naresh builds deterministic C11/Python runtimes, autonomous multi-agent platforms, quantitative execution engines, and low-latency systems.",
   alternates: { canonical: "/" },
   keywords: [
     "AI-Native Systems Architect",
@@ -53,18 +53,18 @@ export const metadata: Metadata = {
   openGraph: {
     url: "https://cn2.is-a.dev",
     images: ["/opengraph-image"],
-    title: "BUKYA NARESH â€” CN2.DEV",
+    title: "AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems — CN2.Dev",
     description:
-      "AI-Native Systems Architect (CN2.DEV) â€” deterministic C11/Python runtimes, autonomous multi-agent platforms, quantitative execution engines, low-latency systems.",
+      "AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems — CN2.Dev. deterministic C11/Python runtimes, autonomous multi-agent platforms, quantitative execution engines, low-latency systems.",
     type: "website",
-    siteName: "BUKYA NARESH â€” CN2.DEV",
+    siteName: "AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems — CN2.Dev",
     locale: "en_IN",
   },
   twitter: {
     card: "summary_large_image",
-    title: "BUKYA NARESH â€” CN2.DEV",
+    title: "AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems — CN2.Dev",
     description:
-      "AI-Native Systems Architect (CN2.DEV) â€” deterministic C11/Python runtimes, autonomous multi-agent platforms, quantitative execution engines, low-latency systems.",
+      "AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems — CN2.Dev. deterministic C11/Python runtimes, autonomous multi-agent platforms, quantitative execution engines, low-latency systems.",
   },
   robots: { index: true, follow: true },
 };
@@ -89,13 +89,13 @@ const jsonLd = {
             "@id": `${site.url}/#person`,
             name: "Bukya Naresh",
             url: site.url,
-            jobTitle: "AI-Native Systems Architect",
+            jobTitle: "AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems — CN2.Dev",
             sameAs: [site.links.github, site.links.linkedin],
         },
         {
             "@type": "WebSite",
             "@id": `${site.url}/#website`,
-            name: "BUKYA NARESH â€” CN2.DEV",
+            name: "AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems — CN2.Dev",
             url: site.url,
             publisher: { "@id": `${site.url}/#person` },
         },

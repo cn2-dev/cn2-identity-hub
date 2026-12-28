@@ -230,7 +230,7 @@ export default function ReviewForm({ workOptions }: { workOptions: WorkOption[] 
                         onChange={(e) => set("role", e.target.value)}
                         maxLength={80}
                         autoComplete="organization-title"
-                        placeholder="e.g. Founder, Quant Developer, Hiring Manager"
+                        placeholder="e.g. Systems Architect, Quant Developer, Hiring Manager"
                         required
                     />
                 </Field>

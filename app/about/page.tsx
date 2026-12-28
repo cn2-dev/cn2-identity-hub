@@ -12,9 +12,9 @@ import { aiStages, systemsStages } from "@/data/about";
 import { site } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "About â€” CN2.DEV",
+  title: "About â€” AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems — CN2.Dev",
   description:
-    "Bukya Naresh â€” AI-Native Systems Architect. Professional identity: systems engineering, financial technology, AI engineering. Who I am, how I think, how I work, how I use AI, my capabilities, vision, and principles.",
+    "Bukya Naresh â€” AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems. Professional identity: systems engineering, financial technology, AI engineering. Who I am, how I think, how I work, how I use AI, my capabilities, vision, and principles.",
   alternates: { canonical: "/about" },
   openGraph: {
     title: "About â€” Bukya Naresh / CN2.DEV",
@@ -145,16 +145,16 @@ export default function AboutPage() {
                 <h1 className="display mt-6 text-[clamp(2.4rem,6vw,5.5rem)] leading-[1.04] text-white md:text-5xl lg:text-6xl">
                   <span className="block">I THINK IN</span>
                   <span className="block">SYSTEMS.</span>
-                  <span className="block">I BUILD WHAT&apos;S</span>
-                  <span className="block">POSSIBLE.</span>
+                  <span className="block">I BUILD MULTI-AGENT</span>
+                  <span className="block">PRODUCTION AI.</span>
                 </h1>
               </Reveal>
               <Reveal delay={140}>
                 <p className="mt-8 max-w-[26rem] text-sm leading-relaxed text-white/75">
-                  I am Bukya Naresh â€” an AI-Native Systems Architect who engineers
-                  AI-native systems spanning autonomous agents, full-stack platforms,
-                  financial infrastructure, quantitative engines, and high-performance
-                  compute.
+                  I am Bukya Naresh â€” an AI-Native Systems Architect | Multi-Agent Orchestration &
+                  Production AI Systems. I engineer AI-native systems spanning autonomous agents,
+                  multi-agent orchestration, full-stack platforms, financial infrastructure,
+                  quantitative engines, and high-performance compute.
                 </p>
                 <p className="mt-4 max-w-[26rem] text-sm leading-relaxed text-white/60">
                   My work sits at the convergence of AI & intelligent systems,
@@ -200,7 +200,7 @@ export default function AboutPage() {
           <div className="mx-auto max-w-[1440px] px-5 py-20 sm:px-8 md:py-28">
             <ChapterHead
               eyebrow="WHO I AM"
-              lines={["AI & INTELLIGENT SYSTEMS Â· SOFTWARE & DIGITAL PRODUCTS Â· COMPUTATIONAL & FINANCIAL SYSTEMS Â· ENTERPRISE & INDUSTRIAL SYSTEMS"]}
+              lines={["AI-NATIVE SYSTEMS ARCHITECT Â· MULTI-AGENT ORCHESTRATION Â· PRODUCTION AI SYSTEMS Â· COMPUTATIONAL & FINANCIAL SYSTEMS Â· ENTERPRISE & INDUSTRIAL SYSTEMS"]}
               support="My disciplines connect through systems thinking. Systems intelligence, structural reasoning, software, data, and intelligent automation â€” I build the bridges between them so complex ideas become useful, measurable, and increasingly automated systems."
             />
             <div className="mt-16 grid gap-3 md:grid-cols-2 lg:grid-cols-4">

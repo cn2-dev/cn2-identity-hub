@@ -125,7 +125,7 @@ const CHANNELS: Channel[] = [
     id: "phone",
     index: "02",
     label: "PHONE",
-    handle: "+91 94900 04978",
+    handle: "+91 XXX XXX XXXX",
     href: site.links.phone,
     external: false,
     description:

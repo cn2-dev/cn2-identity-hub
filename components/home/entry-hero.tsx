@@ -84,20 +84,20 @@ export default function EntryHero() {
             <div className="h-[1px] w-24 sm:w-36 bg-gradient-to-r from-foreground/35 to-transparent" />
           </div>
 
-          {/* Core Title: AI-NATIVE SYSTEMS ARCHITECT */}
+          {/* Core Title: AI-NATIVE SYSTEMS ARCHITECT | MULTI-AGENT ORCHESTRATION & PRODUCTION AI SYSTEMS */}
           <h2 className="text-foreground font-sans font-extrabold text-xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl tracking-[0.12em] uppercase select-none drop-shadow-[0_2px_12px_rgba(0,0,0,0.4)]">
             AI-NATIVE SYSTEMS ARCHITECT
           </h2>
 
-          {/* Subtitle / Focus Areas */}
+          {/* Subtitle / Focus Areas — Multi-Agent Orchestration & Production AI Systems */}
           <p className="mt-3 sm:mt-4 text-xs sm:text-sm md:text-base font-mono tracking-widest uppercase text-muted flex flex-wrap items-center gap-2 select-none">
-            <span>AI</span>
+            <span>MULTI-AGENT ORCHESTRATION</span>
             <span className="text-[#ff2a1f] font-bold">Â·</span>
-            <span>AUTONOMOUS SYSTEMS</span>
+            <span>PRODUCTION AI SYSTEMS</span>
             <span className="text-[#ff2a1f] font-bold">Â·</span>
-            <span>FULL-STACK</span>
+            <span>FINANCIAL &amp; AI WORKFLOW AUTOMATION</span>
             <span className="text-[#ff2a1f] font-bold">Â·</span>
-            <span>FINANCIAL &amp; COMPUTE</span>
+            <span>CN2.DEV</span>
           </p>
         </div>
 

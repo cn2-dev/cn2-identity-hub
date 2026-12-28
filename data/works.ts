@@ -1587,22 +1587,22 @@ export const openVerseItem: ComprehensiveWorkItem = {
 export const nanoCoreItem: ComprehensiveWorkItem = {
   id: "nanocore",
   index: "01",
-  title: "NANOCORE",
+  title: "NanoCore — Cross-Platform C11 + Python Scale-to-Zero AI & Systems Runtime",
   shortTitle: "NANOCORE",
   categoryLabel: "Systems Infrastructure / AI Runtime",
   tags: ["C11", "PYTHON", "SYSTEMS INFRASTRUCTURE", "AI RUNTIME", "SCALE-TO-ZERO"],
-  status: "VERIFIED",
-  statusNote: "Native Windows build verified via deterministic C11 unit tests and pytest integration suites (3/3).",
+  status: "v0.1.0 Verified Control-Plane MVP",
+  statusNote: "Dual-OS GitHub Actions CI green on ubuntu-latest and windows-latest. MIT License · Public Open-Source · $0.00 upfront infrastructure cost.",
   thesis:
     "Constrained-hardware AI execution should be deterministic, memory-safe, and zero-idle — not a source of OOM crashes and idle RAM bloat.",
   summary:
     "Deterministic C11 + Python resource-virtualization runtime and scale-to-zero LLM supervisor. A zero-dependency C11 core library (libnanocore.dll / libnanocore.so) paired with a pure ctypes Python SDK that enforces hard OS memory ceilings, hibernates idle workers to zero RAM, and meters exact int64 CPU, RSS, and token usage.",
   metrics: [
     { value: "0 MB", label: "WORKER RAM AT IDLE", context: "ScaleToZeroWorker holds 0 active processes at rest" },
-    { value: "3/3", label: "INTEGRATION SUITES PASSED", context: "pytest Python SDK integration tests" },
+    { value: "7/7", label: "PYTEST INTEGRATION SUITE", context: "7 passed, 0 failed — Python SDK integration tests" },
     { value: "6 GB", label: "RAM HARDWARE FLOOR", context: "OOM prevention via mmap streaming + q4_0 KV quantization" },
   ],
-  technologies: ["C11", "Python (ctypes)", "Win32 Job Objects / POSIX RLIMIT_AS", "Shared Memory Ring Buffer", "mmap", "HTTP /v1/chat/completions"],
+  technologies: ["C11", "Python (ctypes)", "Win32 Job Objects", "Linux cgroup v2", "Shared Memory Ring Buffer", "mmap", "HTTP /v1/chat/completions"],
   github: "https://github.com/cn2-dev/nanocore",
   githubVerified: true,
   tier: 1,
@@ -1642,21 +1642,22 @@ export const nanoCoreItem: ComprehensiveWorkItem = {
   ],
   developmentJourney: [
     {
-      phase: "v1.0",
-      title: "NanoCore Core & Supervisor",
-      detail: "Commit bcb1fa5 — libnanocore.dll (Windows) verified; POSIX libnanocore.so source implemented; ctypes Python SDK passing 3/3 integration tests.",
+      phase: "v0.1.0",
+      title: "Control-Plane MVP",
+      detail: "Dual-OS GitHub Actions CI green on ubuntu-latest and windows-latest. Native Windows build (libnanocore.dll) verified via deterministic C11 unit tests; POSIX libnanocore.so source implemented; ctypes Python SDK passing pytest integration suite (7 passed, 0 failed).",
     },
   ],
   caseStudiesList: [
     {
       title: "NanoCore — Deterministic C11 + Python Resource-Virtualization Runtime",
       summary: "Zero-dependency C11 core + ctypes Python SDK enforcing hard OS memory ceilings, scale-to-zero idle workers, and exact int64 metering for constrained-hardware AI execution.",
-      outcome: "Native Windows build and Python SDK verified via deterministic C11 unit tests (test_core.exe) and pytest integration suites (3/3 passing).",
+      outcome: "Dual-OS CI green (ubuntu-latest, windows-latest). Native Windows build verified via deterministic C11 unit tests (test_core.exe) and pytest integration suites (7 passed, 0 failed).",
     },
   ],
   evidenceAndResults: [
-    "Deterministic C11 unit tests (test_core.exe) and Python SDK integration suites (pytest 3/3) pass on Windows (libnanocore.dll).",
-    "POSIX/Linux libnanocore.so source implemented with shm_open/mmap/RLIMIT_AS; queued for CI binary verification.",
+    "Dual-OS GitHub Actions CI green on ubuntu-latest and windows-latest.",
+    "Deterministic C11 unit tests (test_core.exe) and Python SDK integration suites pass on Windows (libnanocore.dll) — pytest: 7 passed, 0 failed.",
+    "POSIX/Linux libnanocore.so source implemented with shm_open/mmap/Linux cgroup v2; queued for CI binary verification.",
     "ScaleToZeroWorker holds 0 active worker processes at idle; meters exact int64 CPU µs, peak RSS bytes, and tokens.",
   ],
   screenshotsAndVisuals: [],
@@ -1688,11 +1689,11 @@ export const nanoCoreItem: ComprehensiveWorkItem = {
         detail: ["0 active workers at idle", "int64 CPU µs / RSS / token metering", "Idle hibernation"],
       },
     ],
-    results: ["Native Windows build verified via deterministic C11 unit tests and pytest integration suites (3/3). Scale-to-zero holds 0 active workers at idle; exact int64 metering with zero float drift."],
-    limitations: ["Native Linux .so compilation pending CI/WSL2 verification before binary release."],
-    testing: ["Deterministic C11 unit tests (test_core.exe); Python ctypes SDK integration tests (pytest 3/3 passing)."],
+    results: ["Dual-OS CI green (ubuntu-latest, windows-latest). Deterministic C11 unit tests and pytest integration suites (7 passed, 0 failed) verified. Scale-to-zero holds 0 active workers at idle; exact int64 metering with zero float drift."],
+    limitations: ["Native Linux .so compilation pending CI/WSL2 verification before binary release. Currently a v0.1.0 developer control-plane MVP — requires compiling/supplying an engine binary and .gguf weights; no PyPI package or one-click consumer installer yet. No external paying clients yet; SSD --mmap streaming for models exceeding RAM trades lower tokens/sec for memory safety."],
+    testing: ["Deterministic C11 unit tests (test_core.exe); Python ctypes SDK integration tests (pytest: 7 passed, 0 failed)."],
     artifacts: ["libnanocore.dll (Windows); libnanocore.so source (POSIX); ctypes Python SDK."],
-    currentState: ["Native Windows build verified; POSIX source implemented and queued for CI binary verification."],
+    currentState: ["v0.1.0 Verified Control-Plane MVP. Native Windows build verified; POSIX source implemented and queued for CI binary verification."],
   },
 };
 

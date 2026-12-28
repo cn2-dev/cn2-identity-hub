@@ -41,12 +41,12 @@ export const UNIVERSAL_RESUME = {
   identity: {
     name: "Bukya Naresh",
     brand: "CN2 â€” AI-Native Systems Architect",
-    direction: "Systems Engineering Â· Financial Technology Â· AI Engineering",
+    direction: "AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems",
     location: "India",
   },
 
   about: [
-    "I am an independent engineer building across systems engineering, financial technology, and applied AI. My work focuses on turning complex problem domains into deterministic, testable softwareâ€”spanning data infrastructure, backend APIs, infrastructure simulation engines, and LLM agent tooling.",
+    "I am an AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems engineer. My work focuses on turning complex problem domains into deterministic, testable softwareâ€”spanning multi-agent orchestration, full-stack platforms, financial & AI workflow automation, data infrastructure, and C11 systems runtime engineering.",
     "I treat engineering as an evidence discipline: understand the failure modes first, design clear architectural boundaries, and verify behavior with automated test suites and explicit limitations. Across daily development, I use AI-assisted coding, debugging, and code review to accelerate iteration while keeping human judgment, reproducibility, and verification gates in control.",
   ],
 
@@ -77,14 +77,15 @@ export const UNIVERSAL_RESUME = {
       ],
     },
     {
-      category: "infrastructure & Financial Systems",
-      summary: "Deterministic simulation, market-data integrity, and risk governance",
+      category: "Infrastructure & Financial Systems",
+      summary: "Deterministic simulation, market-data integrity, risk governance, and financial & AI workflow automation",
       items: [
         { name: "Deterministic Backtesting", level: "Demonstrated" },
         { name: "Point-in-Time Market Data", level: "Demonstrated" },
         { name: "Exact Decimal Arithmetic", level: "Demonstrated" },
-        { name: "infrastructure Research", level: "Demonstrated" },
+        { name: "Infrastructure Research", level: "Demonstrated" },
         { name: "Pre-Trade Risk Controls", level: "Active" },
+        { name: "Financial & AI Workflow Automation", level: "Demonstrated" },
       ],
     },
     {
@@ -101,13 +102,14 @@ export const UNIVERSAL_RESUME = {
     },
     {
       category: "LLM & Agent Engineering",
-      summary: "Tool protocols, agent orchestration, observability, and execution boundaries",
+      summary: "Multi-agent orchestration, tool protocols, observability, and execution boundaries",
       items: [
+        { name: "Multi-Agent Orchestration", level: "Demonstrated" },
         { name: "Model Context Protocol (MCP)", level: "Demonstrated" },
         { name: "JSON-RPC 2.0", level: "Demonstrated" },
-        { name: "Multi-Agent Orchestration", level: "Demonstrated" },
         { name: "Context & Prompt Engineering", level: "Demonstrated" },
         { name: "Gradio & Agent Sandboxing", level: "Demonstrated" },
+        { name: "Human-in-the-Loop Gates", level: "Demonstrated" },
       ],
     },
     {
@@ -279,6 +281,37 @@ export const UNIVERSAL_RESUME = {
       links: [
         { label: "OVERVIEW", href: "/work/open-verse" },
         { label: "LIVE SITE", href: "https://open-verse.go-live.me/", external: true },
+      ],
+    },
+    {
+      id: "nanocore",
+      name: "NanoCore â€” Cross-Platform C11 + Python Scale-to-Zero AI & Systems Runtime",
+      status: "v0.1.0 VERIFIED CONTROL-PLANE MVP",
+      statusTone: "verified",
+      description:
+        "Zero-dependency C11 core library (libnanocore.dll / libnanocore.so) with a pure ctypes Python SDK that enforces hard OS memory ceilings, hibernates idle workers to zero RAM, and meters exact int64 CPU, RSS, and token usage for constrained-hardware AI execution.",
+      technologies: ["C11", "Python (ctypes)", "Win32 Job Objects", "Linux cgroup v2", "Shared Memory Ring Buffer", "mmap", "HTTP /v1/chat/completions"],
+      contribution:
+        "Sole architect; designed the C11 core, auto-profiler, scale-to-zero supervisor, and int64 metering; verified via deterministic unit tests and pytest integration suite (7 passed, 0 failed).",
+      evidence: "Dual-OS GitHub Actions CI green (ubuntu-latest, windows-latest). MIT License. Public open-source. $0.00 upfront infrastructure cost.",
+      links: [
+        { label: "CASE STUDY", href: "/works/nanocore" },
+        { label: "GITHUB", href: "https://github.com/cn2-dev/nanocore", external: true },
+      ],
+    },
+    {
+      id: "strata-engine",
+      name: "STRATA-ENGINE (Research / Simulation)",
+      status: "RESEARCH / SIMULATION â€” NO LIVE CAPITAL",
+      statusTone: "private",
+      description:
+        "Institutional-grade algorithmic strategy engine and real-time risk platform with deterministic execution routing, pre-trade margin governors, and high-frequency order book tracking. Positioned strictly as research/simulation.",
+      technologies: ["Rust", "C++20", "Python 3.12", "WebSocket", "ZeroMQ", "Docker"],
+      contribution:
+        "Sole architect; designed the four-layer pipeline (market intake, book state, invariant gate, router bus) and pre-trade invariant gate.",
+      evidence: "Architecture documented on CN2.DEV. $0.00 live capital lock â€” zero live-trading claims. No published benchmark.",
+      links: [
+        { label: "CASE STUDY", href: "/work/strata-engine" },
       ],
     },
   ] as UniversalProject[],
