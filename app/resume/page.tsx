@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Link from "next/link";
 import { site } from "@/data/site";
 import { credentials } from "@/data/credentials";
@@ -7,9 +7,9 @@ import ResumePrintButton from "./resume-print-button";
 import "./resume.css";
 
 export const metadata: Metadata = {
-  title: 'RÃ©sumÃ© â€” AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems â€” CN2.DEV',
+  title: 'Résumé — AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems — CN2.DEV',
   description:
-    'Engineering rÃ©sumÃ© for Bukya Naresh: AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems â€” systems architecture, agent orchestration, financial & AI workflow automation, backed by verified projects, test suites, and credentials.',
+    'Engineering résumé for Bukya Naresh: AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems — systems architecture, agent orchestration, financial & AI workflow automation, backed by verified projects, test suites, and credentials.',
   alternates: { canonical: '/resume' },
 };
 
@@ -45,16 +45,16 @@ export default function ResumePage() {
   return (
     <div className="resume-shell">
       <div className="resume-container">
-        <div className="resume-toolbar" aria-label="RÃ©sumÃ© actions">
+        <div className="resume-toolbar" aria-label="Résumé actions">
           <div className="resume-toolbar-links">
-            <Link href="/cv">FULL ENGINEERING CV â†’</Link>
-            <Link href="/works">PROJECTS &amp; PROOF â†’</Link>
-            <Link href="/credentials">CREDENTIALS â†’</Link>
+            <Link href="/cv">FULL ENGINEERING CV →</Link>
+            <Link href="/works">PROJECTS &amp; PROOF →</Link>
+            <Link href="/credentials">CREDENTIALS →</Link>
           </div>
           <ResumePrintButton />
         </div>
 
-        <article className="resume-doc" aria-label="Universal Engineering RÃ©sumÃ© â€” Bukya Naresh">
+        <article className="resume-doc" aria-label="Universal Engineering Résumé — Bukya Naresh">
           <header className="resume-doc-top">
             <div>
               <p className="resume-eyebrow">{identity.brand}</p>
@@ -70,7 +70,7 @@ export default function ResumePage() {
               </div>
               <div>
                 <a href={site.links.linkedin} target="_blank" rel="noopener noreferrer">
-                  linkedin.com/in/bukya-cn2-dev
+                  linkedin.com/in/bukya-naresh-cn2
                 </a>
               </div>
               <div>
@@ -99,7 +99,7 @@ export default function ResumePage() {
             <div className="resume-section-head">
               <h2 id="resume-skills">Technical Skills</h2>
               <span className="resume-legend">
-                Evidence levels: Demonstrated (completed builds) Â· Active Â· Familiarity
+                Evidence levels: Demonstrated (completed builds) · Active · Familiarity
               </span>
             </div>
             <div className="resume-skills-grid">
@@ -155,11 +155,11 @@ export default function ResumePage() {
                             target="_blank"
                             rel="noopener noreferrer"
                           >
-                            {link.label} â†—
+                            {link.label} →
                           </a>
                         ) : (
                           <Link key={link.label} href={link.href}>
-                            {link.label} â†’
+                            {link.label} →
                           </Link>
                         )
                       )}
@@ -182,7 +182,7 @@ export default function ResumePage() {
                   <p>{item.detail}</p>
                   {item.href ? (
                     <Link className="resume-inline-link" href={item.href}>
-                      Inspect evidence â†’
+                      Inspect evidence →
                     </Link>
                   ) : null}
                 </div>
@@ -194,7 +194,7 @@ export default function ResumePage() {
             <h2 id="resume-education">Education &amp; Credentials</h2>
             <div className="resume-edu-block">
               <div className="resume-edu-title">
-                <strong>{education.formal.degree}</strong> â€” {education.formal.institution}
+                <strong>{education.formal.degree}</strong> — {education.formal.institution}
               </div>
               <p className="resume-edu-status">{education.formal.status}</p>
               <p className="resume-note">{education.formal.note}</p>
@@ -212,11 +212,11 @@ export default function ResumePage() {
                         rel="noopener noreferrer"
                         className="resume-cred-state"
                       >
-                        MEMO â†—
+                        MEMO →
                       </a>
                     </div>
                     <div className="resume-cred-sub">
-                      {item.board} Â· {item.detail}
+                      {item.board} · {item.detail}
                     </div>
                   </div>
                 ))}
@@ -233,7 +233,7 @@ export default function ResumePage() {
                   <div className="resume-cred-sub">
                     {[cert.provider, shortDate(cert.date), cert.credentialId ? `ID: ${cert.credentialId}` : ""]
                       .filter(Boolean)
-                      .join(" Â· ")}
+                      .join(" · ")}
                   </div>
                 </div>
               ))}
@@ -241,7 +241,7 @@ export default function ResumePage() {
           </section>
 
           <footer className="resume-doc-foot">
-            <span>CN2.DEV Â· UNIVERSAL ENGINEERING RÃ‰SUMÃ‰</span>
+            <span>CN2.DEV · UNIVERSAL ENGINEERING RÃ‰SUMÃ‰</span>
             <span>https://cn2.is-a.dev/resume</span>
           </footer>
         </article>

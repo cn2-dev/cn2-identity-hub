@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Link from "next/link";
 import KineticText from "@/components/ui/kinetic-text";
 import Reveal from "@/components/ui/reveal";
@@ -8,12 +8,12 @@ import { site } from "@/data/site";
 export const metadata: Metadata = {
     title: "Terms",
     description:
-        "Terms of use for CN2.DEV â€” what this site is, how its content and services should be read, and where the boundaries are.",
+        "Terms of use for CN2.DEV — what this site is, how its content and services should be read, and where the boundaries are.",
     alternates: { canonical: "/terms" },
     openGraph: {
         images: ["/opengraph-image"],
-        title: "Terms â€” Bukya Naresh / CN2.DEV",
-        description: "Terms of use for CN2.DEV â€” what this site is and where the boundaries are.",
+        title: "Terms — Bukya Naresh / CN2.DEV",
+        description: "Terms of use for CN2.DEV — what this site is and where the boundaries are.",
     },
 };
 
@@ -26,12 +26,12 @@ const TERMS = [
     {
         n: "02",
         t: "HOW TO READ THE WORK",
-        d: "Results, figures and demonstrations are labelled for what they are â€” backtest, simulation, self-benchmark, test output, or illustration. Nothing on this site is financial advice, an investment recommendation, or a claim of live trading performance, unless a page explicitly states otherwise with evidence.",
+        d: "Results, figures and demonstrations are labelled for what they are — backtest, simulation, self-benchmark, test output, or illustration. Nothing on this site is financial advice, an investment recommendation, or a claim of live trading performance, unless a page explicitly states otherwise with evidence.",
     },
     {
         n: "03",
         t: "SERVICES ARE CONVERSATIONS FIRST",
-        d: "Service pages describe how work is typically done and what it typically produces. They are not binding offers. Any engagement â€” scope, deliverables, timeline, price â€” is agreed in writing before it begins.",
+        d: "Service pages describe how work is typically done and what it typically produces. They are not binding offers. Any engagement — scope, deliverables, timeline, price — is agreed in writing before it begins.",
     },
     {
         n: "04",
@@ -46,7 +46,7 @@ const TERMS = [
     {
         n: "06",
         t: "QUESTIONS",
-        d: "Anything unclear â€” about these terms, the work, or a claim on a page â€” is welcome at the contact page. Honest scrutiny is the point of how this site is built.",
+        d: "Anything unclear — about these terms, the work, or a claim on a page — is welcome at the contact page. Honest scrutiny is the point of how this site is built.",
     },
 ];
 
@@ -59,7 +59,7 @@ export default function TermsPage() {
                 <div className="relative mx-auto max-w-[1440px] px-5 pb-16 pt-32 sm:px-8 md:pb-24 md:pt-44">
                     <Reveal>
                         <p className="label-mono text-muted">
-                            LEGAL â€” TERMS
+                            LEGAL — TERMS
                         </p>
                     </Reveal>
                     <Reveal delay={100}>
@@ -69,7 +69,7 @@ export default function TermsPage() {
                     </Reveal>
                     <Reveal delay={180}>
                         <p className="mt-8 max-w-2xl text-lg leading-relaxed text-muted">
-                            Written to be read, not to be survived. Six points, no theatre â€”
+                            Written to be read, not to be survived. Six points, no theatre —
                             what this site is, how its content should be read, and where the
                             boundaries sit.
                         </p>
@@ -96,13 +96,13 @@ export default function TermsPage() {
                                 href="/privacy"
                                 className="label-mono border border-line-strong px-6 py-3 text-foreground transition-colors hover:border-signal hover:text-signal"
                             >
-                                PRIVACY â†’
+                                PRIVACY →
                             </Link>
                             <Link
                                 href="/contact"
                                 className="label-mono border border-line px-6 py-3 text-muted transition-colors hover:border-line-strong hover:text-foreground"
                             >
-                                CONTACT â†’
+                                CONTACT →
                             </Link>
                             <a
                                 href={site.links.email}

@@ -1,12 +1,12 @@
-"use client";
+﻿"use client";
 
 import SceneCanvas, { breathe, pulseAt, rgba, type SceneDraw } from "./scene";
 
 /**
- * ServicesVisual â€” system integration and delivery pathways.
+ * ServicesVisual — system integration and delivery pathways.
  *
- * A five-stage pipeline runs problem â†’ design â†’ implementation â†’ validation
- * â†’ delivery, ending in the deliverable. Light travels the stages in
+ * A five-stage pipeline runs problem → design → implementation → validation
+ * → delivery, ending in the deliverable. Light travels the stages in
  * sequence; hovering a stage lights it. The room behind carries two faint
  * routing lanes with slow pulses and a soft scanning light.
  */
@@ -93,7 +93,7 @@ export default function ServicesVisual() {
               {/* stage plate */}
               <rect className="hv-frame" x={x - 27} y={CHAIN_Y - 22} width="54" height="44" rx="3" fill="var(--surface)" stroke="var(--line-strong)" strokeWidth="1.4" />
               <rect className="hv-accent" x={x - 27} y={CHAIN_Y - 22} width="54" height="2.5" fill="var(--research)" opacity="0.85" style={{ animation: `cn2-breathe 3.4s ease-in-out ${(i * 0.5).toFixed(1)}s infinite` }} />
-              {/* stage glyph â€” a small evolving mark per step */}
+              {/* stage glyph — a small evolving mark per step */}
               {i === 0 && <circle cx={x} cy={CHAIN_Y + 4} r="5" fill="none" stroke="var(--research)" strokeWidth="1.4" />}
               {i === 1 && <path d={`M${x - 6},${CHAIN_Y + 8} L${x},${CHAIN_Y - 4} L${x + 6},${CHAIN_Y + 8} Z`} fill="none" stroke="var(--research)" strokeWidth="1.4" />}
               {i === 2 && <rect x={x - 5} y={CHAIN_Y - 1} width="10" height="10" fill="none" stroke="var(--research)" strokeWidth="1.4" />}
@@ -101,14 +101,14 @@ export default function ServicesVisual() {
               {i === 4 && <polygon points={`${x},${CHAIN_Y - 3} ${x + 7},${CHAIN_Y + 4} ${x},${CHAIN_Y + 11} ${x - 7},${CHAIN_Y + 4}`} fill="var(--signal)" opacity="0.9" />}
               {/* connector bead */}
               <circle cx={x} cy={CHAIN_Y} r="2" fill="var(--research)" opacity="0.9" />
-              {/* stage name â€” always on, promoted on hover */}
+              {/* stage name — always on, promoted on hover */}
               <text className="label-mono hv-tag" x={x} y={CHAIN_Y + 44} textAnchor="middle" fill="var(--muted)" fontSize="9">
                 {stage}
               </text>
             </g>
           );
         })}
-        {/* the deliverable â€” where every engagement lands */}
+        {/* the deliverable — where every engagement lands */}
         <g>
           <polygon points="516,182 540,205 516,228 492,205" fill="var(--background)" stroke="var(--signal)" strokeWidth="1.8" />
           <polygon points="516,193 529,205 516,217 503,205" fill="var(--signal)" opacity="0.16" />

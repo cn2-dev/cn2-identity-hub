@@ -572,23 +572,32 @@ html.dark .resume-doc {
 
   .resume-toolbar,
   header[role="banner"],
-  nav {
+  nav,
+  a[print-hidden],
+  .print-hidden {
     display: none !important;
   }
 
   .resume-doc {
     border: 0 !important;
     box-shadow: none !important;
-    padding: 0 !important;
+    padding: 10px 14px !important;
     background: #fff !important;
     color: #111 !important;
-    font-size: 10.5px !important;
-    line-height: 1.4 !important;
+    font-size: 10px !important;
+    line-height: 1.35 !important;
   }
 
   .resume-doc-name {
-    font-size: 22px !important;
+    font-size: 20px !important;
     color: #111 !important;
+    margin-bottom: 4px !important;
+  }
+
+  .resume-doc-top {
+    padding-bottom: 10px !important;
+    margin-bottom: 10px !important;
+    border-bottom: 1px solid #bbb !important;
   }
 
   .resume-eyebrow,
@@ -612,6 +621,15 @@ html.dark .resume-doc {
     color: #333 !important;
   }
 
+  .resume-section {
+    margin-top: 16px !important;
+  }
+
+  .resume-section-head {
+    margin-bottom: 8px !important;
+    padding-bottom: 4px !important;
+  }
+
   .resume-skill-card,
   .resume-project-card,
   .resume-practice-card,
@@ -622,6 +640,16 @@ html.dark .resume-doc {
     background: #fff !important;
     border-color: #d1d5db !important;
     color: #111 !important;
+    break-inside: avoid !important;
+    padding: 8px 10px !important;
+    margin-bottom: 8px !important;
+  }
+
+  .resume-skill-grid,
+  .resume-practice-grid,
+  .resume-cred-grid {
+    grid-template-columns: 1fr !important;
+    gap: 8px !important;
   }
 
   .resume-project-links,
@@ -632,5 +660,33 @@ html.dark .resume-doc {
   .resume-doc a {
     color: #111 !important;
     text-decoration: none !important;
+  }
+
+  .resume-doc-foot {
+    margin-top: 16px !important;
+    font-size: 9px !important;
+  }
+
+  .resume-about p {
+    font-size: 10.5px !important;
+    max-width: none !important;
+  }
+
+  .resume-project-desc,
+  .resume-project-meta,
+  .resume-practice-card p,
+  .resume-cred-sub {
+    font-size: 10px !important;
+  }
+
+  /* Prevent awkward page breaks */
+  .resume-doc > section {
+    break-inside: avoid !important;
+  }
+
+  .resume-doc h2 {
+    break-after: avoid !important;
+    margin-top: 12px !important;
+    margin-bottom: 4px !important;
   }
 }

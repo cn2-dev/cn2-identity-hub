@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import Reveal from "@/components/ui/reveal";
@@ -7,14 +7,14 @@ import { site } from "@/data/site";
 import { ArrowLeft } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Identity â€” AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems — CN2.Dev",
+  title: "Identity — AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems — CN2.Dev",
   description:
-    "The person behind CN2.DEV â€” Bukya Naresh. AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems. Signed portrait, identity, and professional introduction.",
+    "The person behind CN2.DEV — Bukya Naresh. AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems. Signed portrait, identity, and professional introduction.",
   alternates: { canonical: "/identity" },
   openGraph: {
-    title: "Identity â€” AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems — CN2.Dev",
+    title: "Identity — AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems — CN2.Dev",
     description:
-      "The person behind CN2.DEV â€” Bukya Naresh. AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems.",
+      "The person behind CN2.DEV — Bukya Naresh. AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems.",
     images: [
       {
         url: "/images/portrait-identity-2026.png",
@@ -40,7 +40,7 @@ export default function IdentityPage() {
         </Reveal>
 
         <div className="mt-10 grid gap-12 lg:grid-cols-[1fr_auto] lg:items-center lg:gap-20">
-          {/* LEFT â€” the name leads */}
+          {/* LEFT — the name leads */}
           <div className="order-2 lg:order-1">
             <Reveal delay={80}>
               <h1 className="display text-[clamp(2.6rem,7vw,5.5rem)] leading-[0.95]">
@@ -56,18 +56,18 @@ export default function IdentityPage() {
 
             <Reveal delay={220}>
               <p className="label-mono mt-4 text-muted">
-                AI <span className="text-signal">Â·</span> SYSTEMS
-                <span className="text-signal"> Â·</span> HIGH-PERFORMANCE COMPUTE
-                <span className="text-signal"> Â·</span> FULL-STACK
+                AI <span className="text-signal">·</span> SYSTEMS
+                <span className="text-signal"> ·</span> HIGH-PERFORMANCE COMPUTE
+                <span className="text-signal"> ·</span> FULL-STACK
               </p>
             </Reveal>
           </div>
 
-          {/* RIGHT â€” the signed portrait, shown whole: signature never crops */}
+          {/* RIGHT — the signed portrait, shown whole: signature never crops */}
           <Reveal delay={200} className="order-1 lg:order-2">
             <figure className="relative mx-auto w-full max-w-[440px] lg:mx-0">
               <div className="relative">
-                {/* offset accent frame â€” echo of the crimson in the hoodie */}
+                {/* offset accent frame — echo of the crimson in the hoodie */}
                 <div
                   className="absolute -left-2.5 -top-2.5 h-full w-full border border-signal/50"
                   aria-hidden="true"
@@ -75,7 +75,7 @@ export default function IdentityPage() {
                 <div className="relative overflow-hidden border border-line-strong bg-surface">
                   <Image
                     src="/images/portrait-identity-2026.png"
-                    alt="Signed portrait of Bukya Naresh â€” golden-hour light, white cap, maroon hoodie, Chintu signature"
+                    alt="Signed portrait of Bukya Naresh — golden-hour light, white cap, maroon hoodie, Chintu signature"
                     width={1211}
                     height={1299}
                     priority
@@ -86,7 +86,7 @@ export default function IdentityPage() {
                 </div>
               </div>
               <figcaption className="mt-4 flex items-baseline justify-between">
-                <span className="label-mono text-[10px] text-muted">CN2 / PORTRAIT â€” SIGNED</span>
+                <span className="label-mono text-[10px] text-muted">CN2 / PORTRAIT — SIGNED</span>
                 <span className="label-mono text-[10px] text-faint">2026</span>
               </figcaption>
             </figure>

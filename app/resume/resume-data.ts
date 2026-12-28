@@ -1,5 +1,5 @@
-/**
- * Universal RÃ©sumÃ© data for /resume.
+﻿/**
+ * Universal Résumé data for /resume.
  *
  * Grounded strictly in verified portfolio data (data/site.ts, data/credentials.ts,
  * data/works.ts, data/research.ts) and inspected GitHub repositories.
@@ -40,13 +40,13 @@ export interface PracticeItem {
 export const UNIVERSAL_RESUME = {
   identity: {
     name: "Bukya Naresh",
-    brand: "CN2 â€” AI-Native Systems Architect",
+    brand: "CN2 — AI-Native Systems Architect",
     direction: "AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems",
     location: "India",
   },
 
   about: [
-    "I am an AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems engineer. My work focuses on turning complex problem domains into deterministic, testable softwareâ€”spanning multi-agent orchestration, full-stack platforms, financial & AI workflow automation, data infrastructure, and C11 systems runtime engineering.",
+    "I am an AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems engineer. My work focuses on turning complex problem domains into deterministic, testable software—spanning multi-agent orchestration, full-stack platforms, financial & AI workflow automation, data infrastructure, and C11 systems runtime engineering.",
     "I treat engineering as an evidence discipline: understand the failure modes first, design clear architectural boundaries, and verify behavior with automated test suites and explicit limitations. Across daily development, I use AI-assisted coding, debugging, and code review to accelerate iteration while keeping human judgment, reproducibility, and verification gates in control.",
   ],
 
@@ -55,8 +55,8 @@ export const UNIVERSAL_RESUME = {
       category: "Programming Languages",
       summary: "Core languages used across production, data, AI, and systems repositories",
       items: [
-        { name: "Python (3.10â€“3.12)", level: "Demonstrated" },
-        { name: "C / C++17â€“20", level: "Demonstrated" },
+        { name: "Python (3.10–3.12)", level: "Demonstrated" },
+        { name: "C / C++17–20", level: "Demonstrated" },
         { name: "TypeScript / JavaScript", level: "Demonstrated" },
         { name: "SQL", level: "Demonstrated" },
         { name: "Bash", level: "Demonstrated" },
@@ -161,7 +161,7 @@ export const UNIVERSAL_RESUME = {
     {
       id: "context-engineering-labs",
       name: "Context Engineering Labs",
-      status: "COMPLETED Â· VERIFIED (72/72 TESTS)",
+      status: "COMPLETED · VERIFIED (72/72 TESTS)",
       statusTone: "verified",
       description:
         "Six agent-stack implementations in one repository: dataset validation CLI, 5-tool JSON-RPC 2.0 MCP server with Gradio UI, cross-agent plugin manifests, multi-agent code-review pipeline, FastAPI lifecycle dashboard, and sandboxed execution harness.",
@@ -177,7 +177,7 @@ export const UNIVERSAL_RESUME = {
     {
       id: "settleiq",
       name: "SettleIQ",
-      status: "ACTIVE DEVELOPMENT Â· v0.1.0 RELEASED",
+      status: "ACTIVE DEVELOPMENT · v0.1.0 RELEASED",
       statusTone: "active",
       description:
         "Payment settlement reconciliation and discrepancy investigation engine providing deterministic matching of charges, fees, and payouts with zero-float exact money safety and audit-ready record traceability.",
@@ -193,14 +193,14 @@ export const UNIVERSAL_RESUME = {
     {
       id: "quant-market-data-replay",
       name: "Quant Market Data Replay",
-      status: "COMPLETED Â· RELEASED (70 TESTS)",
+      status: "COMPLETED · RELEASED (70 TESTS)",
       statusTone: "verified",
       description:
         "Nine-stage point-in-time safe market-data infrastructure (ingestion, normalization, validation, quarantine, causal reorder, SQLite WAL storage, sliding watermark, and deterministic replay) eliminating lookahead bias by construction.",
-      technologies: ["Python 3.10â€“3.12", "SQLite (WAL)", "Exact Decimal", "Nanosecond Clocks", "pytest"],
+      technologies: ["Python 3.10–3.12", "SQLite (WAL)", "Exact Decimal", "Nanosecond Clocks", "pytest"],
       contribution:
         "Sole architect and engineer; designed the 9-stage pipeline, quarantine model, deterministic tie-breaking, and adversarial test suite.",
-      evidence: "70-test CI suite passing on Python 3.10â€“3.12 including adversarial future-leakage tests.",
+      evidence: "70-test CI suite passing on Python 3.10–3.12 including adversarial future-leakage tests.",
       links: [
         { label: "CASE STUDY", href: "/work/market-data-replay" },
         { label: "GITHUB", href: "https://github.com/cn2-dev/quant-market-data-replay", external: true },
@@ -208,11 +208,11 @@ export const UNIVERSAL_RESUME = {
     },
     {
       id: "qrsip",
-      name: "QRSIP â€” Quant Research Strategy Intelligence Platform",
-      status: "ACTIVE DEVELOPMENT Â· ALPHA (352 TESTS)",
+      name: "QRSIP — Quant Research Strategy Intelligence Platform",
+      status: "ACTIVE DEVELOPMENT · ALPHA (352 TESTS)",
       statusTone: "active",
       description:
-        "Research governance platform enforcing a 6-stage lifecycle (hypothesis â†’ experiment â†’ verification â†’ artifact â†’ report â†’ promotion) so strategies cannot graduate without reproducible, verified evidence.",
+        "Research governance platform enforcing a 6-stage lifecycle (hypothesis → experiment → verification → artifact → report → promotion) so strategies cannot graduate without reproducible, verified evidence.",
       technologies: ["Python 3.12", "pytest", "GitHub Actions", "Docker", "Deterministic Fixtures"],
       contribution:
         "Sole architect; implemented workflow stages, automated artifact-backed reporting, promotion gate checks, and CI security validation.",
@@ -224,8 +224,8 @@ export const UNIVERSAL_RESUME = {
     },
     {
       id: "bustub-engine",
-      name: "BusTub â€” Relational Database Storage & Execution Engine",
-      status: "COMPLETED Â· VERIFIED (56/56 SUITES)",
+      name: "BusTub — Relational Database Storage & Execution Engine",
+      status: "COMPLETED · VERIFIED (56/56 SUITES)",
       statusTone: "private",
       description:
         "Disk-backed, multi-threaded relational database engine (CMU 15-445/645) implementing an LRU-K buffer pool, asynchronous disk scheduler, latch-crabbing B+ Tree, Volcano query executor with rule optimizer, and Strict 2PL with deadlock detection.",
@@ -238,7 +238,7 @@ export const UNIVERSAL_RESUME = {
     {
       id: "billing-data-gateway",
       name: "Billing Data Gateway",
-      status: "COMPLETED Â· RELEASED v1.0.0",
+      status: "COMPLETED · RELEASED v1.0.0",
       statusTone: "verified",
       description:
         "Zero-dependency C11 financial data engine normalizing multi-cloud cost exports (AWS CUR 2.0 and Azure) into an intermediate financial model using POSIX memory-mapped I/O.",
@@ -254,7 +254,7 @@ export const UNIVERSAL_RESUME = {
     {
       id: "apex-quant-engine",
       name: "APEX Quant Engine",
-      status: "COMPLETED Â· BACKTEST / PAPER",
+      status: "COMPLETED · BACKTEST / PAPER",
       statusTone: "verified",
       description:
         "Multi-strategy infrastructure trading and simulation engine across BTC, ETH, and SOL coupling deterministic data access, signal contracts, pre-trade risk budgeting, portfolio allocation, and paper execution.",
@@ -301,7 +301,7 @@ export const UNIVERSAL_RESUME = {
     },
     {
       id: "nanocore",
-      name: "NanoCore â€” Cross-Platform C11 + Python Scale-to-Zero AI & Systems Runtime",
+      name: "NanoCore — Cross-Platform C11 + Python Scale-to-Zero AI & Systems Runtime",
       status: "v0.1.0 VERIFIED CONTROL-PLANE MVP",
       statusTone: "verified",
       description:
@@ -318,14 +318,14 @@ export const UNIVERSAL_RESUME = {
     {
       id: "strata-engine",
       name: "STRATA-ENGINE (Research / Simulation)",
-      status: "RESEARCH / SIMULATION â€” NO LIVE CAPITAL",
+      status: "RESEARCH / SIMULATION — NO LIVE CAPITAL",
       statusTone: "private",
       description:
         "Institutional-grade algorithmic strategy engine and real-time risk platform with deterministic execution routing, pre-trade margin governors, and high-frequency order book tracking. Positioned strictly as research/simulation.",
       technologies: ["Rust", "C++20", "Python 3.12", "WebSocket", "ZeroMQ", "Docker"],
       contribution:
         "Sole architect; designed the four-layer pipeline (market intake, book state, invariant gate, router bus) and pre-trade invariant gate.",
-      evidence: "Architecture documented on CN2.DEV. $0.00 live capital lock â€” zero live-trading claims. No published benchmark.",
+      evidence: "Architecture documented on CN2.DEV. $0.00 live capital lock — zero live-trading claims. No published benchmark.",
       links: [
         { label: "CASE STUDY", href: "/work/strata-engine" },
       ],
@@ -363,26 +363,26 @@ export const UNIVERSAL_RESUME = {
     formal: {
       degree: "Bachelor of Commerce (B.Com Computers)",
       institution: "Dr. B.R. Ambedkar Open University (BRAOU), Hyderabad",
-      status: "Currently pursuing â€” Specialized in AI, Automation, Multitasking & Finance / Quant",
+      status: "Currently pursuing — Specialized in AI, Automation, Multitasking & Finance / Quant",
       note: "Pursuing an undergraduate B.Com (Computers) degree alongside my applied engineering work, systems builds, and verified technical credentials.",
     },
     schooling: [
       {
-        title: "Intermediate (10+2) â€” BiPC (March 2024)",
+        title: "Intermediate (10+2) — BiPC (March 2024)",
         board: "Telangana State Board of Intermediate Education (TGBIE)",
-        detail: "B Grade Â· 740 / 1000 Â· Roll No: 2445217862",
+        detail: "B Grade · 740 / 1000 · Roll No: 2445217862",
         href: "https://tgbie.cgg.gov.in",
       },
       {
-        title: "S.S.C. Vocational Course â€” IT / ITeS (May 2022)",
+        title: "S.S.C. Vocational Course — IT / ITeS (May 2022)",
         board: "Board of Secondary Education, Telangana",
-        detail: "First Division Â· 75 / 100 Â· Roll No: 2205502127",
+        detail: "First Division · 75 / 100 · Roll No: 2205502127",
         href: "https://bse.telangana.gov.in",
       },
       {
-        title: "Secondary School Certificate â€” SSC (May 2022)",
+        title: "Secondary School Certificate — SSC (May 2022)",
         board: "Board of Secondary Education, Telangana",
-        detail: "CGPA 8.7 Â· Roll No: 2205112157",
+        detail: "CGPA 8.7 · Roll No: 2205112157",
         href: "https://bse.telangana.gov.in",
       },
     ],

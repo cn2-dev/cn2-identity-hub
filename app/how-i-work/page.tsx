@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import KineticText from "@/components/ui/kinetic-text";
 import Link from 'next/link';
 import Reveal from '@/components/ui/reveal';
@@ -7,20 +7,20 @@ import PosterPlate from "@/components/viz/poster-plates";
 
 
 export const metadata: Metadata = {
-  title: 'How I Work â€” Bukya Naresh / CN2.DEV',
+  title: 'How I Work — Bukya Naresh / CN2.DEV',
   description:
-    'How Bukya Naresh takes on technical work: understand the problem, define requirements, research, design, build, test, validate, deliver and iterate â€” with clear communication and documented results at every step.',
+    'How Bukya Naresh takes on technical work: understand the problem, define requirements, research, design, build, test, validate, deliver and iterate — with clear communication and documented results at every step.',
   alternates: { canonical: '/how-i-work' },
   openGraph: {
     images: ["/opengraph-image"],
-    title: 'How I Work â€” Bukya Naresh / CN2.DEV',
+    title: 'How I Work — Bukya Naresh / CN2.DEV',
     description:
-      'How Bukya Naresh takes on technical work: understand the problem, define requirements, research, design, build, test, validate, deliver and iterate â€” with clear communication and documented results at every step.',
+      'How Bukya Naresh takes on technical work: understand the problem, define requirements, research, design, build, test, validate, deliver and iterate — with clear communication and documented results at every step.',
   },
 };
 
 /*
- * How I Work page â€” clear process for potential clients and collaborators.
+ * How I Work page — clear process for potential clients and collaborators.
  */
 export default function HowIWorkPage() {
   return (
@@ -50,7 +50,7 @@ export default function HowIWorkPage() {
                 edge cases, validate the results, deliver with documentation,
                 and iterate on feedback.
                 Every claim stays checkable, every limitation is documented,
-                and each figure comes with its method â€” so results can be
+                and each figure comes with its method — so results can be
                 challenged without anyone taking them on faith.
               </p>
             </Reveal>
@@ -70,7 +70,7 @@ export default function HowIWorkPage() {
         <div className='mx-auto max-w-[1440px] px-5 sm:px-8'>
           <Reveal>
             <h2 className='display text-3xl md:text-5xl'>THE PROCESS</h2>
-            <p className='label-mono text-faint'>EVIDENCE Â· REQUIREMENTS Â· TESTING Â· COMMUNICATION Â· HONESTY</p>
+            <p className='label-mono text-faint'>EVIDENCE · REQUIREMENTS · TESTING · COMMUNICATION · HONESTY</p>
           </Reveal>
           <div className='mt-12 grid gap-px bg-line md:grid-cols-2 lg:grid-cols-3'>
             {
@@ -106,7 +106,7 @@ export default function HowIWorkPage() {
                     {item.detail}
                   </span>
                   <span className='label-mono mt-auto pt-6 text-signal transition-transform duration-300 group-hover:translate-x-1'>
-                    {next ? 'NEXT STEP â†’' : 'START THE CONVERSATION â†’'}
+                    {next ? 'NEXT STEP →' : 'START THE CONVERSATION →'}
                   </span>
                 </Link>
               </Reveal>
@@ -128,7 +128,7 @@ export default function HowIWorkPage() {
                 <h3 className='display mt-4 text-xl'>DOCUMENTED WORK</h3>
               </Reveal>
               <p className='mt-4 text-base leading-relaxed text-muted'>
-                Every claim points to work you can open â€” the builds, the lab
+                Every claim points to work you can open — the builds, the lab
                 instruments, the research entries. Results are labelled for what
                 they are: backtested, simulated, measured, or illustrative.
               </p>
@@ -136,7 +136,7 @@ export default function HowIWorkPage() {
                 href='/proof'
                 className='label-mono mt-6 inline-block border border-line-strong px-6 py-3 text-foreground transition-colors hover:border-signal hover:text-signal'
               >
-                SEE THE PROOF â†’
+                SEE THE PROOF →
               </Link>
             </div>
             <div>
@@ -152,7 +152,7 @@ export default function HowIWorkPage() {
                 href='/research'
                 className='label-mono mt-6 inline-block border border-line-strong px-6 py-3 text-foreground transition-colors hover:border-research hover:text-research'
               >
-                SEE THE RESEARCH â†’
+                SEE THE RESEARCH →
               </Link>
             </div>
           </div>
@@ -173,19 +173,19 @@ export default function HowIWorkPage() {
                   href='/work'
                   className='label-mono border border-line-strong px-6 py-3 text-foreground transition-colors hover:border-signal hover:text-signal'
                 >
-                  BUILDS â†’
+                  BUILDS →
                 </Link>
                 <Link
                   href='/lab'
                   className='label-mono border border-line-strong px-6 py-3 text-foreground transition-colors hover:border-signal hover:text-signal'
                 >
-                  ENTER LAB â†’
+                  ENTER LAB →
                 </Link>
                 <Link
                   href='/work-with-me'
                   className='label-mono border border-line-strong px-6 py-3 text-foreground transition-colors hover:border-signal hover:text-signal'
                 >
-                  WORK WITH ME â†’
+                  WORK WITH ME →
                 </Link>
               </div>
             </div>

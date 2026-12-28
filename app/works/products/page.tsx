@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Link from "next/link";
 import Reveal from "@/components/ui/reveal";
 import PageAtmosphere from "@/components/ui/page-atmosphere";
@@ -9,7 +9,7 @@ import { WORK_CATEGORIES, getWorksByCategory } from "@/data/works";
 export const metadata: Metadata = {
   title: "Products - Builds",
   description:
-    "What I build for users, businesses, and the market â€” commercial infrastructure platforms, high-throughput financial data engines, and enterprise cost intelligence software.",
+    "What I build for users, businesses, and the market — commercial infrastructure platforms, high-throughput financial data engines, and enterprise cost intelligence software.",
   alternates: { canonical: "/works/products" },
   openGraph: {
     images: ["/opengraph-image"],
@@ -68,14 +68,14 @@ export default function ProductsPage() {
                   >
                     <span>EXPLORE PRODUCTS CATALOGUE</span>
                     <span aria-hidden="true" className="arr-down transition-transform duration-300 group-hover:translate-y-1">
-                      â†“
+                      →
                     </span>
                   </a>
                   <Link
                     href="/works"
                     className="label-mono border border-line-strong px-6 py-4 text-xs text-muted transition-colors hover:border-foreground hover:text-foreground"
                   >
-                    â† RETURN TO BUILDS
+                    ← RETURN TO BUILDS
                   </Link>
                 </div>
               </Reveal>

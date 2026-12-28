@@ -1,11 +1,11 @@
-"use client";
+﻿"use client";
 
 import SceneCanvas, { breathe, rgba, type SceneDraw } from "./scene";
 
 /**
- * ResearchVisual â€” investigation and connected evidence.
+ * ResearchVisual — investigation and connected evidence.
  *
- * The written method as a chain: question â†’ method â†’ experiment â†’ result â†’
+ * The written method as a chain: question → method → experiment → result →
  * conclusion. Light travels the chain node to node; hovering a node lights
  * it and its links. The room behind breathes with a slow drifting light and
  * a sparse field of stars.
@@ -51,7 +51,7 @@ const drawResearch: SceneDraw = (ctx, { t, w, h, pal, dim, small }) => {
   }
 };
 
-/* The chain â€” drawn as a gentle rising arc across the plate. */
+/* The chain — drawn as a gentle rising arc across the plate. */
 const NODES: { x: number; y: number; label: string }[] = [
   { x: 70, y: 320, label: "QUESTION" },
   { x: 185, y: 258, label: "METHOD" },
@@ -99,7 +99,7 @@ export default function ResearchVisual() {
             </g>
           );
         })}
-        {/* the question mark that starts it all â€” a signal spark over node one */}
+        {/* the question mark that starts it all — a signal spark over node one */}
         <circle cx={70} cy={320} r="30" fill="none" stroke="var(--research)" strokeWidth="1" strokeDasharray="3 8" opacity="0.5" className="dash-march" />
       </svg>
     </div>

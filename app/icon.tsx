@@ -1,7 +1,7 @@
-import { ImageResponse } from "next/og";
+﻿import { ImageResponse } from "next/og";
 
 /**
- * Tab icon (32Ã—32 PNG). Dark plate, white "C2", one signal-red dot â€”
+ * Tab icon (32Ã—32 PNG). Dark plate, white "C2", one signal-red dot —
  * the CN2.DEV mark at favicon scale.
  */
 

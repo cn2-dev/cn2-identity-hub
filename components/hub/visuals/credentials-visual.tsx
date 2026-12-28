@@ -1,12 +1,12 @@
-"use client";
+﻿"use client";
 
 import SceneCanvas, { breathe, rgba, type SceneDraw } from "./scene";
 
 /**
- * CredentialsVisual â€” knowledge archive and connected learning.
+ * CredentialsVisual — knowledge archive and connected learning.
  *
- * Four illuminated strata â€” education, certifications, courses, self-directed
- * study â€” stacked as depth-extruded planes. A spine of light climbs through
+ * Four illuminated strata — education, certifications, courses, self-directed
+ * study — stacked as depth-extruded planes. A spine of light climbs through
  * them, linking each layer to the next; hovering a stratum lights it and
  * names it. The room around it breathes with slow dust and a soft drifting
  * light.
@@ -85,7 +85,7 @@ export default function CredentialsVisual() {
               {/* spine node */}
               <circle cx={CX} cy={s.y - D / 2} r="5" fill="var(--background)" stroke="var(--research)" strokeWidth="1.6" />
               <circle className="hv-accent" cx={CX} cy={s.y - D / 2} r="2" fill="var(--research)" />
-              {/* layer label â€” revealed on hover */}
+              {/* layer label — revealed on hover */}
               <text className="label-mono hv-label" x={x1 + 14} y={s.y - D / 2 + 3} textAnchor="start" fill="var(--foreground)" fontSize="10">
                 {s.label}
               </text>
@@ -96,7 +96,7 @@ export default function CredentialsVisual() {
             </g>
           );
         })}
-        {/* the illuminated apex â€” learning compounding upward */}
+        {/* the illuminated apex — learning compounding upward */}
         <circle cx={CX} cy={104} r="16" fill="none" stroke="var(--signal)" strokeWidth="1" opacity="0.35" />
         <circle cx={CX} cy={104} r="8" fill="var(--background)" stroke="var(--signal)" strokeWidth="1.6" />
         <circle cx={CX} cy={104} r="3" fill="var(--signal)" className="anim-blink" />

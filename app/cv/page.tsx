@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { CvLayout } from "@/components/cv/cv-layout";
 import { CvHero } from "@/components/cv/cv-hero";
 import { CvExecutiveSummary } from "@/components/cv/cv-executive-summary";
@@ -18,7 +18,7 @@ import { CvDownload } from "@/components/cv/cv-download";
 import "./cv.css";
 
 export const metadata: Metadata = {
-  title: "CV â€” AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems â€” CN2.DEV",
+  title: "CV — AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems — CN2.DEV",
   description:
     "AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems. Fourteen-chapter interactive CV covering systems architecture, agent orchestration, financial & AI workflow automation, research and verified evidence.",
   alternates: { canonical: "/cv" },

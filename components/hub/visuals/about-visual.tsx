@@ -1,14 +1,14 @@
-"use client";
+﻿"use client";
 
 import SceneCanvas, { breathe, rgba, type SceneDraw } from "./scene";
 
 /**
- * AboutVisual â€” cinematic architectural environment.
+ * AboutVisual — cinematic architectural environment.
  *
  * No charts, no panels: a horizon at night. A gateway stands in the distance
  * with a shaft of light above it, a lone figure on the reflective ground
  * walking toward it, stars breathing in three depth layers and one red
- * beacon on the structure. Pure atmosphere â€” the story lives on /about.
+ * beacon on the structure. Pure atmosphere — the story lives on /about.
  */
 
 const drawAbout: SceneDraw = (ctx, { t, w, h, pal, dim, reduced, small }) => {

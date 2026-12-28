@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Link from "next/link";
 import KineticText from "@/components/ui/kinetic-text";
 import Reveal from "@/components/ui/reveal";
@@ -8,11 +8,11 @@ import { site } from "@/data/site";
 export const metadata: Metadata = {
     title: "Privacy",
     description:
-        "What CN2.DEV collects, why, and how to reach out about it. No cookies, no trackers, no third-party analytics â€” only what you send on purpose.",
+        "What CN2.DEV collects, why, and how to reach out about it. No cookies, no trackers, no third-party analytics — only what you send on purpose.",
     alternates: { canonical: "/privacy" },
     openGraph: {
         images: ["/opengraph-image"],
-        title: "Privacy â€” Bukya Naresh / CN2.DEV",
+        title: "Privacy — Bukya Naresh / CN2.DEV",
         description: "What CN2.DEV collects, why, and how to reach out about it.",
     },
 };
@@ -49,7 +49,7 @@ export default function PrivacyPage() {
                 <div className="relative mx-auto max-w-[1440px] px-5 pb-16 pt-32 sm:px-8 md:pb-24 md:pt-44">
                     <Reveal>
                         <p className="label-mono text-muted">
-                            LEGAL â€” PRIVACY
+                            LEGAL — PRIVACY
                         </p>
                     </Reveal>
                     <Reveal delay={100}>
@@ -59,7 +59,7 @@ export default function PrivacyPage() {
                     </Reveal>
                     <Reveal delay={180}>
                         <p className="mt-8 max-w-2xl text-lg leading-relaxed text-muted">
-                            This page describes what actually happens on CN2.DEV â€” not a template.
+                            This page describes what actually happens on CN2.DEV — not a template.
                             In short: the site sets no cookies, runs no analytics, and carries no
                             advertising or tracking scripts. It only handles what you send on purpose.
                         </p>
@@ -92,8 +92,8 @@ export default function PrivacyPage() {
                         <Reveal>
                             <h2 className="display text-2xl md:text-3xl">YOUR CHOICES</h2>
                             <p className="mt-5 text-base leading-relaxed text-muted">
-                                To access, correct, or delete anything you have submitted â€” an
-                                enquiry, a testimonial, a removal request â€” email{" "}
+                                To access, correct, or delete anything you have submitted — an
+                                enquiry, a testimonial, a removal request — email{" "}
                                 <a
                                     href={site.links.email}
                                     className="text-foreground underline decoration-signal underline-offset-4 transition-colors hover:text-signal"
@@ -107,14 +107,14 @@ export default function PrivacyPage() {
                             <h2 className="display text-2xl md:text-3xl">IF THIS CHANGES</h2>
                             <p className="mt-5 text-base leading-relaxed text-muted">
                                 This page is the policy. If anything about data handling ever
-                                changes â€” for example, if analytics are added â€” this page will say
+                                changes — for example, if analytics are added — this page will say
                                 so plainly before or at the same time. Last reviewed: October 2026.
                             </p>
                             <Link
                                 href="/terms"
                                 className="label-mono mt-6 inline-block border border-line-strong px-6 py-3 text-foreground transition-colors hover:border-signal hover:text-signal"
                             >
-                                TERMS OF USE â†’
+                                TERMS OF USE →
                             </Link>
                         </Reveal>
                     </div>

@@ -1,13 +1,13 @@
-"use client";
+﻿"use client";
 
 import SceneCanvas, { breathe, rgba, type SceneDraw } from "./scene";
 
 /**
- * LabVisual â€” quantitative instruments and analytical data.
+ * LabVisual — quantitative instruments and analytical data.
  *
  * An instrument face: a live sweep scans the field, a trace runs beneath a
  * red threshold, and a caliper holds the measured leg. The trace and its
- * overlay pulse are illustrative â€” the real instruments live on /lab, where
+ * overlay pulse are illustrative — the real instruments live on /lab, where
  * they run on real data.
  */
 

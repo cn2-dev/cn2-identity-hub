@@ -1,11 +1,11 @@
-"use client";
+﻿"use client";
 
 import { useRef } from "react";
 import { useRouter } from "next/navigation";
 import QuantitativeUniverse from "@/components/home/quantitative-universe";
 
 /**
- * EntryHero â€” Cinematic Quantitative Gateway.
+ * EntryHero — Cinematic Quantitative Gateway.
  *
  * Requirements Fulfilled:
  * 1. Brand Wordmark Sliced Treatment:
@@ -16,7 +16,7 @@ import QuantitativeUniverse from "@/components/home/quantitative-universe";
  *    - BUKYA NARESH in signature crimson with wide tracking.
  *    - Horizontal red/white accent rule directly below the signature.
  *    - AI-NATIVE SYSTEMS ARCHITECT and the focus-area line below.
- *    - ENTER CN2.DEV â†’ pill button positioned lower-left with generous breathing room.
+ *    - ENTER CN2.DEV → pill button positioned lower-left with generous breathing room.
  * 3. 100% Theme-Aware:
  *    - Seamlessly transitions between dark mode and light mode when the theme toggle is clicked.
  * 4. Preserves 3D Quantitative Universe:
@@ -92,16 +92,16 @@ export default function EntryHero() {
           {/* Subtitle / Focus Areas — Multi-Agent Orchestration & Production AI Systems */}
           <p className="mt-3 sm:mt-4 text-xs sm:text-sm md:text-base font-mono tracking-widest uppercase text-muted flex flex-wrap items-center gap-2 select-none">
             <span>MULTI-AGENT ORCHESTRATION</span>
-            <span className="text-[#ff2a1f] font-bold">Â·</span>
+            <span className="text-[#ff2a1f] font-bold">·</span>
             <span>PRODUCTION AI SYSTEMS</span>
-            <span className="text-[#ff2a1f] font-bold">Â·</span>
+            <span className="text-[#ff2a1f] font-bold">·</span>
             <span>FINANCIAL &amp; AI WORKFLOW AUTOMATION</span>
-            <span className="text-[#ff2a1f] font-bold">Â·</span>
+            <span className="text-[#ff2a1f] font-bold">·</span>
             <span>CN2.DEV</span>
           </p>
         </div>
 
-        {/* Preserved Primary CTA: ENTER CN2.DEV â†’ (positioned lower-left with generous breathing room) */}
+        {/* Preserved Primary CTA: ENTER CN2.DEV → (positioned lower-left with generous breathing room) */}
         <div className="mb-4 sm:mb-8 pointer-events-auto">
           <button
             onClick={handleEnter}

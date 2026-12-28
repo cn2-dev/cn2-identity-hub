@@ -1,13 +1,13 @@
-"use client";
+﻿"use client";
 
 import SceneCanvas, { breathe, pulseAt, rgba, type SceneDraw } from "./scene";
 
 /**
- * BuildsVisual â€” technical architecture and data infrastructure.
+ * BuildsVisual — technical architecture and data infrastructure.
  *
  * Three extruded system towers stand on a lit floor plate, each wired into a
  * shared data bus where pulses travel between modules. Hovering a tower
- * lights it and names its role. Canvas carries the room â€” floor grid, haze,
+ * lights it and names its role. Canvas carries the room — floor grid, haze,
  * column glow, bus pulses; SVG carries the crisp structure.
  */
 
@@ -103,7 +103,7 @@ export default function BuildsVisual() {
           const d = 14; // extrusion depth
           return (
             <g key={tower.label} className="hv">
-              {/* extruded top and side faces â€” the tower has real depth */}
+              {/* extruded top and side faces — the tower has real depth */}
               <polygon
                 className="hv-side"
                 points={`${tower.x},${top} ${tower.x + d},${top - d} ${tower.x + tower.w + d},${top - d} ${tower.x + tower.w},${top}`}
@@ -135,7 +135,7 @@ export default function BuildsVisual() {
               {/* riser to the bus */}
               <line x1={cx} y1={BASE} x2={cx} y2={BUS} stroke="var(--line-strong)" strokeWidth="1.2" />
               <circle cx={cx} cy={BUS} r="4.5" fill="var(--background)" stroke="var(--research)" strokeWidth="1.4" />
-              {/* role label â€” revealed on hover */}
+              {/* role label — revealed on hover */}
               <text className="label-mono hv-label" x={cx} y={top - d - 12} textAnchor="middle" fill="var(--foreground)" fontSize="10">
                 {tower.label}
               </text>

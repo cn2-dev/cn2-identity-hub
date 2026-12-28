@@ -1,12 +1,12 @@
-"use client";
+﻿"use client";
 
 import SceneCanvas, { pulseAt, rgba, type SceneDraw } from "./scene";
 
 /**
- * OpportunitiesVisual â€” branching pathways.
+ * OpportunitiesVisual — branching pathways.
  *
- * Four routes leave one origin â€” career, freelance, research, collaboration
- * â€” each with its own line treatment and a gateway at its end. Travelling
+ * Four routes leave one origin — career, freelance, research, collaboration
+ * — each with its own line treatment and a gateway at its end. Travelling
  * dots ride the routes; hovering a route lights it and its gateway. The
  * paths land on the real pages of /opportunities behind the ENTER button.
  */
@@ -60,7 +60,7 @@ export default function OpportunitiesVisual() {
         <path d="M110,104 Q280,20 450,104" fill="none" stroke="var(--line-strong)" strokeWidth="1" strokeDasharray="3 9" opacity="0.4" />
         {BRANCHES.map((b) => (
           <g key={b.label} className="hv">
-            {/* the route â€” its own line treatment */}
+            {/* the route — its own line treatment */}
             <path className="hv-link" d={b.d} fill="none" stroke="var(--research)" strokeWidth="1.8" strokeDasharray={b.dash} />
             {/* gateway at the end of the route */}
             <circle className="hv-frame" cx={b.x} cy={b.y} r="16" fill="var(--background)" stroke="var(--research)" strokeWidth="1.6" />

@@ -1,6 +1,6 @@
-import { ImageResponse } from "next/og";
+﻿import { ImageResponse } from "next/og";
 
-/** Apple touch icon (180Ã—180 PNG) â€” the same CN2.DEV mark as /icon. */
+/** Apple touch icon (180Ã—180 PNG) — the same CN2.DEV mark as /icon. */
 
 export const size = {
     width: 180,

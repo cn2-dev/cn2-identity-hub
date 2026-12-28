@@ -1,4 +1,4 @@
-# CN2.DEV â€” Feature & System Specifications
+﻿# CN2.DEV — Feature & System Specifications
 
 All specifications in this folder must follow the rules in [`vision/RULES.md`](../../RULES.md).
 

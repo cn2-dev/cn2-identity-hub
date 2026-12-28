@@ -1,4 +1,4 @@
-import type { Metadata, Viewport } from "next";
+﻿import type { Metadata, Viewport } from "next";
 import { Archivo, IBM_Plex_Mono } from "next/font/google";
 import "./globals.css";
 import "./premium.css";
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://cn2.is-a.dev"),
   title: {
     default: "AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems — CN2.Dev",
-    template: "%s â€” AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems — CN2.Dev",
+    template: "%s — AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems — CN2.Dev",
   },
   description:
     "AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems — CN2.Dev. Bukya Naresh builds deterministic C11/Python runtimes, autonomous multi-agent platforms, quantitative execution engines, and low-latency systems.",
@@ -80,7 +80,7 @@ export const viewport: Viewport = {
 
 const themeInit = `(function(){try{var t=localStorage.getItem('ni-theme');if(t!=='light'&&t!=='dark'){t=window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.classList.toggle('dark',t==='dark');}catch(e){document.documentElement.classList.add('dark');}})();`;
 
-/** Structured data â€” only what the site can substantiate: identity and profiles. */
+/** Structured data — only what the site can substantiate: identity and profiles. */
 const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
@@ -117,7 +117,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <ThemeProvider>
           <a
             href="#main"
-            className="label-mono fixed left-4 top-4 z-[100] -translate-y-24 bg-signal px-4 py-2 text-white transition-transform focus:translate-y-0"
+            className="label-mono fixed left-4 top-4 z-[100] -translate-y-24 bg-signal px-4 py-2 text-white transition-transform focus:translate-y-0 print:hidden"
           >
             Skip to content
           </a>

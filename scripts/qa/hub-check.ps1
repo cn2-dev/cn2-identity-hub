@@ -71,7 +71,7 @@ Check "connect: REAL CHANNELS heading removed" (-not $html.Contains('REAL CHANNE
 # ---- connect: real links ----
 Check "connect: mailto" ($html -match '<a href="mailto:bukyanaresh2003@gmail.com" class="chan"')
 Check "connect: github" ($html -match '<a href="https://github.com/cn2-dev" class="chan" target="_blank" rel="noopener noreferrer"')
-Check "connect: linkedin" ($html -match '<a href="https://www.linkedin.com/in/bukya-cn2-dev" class="chan"')
+Check "connect: linkedin" ($html -match '<a href="https://www.linkedin.com/in/bukya-naresh-cn2" class="chan"')
 Check "connect: enquiry /contact" ($html -match '<a href="/contact" class="chan"')
 Check "connect: channel labels" ($html.Contains('ENQUIRY') -and $html.Contains('LINKEDIN') -and $html.Contains('EMAIL') -and $html.Contains('GITHUB'))
 
