@@ -46,113 +46,44 @@ export const UNIVERSAL_RESUME = {
   },
 
   about: [
-    "I am an AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems engineer. My work focuses on turning complex problem domains into deterministic, testable software—spanning multi-agent orchestration, full-stack platforms, financial & AI workflow automation, data infrastructure, and C11 systems runtime engineering.",
-    "I treat engineering as an evidence discipline: understand the failure modes first, design clear architectural boundaries, and verify behavior with automated test suites and explicit limitations. Across daily development, I use AI-assisted coding, debugging, and code review to accelerate iteration while keeping human judgment, reproducibility, and verification gates in control.",
+    "AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems engineer. I turn complex problem domains into deterministic, testable software — spanning multi-agent orchestration, full-stack platforms, financial & AI workflow automation, data infrastructure, and C11 systems runtime engineering. Engineering as an evidence discipline: failure modes first, clear architectural boundaries, verified with automated test suites and explicit limitations.",
   ],
 
   skillGroups: [
     {
-      category: "Programming Languages",
-      summary: "Core languages used across production, data, AI, and systems repositories",
+      category: "Systems & Runtime",
       items: [
-        { name: "Python (3.10–3.12)", level: "Demonstrated" },
-        { name: "C / C++17–20", level: "Demonstrated" },
+        { name: "C11 / C++20", level: "Demonstrated" },
+        { name: "Python 3.10–3.12", level: "Demonstrated" },
         { name: "TypeScript / JavaScript", level: "Demonstrated" },
-        { name: "SQL", level: "Demonstrated" },
-        { name: "Bash", level: "Demonstrated" },
+        { name: "SQLite (WAL) · PostgreSQL", level: "Demonstrated" },
+        { name: "Linux / POSIX · Docker · CMake", level: "Demonstrated" },
       ],
     },
     {
-      category: "Backend & Software Engineering",
-      summary: "APIs, web platforms, relational storage, and concurrent architectures",
-      items: [
-        { name: "FastAPI", level: "Demonstrated" },
-        { name: "Flask", level: "Demonstrated" },
-        { name: "aiohttp", level: "Demonstrated" },
-        { name: "Next.js 16 / React 19", level: "Demonstrated" },
-        { name: "Node.js", level: "Demonstrated" },
-        { name: "REST APIs & WebSockets", level: "Demonstrated" },
-        { name: "SQLite (WAL)", level: "Demonstrated" },
-        { name: "PostgreSQL", level: "Demonstrated" },
-      ],
-    },
-    {
-      category: "Infrastructure & Financial Systems",
-      summary: "Deterministic simulation, market-data integrity, risk governance, and financial & AI workflow automation",
-      items: [
-        { name: "Deterministic Backtesting", level: "Demonstrated" },
-        { name: "Point-in-Time Market Data", level: "Demonstrated" },
-        { name: "Exact Decimal Arithmetic", level: "Demonstrated" },
-        { name: "Infrastructure Research", level: "Demonstrated" },
-        { name: "Pre-Trade Risk Controls", level: "Active" },
-        { name: "Financial & AI Workflow Automation", level: "Demonstrated" },
-      ],
-    },
-    {
-      category: "AI / Machine Learning",
-      summary: "Classical AI, supervised learning, reinforcement learning, vision, and NLP",
-      items: [
-        { name: "Search & Adversarial Search", level: "Demonstrated" },
-        { name: "Bayesian & Markov Models", level: "Demonstrated" },
-        { name: "Supervised ML & Q-Learning", level: "Demonstrated" },
-        { name: "TensorFlow / Keras (CNNs)", level: "Demonstrated" },
-        { name: "OpenCV", level: "Demonstrated" },
-        { name: "NLTK & Transformers / BERT", level: "Demonstrated" },
-      ],
-    },
-    {
-      category: "LLM & Agent Engineering",
-      summary: "Multi-agent orchestration, tool protocols, observability, and execution boundaries",
+      category: "AI & Agent Engineering",
       items: [
         { name: "Multi-Agent Orchestration", level: "Demonstrated" },
         { name: "Model Context Protocol (MCP)", level: "Demonstrated" },
         { name: "JSON-RPC 2.0", level: "Demonstrated" },
-        { name: "Context & Prompt Engineering", level: "Demonstrated" },
-        { name: "Gradio & Agent Sandboxing", level: "Demonstrated" },
-        { name: "Human-in-the-Loop Gates", level: "Demonstrated" },
+        { name: "LLM · Agent Sandboxing · Human-in-the-Loop", level: "Demonstrated" },
       ],
     },
     {
-      category: "AI-Assisted Engineering",
-      summary: "Human-directed workflows accelerating build, debug, and review cycles",
+      category: "Backend & Automation",
       items: [
-        { name: "AI-Assisted Coding", level: "Demonstrated" },
-        { name: "Vibe Coding", level: "Demonstrated" },
-        { name: "AI-Assisted Debugging", level: "Demonstrated" },
-        { name: "AI-Assisted Code Review", level: "Demonstrated" },
-      ],
-    },
-    {
-      category: "Data Engineering",
-      summary: "Ingestion, schema validation, normalization, and high-throughput parsing",
-      items: [
-        { name: "pandas & NumPy", level: "Demonstrated" },
-        { name: "SciPy & PyArrow", level: "Familiarity" },
-        { name: "Hugging Face datasets", level: "Demonstrated" },
-        { name: "Schema Validation & Quarantine", level: "Demonstrated" },
-        { name: "C11 POSIX mmap Parsing", level: "Demonstrated" },
+        { name: "FastAPI · Flask · Next.js 16 / React 19", level: "Demonstrated" },
+        { name: "REST APIs & WebSockets", level: "Demonstrated" },
+        { name: "Financial & AI Workflow Automation", level: "Demonstrated" },
+        { name: "Deterministic Backtesting · Point-in-Time Data", level: "Demonstrated" },
       ],
     },
     {
       category: "Testing & Verification",
-      summary: "Automated test harnesses, sanitizers, adversarial checks, and QA suites",
       items: [
-        { name: "pytest", level: "Demonstrated" },
-        { name: "GoogleTest & SQLLogicTest", level: "Demonstrated" },
-        { name: "ASan / UBSan", level: "Demonstrated" },
-        { name: "Adversarial & Replay Testing", level: "Demonstrated" },
-        { name: "PowerShell QA Suites", level: "Demonstrated" },
-      ],
-    },
-    {
-      category: "Developer Tools & Infrastructure",
-      summary: "Version control, CI/CD, containerization, and build systems",
-      items: [
-        { name: "Git & GitHub Actions", level: "Demonstrated" },
-        { name: "CI/CD Pipelines", level: "Demonstrated" },
-        { name: "Docker", level: "Demonstrated" },
-        { name: "Linux / POSIX", level: "Demonstrated" },
-        { name: "CMake", level: "Demonstrated" },
+        { name: "pytest · GoogleTest · SQLLogicTest", level: "Demonstrated" },
+        { name: "ASan / UBSan · Adversarial Testing", level: "Demonstrated" },
+        { name: "GitHub Actions CI · PowerShell QA Suites", level: "Demonstrated" },
       ],
     },
   ] as UniversalSkillGroup[],
@@ -163,63 +94,27 @@ export const UNIVERSAL_RESUME = {
       name: "Context Engineering Labs",
       status: "COMPLETED · VERIFIED (72/72 TESTS)",
       statusTone: "verified",
-      description:
-        "Six agent-stack implementations in one repository: dataset validation CLI, 5-tool JSON-RPC 2.0 MCP server with Gradio UI, cross-agent plugin manifests, multi-agent code-review pipeline, FastAPI lifecycle dashboard, and sandboxed execution harness.",
-      technologies: ["Python 3.12", "FastAPI", "Gradio", "MCP", "pandas", "pyarrow", "pytest"],
-      contribution:
-        "Sole author; implemented all six units, dual-mode live/deterministic orchestration, and explicit per-unit limitation audits.",
-      evidence: "72/72 pytest tests reproduced from a fresh clone (local processes; not cloud-deployed).",
+      description: "Six agent-stack implementations in one repository: dataset validation CLI, 5-tool JSON-RPC 2.0 MCP server, cross-agent plugin manifests, multi-agent code-review pipeline, FastAPI lifecycle dashboard, sandboxed execution harness.",
+      technologies: ["Python 3.12", "FastAPI", "MCP", "Gradio", "pytest"],
+      contribution: "Sole author; all six units, dual-mode orchestration, per-unit limitation audits.",
+      evidence: "72/72 pytest tests reproduced from a fresh clone.",
       links: [
         { label: "CASE STUDY", href: "/works/context-engineering-labs" },
         { label: "GITHUB", href: "https://github.com/cn2-dev/context-engineering-labs", external: true },
       ],
     },
     {
-      id: "settleiq",
-      name: "SettleIQ",
-      status: "ACTIVE DEVELOPMENT · v0.1.0 RELEASED",
-      statusTone: "active",
-      description:
-        "Payment settlement reconciliation and discrepancy investigation engine providing deterministic matching of charges, fees, and payouts with zero-float exact money safety and audit-ready record traceability.",
-      technologies: ["Python 3.12", "FastAPI", "React 18", "TypeScript", "PostgreSQL 16", "Docker"],
-      contribution:
-        "Sole architect and developer; built FastAPI reconciliation engine, React/TypeScript frontend, Docker setup, and CI test suite.",
-      evidence: "226 passing tests in CI, v0.1.0 release, live preview deployment on Vercel.",
-      links: [
-        { label: "OVERVIEW", href: "/work/settleiq" },
-        { label: "GITHUB", href: "https://github.com/cn2-dev/settleiq", external: true },
-      ],
-    },
-    {
-      id: "quant-market-data-replay",
-      name: "Quant Market Data Replay",
-      status: "COMPLETED · RELEASED (70 TESTS)",
+      id: "nanocore",
+      name: "NanoCore — C11 + Python Scale-to-Zero AI Runtime",
+      status: "v0.1.0 VERIFIED CONTROL-PLANE MVP",
       statusTone: "verified",
-      description:
-        "Nine-stage point-in-time safe market-data infrastructure (ingestion, normalization, validation, quarantine, causal reorder, SQLite WAL storage, sliding watermark, and deterministic replay) eliminating lookahead bias by construction.",
-      technologies: ["Python 3.10–3.12", "SQLite (WAL)", "Exact Decimal", "Nanosecond Clocks", "pytest"],
-      contribution:
-        "Sole architect and engineer; designed the 9-stage pipeline, quarantine model, deterministic tie-breaking, and adversarial test suite.",
-      evidence: "70-test CI suite passing on Python 3.10–3.12 including adversarial future-leakage tests.",
+      description: "Zero-dependency C11 core library with pure ctypes Python SDK enforcing hard OS memory ceilings, scale-to-zero idle workers, exact int64 CPU/RSS/token metering for constrained-hardware AI execution.",
+      technologies: ["C11", "Python (ctypes)", "Win32 Job Objects", "Linux cgroup v2", "mmap", "HTTP /v1/chat/completions"],
+      contribution: "Sole architect; C11 core, auto-profiler, scale-to-zero supervisor, int64 metering.",
+      evidence: "Dual-OS GitHub Actions CI green (ubuntu-latest, windows-latest). MIT License.",
       links: [
-        { label: "CASE STUDY", href: "/work/market-data-replay" },
-        { label: "GITHUB", href: "https://github.com/cn2-dev/quant-market-data-replay", external: true },
-      ],
-    },
-    {
-      id: "qrsip",
-      name: "QRSIP — Quant Research Strategy Intelligence Platform",
-      status: "ACTIVE DEVELOPMENT · ALPHA (352 TESTS)",
-      statusTone: "active",
-      description:
-        "Research governance platform enforcing a 6-stage lifecycle (hypothesis → experiment → verification → artifact → report → promotion) so strategies cannot graduate without reproducible, verified evidence.",
-      technologies: ["Python 3.12", "pytest", "GitHub Actions", "Docker", "Deterministic Fixtures"],
-      contribution:
-        "Sole architect; implemented workflow stages, automated artifact-backed reporting, promotion gate checks, and CI security validation.",
-      evidence: "352/352 pytest tests passing on deterministic fixtures (baseline 8fc4590).",
-      links: [
-        { label: "CASE STUDY", href: "/work/qrsip" },
-        { label: "GITHUB", href: "https://github.com/cn2-dev/quant-research-strategy-intelligence-platform", external: true },
+        { label: "CASE STUDY", href: "/works/nanocore" },
+        { label: "GITHUB", href: "https://github.com/cn2-dev/nanocore", external: true },
       ],
     },
     {
@@ -227,12 +122,10 @@ export const UNIVERSAL_RESUME = {
       name: "BusTub — Relational Database Storage & Execution Engine",
       status: "COMPLETED · VERIFIED (56/56 SUITES)",
       statusTone: "private",
-      description:
-        "Disk-backed, multi-threaded relational database engine (CMU 15-445/645) implementing an LRU-K buffer pool, asynchronous disk scheduler, latch-crabbing B+ Tree, Volcano query executor with rule optimizer, and Strict 2PL with deadlock detection.",
+      description: "CMU 15-445/645 disk-backed, multi-threaded RDBMS: LRU-K buffer pool, latch-crabbing B+ Tree, Volcano query executor, Strict 2PL with deadlock detection.",
       technologies: ["C++20", "POSIX Threads", "CMake", "GoogleTest", "SQLLogicTest", "ASan / UBSan"],
-      contribution:
-        "Implemented all four core database subsystems from scratch under strict memory-safety and concurrency invariants.",
-      evidence: "56/56 automated test suites passed; 0 memory leaks or data races under ASan and UBSan. Source private per CMU academic integrity.",
+      contribution: "Implemented all four core database subsystems from scratch under strict memory-safety invariants.",
+      evidence: "56/56 test suites passed; 0 memory leaks or data races under ASan and UBSan.",
       links: [{ label: "CASE STUDY", href: "/case-studies/bustub-engine" }],
     },
     {
@@ -240,47 +133,13 @@ export const UNIVERSAL_RESUME = {
       name: "Billing Data Gateway",
       status: "COMPLETED · RELEASED v1.0.0",
       statusTone: "verified",
-      description:
-        "Zero-dependency C11 financial data engine normalizing multi-cloud cost exports (AWS CUR 2.0 and Azure) into an intermediate financial model using POSIX memory-mapped I/O.",
+      description: "Zero-dependency C11 financial data engine normalizing multi-cloud cost exports via POSIX memory-mapped I/O.",
       technologies: ["C11", "POSIX mmap", "Zero-Copy Parsing", "-O3 Build"],
-      contribution:
-        "Sole engineer; designed zero-dependency C11 parser, format adapters, and benchmark harness.",
-      evidence: "v1.0.0 release; self-benchmarked at 487,421 records/sec (31.89 MB/s, 2,051 ns/record).",
+      contribution: "Sole engineer; zero-dependency C11 parser, format adapters, benchmark harness.",
+      evidence: "Self-benchmarked at 487,421 records/sec.",
       links: [
         { label: "OVERVIEW", href: "/work/billing-data-gateway" },
         { label: "GITHUB", href: "https://github.com/CloudOps-Financial-Platform/billing-data-gateway", external: true },
-      ],
-    },
-    {
-      id: "apex-quant-engine",
-      name: "APEX Quant Engine",
-      status: "COMPLETED · BACKTEST / PAPER",
-      statusTone: "verified",
-      description:
-        "Multi-strategy infrastructure trading and simulation engine across BTC, ETH, and SOL coupling deterministic data access, signal contracts, pre-trade risk budgeting, portfolio allocation, and paper execution.",
-      technologies: ["Python", "Deterministic Backtesting", "Cost Modelling", "Paper Execution"],
-      contribution:
-        "Sole architect and engineer; built unified research-to-paper-execution path with explicit fee and slippage modelling.",
-      evidence: "Simulated master-fund backtest over 11.9M+ 1-minute bars and 5,867 trades in 44.50s (simulation only, not live trading).",
-      links: [
-        { label: "CASE STUDY", href: "/work/apex-quant-engine" },
-        { label: "GITHUB", href: "https://github.com/cn2-dev/apex-quant-engine", external: true },
-      ],
-    },
-    {
-      id: "open-verse",
-      name: "OPEN-VERSE",
-      status: "ACTIVE DEVELOPMENT · v2.0.6",
-      statusTone: "active",
-      description:
-        "Cross-platform autonomous AI coding assistant (Desktop, Mobile, Web) integrating upstream open-source agent engines with a unified Tauri/Next.js product shell, telemetry dashboard, and signed release pipelines.",
-      technologies: ["Python", "TypeScript", "Tauri", "Next.js", "Android APK", "GitHub Actions"],
-      contribution:
-        "Product integration, cross-platform packaging, telemetry dashboard, and automated release/QA verification; upstream engines (cline, hermes-agent, openclaw, opencode) attributed in NOTICE.md.",
-      evidence: "11 tagged releases (v0.2.0–v2.0.6), live portal, and automated artifact/visual QA scripts.",
-      links: [
-        { label: "OVERVIEW", href: "/work/open-verse" },
-        { label: "LIVE SITE", href: "https://open-verse.go-live.me/", external: true },
       ],
     },
     {
@@ -288,116 +147,31 @@ export const UNIVERSAL_RESUME = {
       name: "SettleIQ",
       status: "RELEASED v1.0 · 303 TESTS PASSING",
       statusTone: "verified",
-      description:
-        "Deterministic payment settlement reconciliation engine with SHA-256 input traceability and SOP v1 governance, matching charges, fees, and payouts with zero-float exact money safety and audit-ready record traceability.",
-      technologies: ["Python 3.12", "FastAPI", "React 18", "TypeScript", "PostgreSQL 16", "Docker", "SHA-256"],
-      contribution:
-        "Sole architect and developer; built the reconciliation engine, SHA-256 input traceability layer, SOP v1 governance, React/TypeScript frontend, Docker setup, and CI test suite.",
-      evidence: "303 automated tests passing in CI. v1.0 release. SOP v1 documented. Zero-float exact money arithmetic.",
+      description: "Deterministic payment settlement reconciliation engine with SHA-256 input traceability and SOP v1 governance, zero-float exact money safety.",
+      technologies: ["Python 3.12", "FastAPI", "React 18", "TypeScript", "PostgreSQL 16", "SHA-256"],
+      contribution: "Sole architect; reconciliation engine, SHA-256 traceability layer, SOP v1 governance.",
+      evidence: "303 automated tests passing in CI. v1.0 release.",
       links: [
         { label: "OVERVIEW", href: "/work/settleiq" },
         { label: "GITHUB", href: "https://github.com/cn2-dev/settleiq", external: true },
       ],
     },
-    {
-      id: "nanocore",
-      name: "NanoCore — Cross-Platform C11 + Python Scale-to-Zero AI & Systems Runtime",
-      status: "v0.1.0 VERIFIED CONTROL-PLANE MVP",
-      statusTone: "verified",
-      description:
-        "Zero-dependency C11 core library (libnanocore.dll / libnanocore.so) with a pure ctypes Python SDK that enforces hard OS memory ceilings, hibernates idle workers to zero RAM, and meters exact int64 CPU, RSS, and token usage for constrained-hardware AI execution.",
-      technologies: ["C11", "Python (ctypes)", "Win32 Job Objects", "Linux cgroup v2", "Shared Memory Ring Buffer", "mmap", "HTTP /v1/chat/completions"],
-      contribution:
-        "Sole architect; designed the C11 core, auto-profiler, scale-to-zero supervisor, and int64 metering; verified via deterministic unit tests and pytest integration suite (7 passed, 0 failed).",
-      evidence: "Dual-OS GitHub Actions CI green (ubuntu-latest, windows-latest). MIT License. Public open-source. $0.00 upfront infrastructure cost.",
-      links: [
-        { label: "CASE STUDY", href: "/works/nanocore" },
-        { label: "GITHUB", href: "https://github.com/cn2-dev/nanocore", external: true },
-      ],
-    },
-    {
-      id: "strata-engine",
-      name: "STRATA-ENGINE (Research / Simulation)",
-      status: "RESEARCH / SIMULATION — NO LIVE CAPITAL",
-      statusTone: "private",
-      description:
-        "Institutional-grade algorithmic strategy engine and real-time risk platform with deterministic execution routing, pre-trade margin governors, and high-frequency order book tracking. Positioned strictly as research/simulation.",
-      technologies: ["Rust", "C++20", "Python 3.12", "WebSocket", "ZeroMQ", "Docker"],
-      contribution:
-        "Sole architect; designed the four-layer pipeline (market intake, book state, invariant gate, router bus) and pre-trade invariant gate.",
-      evidence: "Architecture documented on CN2.DEV. $0.00 live capital lock — zero live-trading claims. No published benchmark.",
-      links: [
-        { label: "CASE STUDY", href: "/work/strata-engine" },
-      ],
-    },
   ] as UniversalProject[],
-
-  practiceAndResearch: [
-    {
-      title: "Independent Systems & Software Development",
-      detail:
-        "Architecting and shipping full-stack platforms, backend APIs, C/C++ data engines, and Python automation tools with reproducible test suites and CI pipelines (CN2.DEV production platform: 125 static routes, 305/305 QA assertions).",
-      href: "/works",
-    },
-    {
-      title: "infrastructure Research & Data Integrity",
-      detail:
-        "Eight documented investigations covering lookahead bias as an infrastructure failure, determinism vs. statistical validity, exact decimal arithmetic, pre-trade risk sizing, deterministic nanosecond tie-breaking, and strategy promotion gates.",
-      href: "/research",
-    },
-    {
-      title: "AI Engineering & Agentic Workflows",
-      detail:
-        "Building MCP servers, multi-agent review pipelines, dataset validation gates, and human-in-the-loop verification harnesses alongside 12 applied AI projects in Harvard CS50AI (search, logic, Bayesian inference, RL, CNNs, NLP/BERT).",
-      href: "/works/cs50-ai",
-    },
-    {
-      title: "Open-Source & Technical Documentation",
-      detail:
-        "Maintaining 35+ original public repositories with explicit limitation disclosures, verification guides, and architectural case studies rather than unverified claims.",
-      href: "/proof",
-    },
-  ] as PracticeItem[],
 
   education: {
     formal: {
       degree: "Bachelor of Commerce (B.Com Computers)",
       institution: "Dr. B.R. Ambedkar Open University (BRAOU), Hyderabad",
-      status: "Currently pursuing — Specialized in AI, Automation, Multitasking & Finance / Quant",
-      note: "Pursuing an undergraduate B.Com (Computers) degree alongside my applied engineering work, systems builds, and verified technical credentials.",
+      status: "Currently pursuing — AI, Automation, Multitasking & Finance / Quant",
+      note: "",
     },
-    schooling: [
-      {
-        title: "Intermediate (10+2) — BiPC (March 2024)",
-        board: "Telangana State Board of Intermediate Education (TGBIE)",
-        detail: "B Grade · 740 / 1000 · Roll No: 2445217862",
-        href: "https://tgbie.cgg.gov.in",
-      },
-      {
-        title: "S.S.C. Vocational Course — IT / ITeS (May 2022)",
-        board: "Board of Secondary Education, Telangana",
-        detail: "First Division · 75 / 100 · Roll No: 2205502127",
-        href: "https://bse.telangana.gov.in",
-      },
-      {
-        title: "Secondary School Certificate — SSC (May 2022)",
-        board: "Board of Secondary Education, Telangana",
-        detail: "CGPA 8.7 · Roll No: 2205112157",
-        href: "https://bse.telangana.gov.in",
-      },
-    ],
     credentialIds: [
       "cs50ai-artificial-intelligence",
       "cs50x-introduction-to-computer-science",
       "datateach-gen-ai-internship",
-      "reliance-ai-data-engineer",
       "wqu-data-science-lab",
-      "sfj-generative-ai-ml",
       "nsdc-data-engineering-analyst",
       "unstop-python-dsa",
     ],
   },
 } as const;
-
-
-

@@ -7,27 +7,17 @@ import ResumePrintButton from "./resume-print-button";
 import "./resume.css";
 
 export const metadata: Metadata = {
-  title: 'Résumé — AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems — CN2.DEV',
+  title: "Résumé — AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems — CN2.Dev",
   description:
-    'Engineering résumé for Bukya Naresh: AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems — systems architecture, agent orchestration, financial & AI workflow automation, backed by verified projects, test suites, and credentials.',
-  alternates: { canonical: '/resume' },
+    "Engineering résumé for Bukya Naresh: AI-Native Systems Architect | Multi-Agent Orchestration & Production AI Systems — systems architecture, agent orchestration, financial & AI workflow automation, backed by verified projects, test suites, and credentials.",
+  alternates: { canonical: "/resume" },
 };
 
 function shortDate(iso?: string) {
   if (!iso) return "";
   const months = [
-    "Jan",
-    "Feb",
-    "Mar",
-    "Apr",
-    "May",
-    "Jun",
-    "Jul",
-    "Aug",
-    "Sep",
-    "Oct",
-    "Nov",
-    "Dec",
+    "Jan", "Feb", "Mar", "Apr", "May", "Jun",
+    "Jul", "Aug", "Sep", "Oct", "Nov", "Dec",
   ];
   const [year, month] = iso.split("-");
   if (!year || !month) return "";
@@ -35,7 +25,7 @@ function shortDate(iso?: string) {
 }
 
 export default function ResumePage() {
-  const { identity, about, skillGroups, projects, practiceAndResearch, education } =
+  const { identity, about, skillGroups, projects, education } =
     UNIVERSAL_RESUME;
 
   const verifiedCredentials = education.credentialIds
@@ -54,7 +44,7 @@ export default function ResumePage() {
           <ResumePrintButton />
         </div>
 
-        <article className="resume-doc" aria-label="Universal Engineering Résumé — Bukya Naresh">
+        <article className="resume-doc" aria-label="Résumé — Bukya Naresh">
           <header className="resume-doc-top">
             <div>
               <p className="resume-eyebrow">{identity.brand}</p>
@@ -87,7 +77,7 @@ export default function ResumePage() {
           </header>
 
           <section className="resume-section" aria-labelledby="resume-about">
-            <h2 id="resume-about">About</h2>
+            <h2 id="resume-about">Professional Summary</h2>
             <div className="resume-about">
               {about.map((paragraph, idx) => (
                 <p key={idx}>{paragraph}</p>
@@ -97,16 +87,12 @@ export default function ResumePage() {
 
           <section className="resume-section" aria-labelledby="resume-skills">
             <div className="resume-section-head">
-              <h2 id="resume-skills">Technical Skills</h2>
-              <span className="resume-legend">
-                Evidence levels: Demonstrated (completed builds) · Active · Familiarity
-              </span>
+              <h2 id="resume-skills">Core Technical Skills</h2>
             </div>
             <div className="resume-skills-grid">
               {skillGroups.map((group) => (
                 <div className="resume-skill-card" key={group.category}>
                   <h3>{group.category}</h3>
-                  <p className="resume-skill-summary">{group.summary}</p>
                   <ul className="resume-skill-tags">
                     {group.items.map((item) => (
                       <li key={item.name} data-level={item.level.toLowerCase()}>
@@ -121,7 +107,9 @@ export default function ResumePage() {
           </section>
 
           <section className="resume-section" aria-labelledby="resume-projects">
-            <h2 id="resume-projects">Projects &amp; Engineering Work</h2>
+            <div className="resume-section-head">
+              <h2 id="resume-projects">Selected Projects &amp; Engineering Work</h2>
+            </div>
             <div className="resume-projects-list">
               {projects.map((project) => (
                 <article className="resume-project-card" key={project.id}>
@@ -146,83 +134,22 @@ export default function ResumePage() {
                         </span>
                       ))}
                     </div>
-                    <div className="resume-project-links">
-                      {project.links.map((link) =>
-                        link.external ? (
-                          <a
-                            key={link.label}
-                            href={link.href}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                          >
-                            {link.label} →
-                          </a>
-                        ) : (
-                          <Link key={link.label} href={link.href}>
-                            {link.label} →
-                          </Link>
-                        )
-                      )}
-                    </div>
                   </div>
                 </article>
               ))}
             </div>
           </section>
 
-          <section className="resume-section" aria-labelledby="resume-practice">
-            <h2 id="resume-practice">Engineering Practice &amp; Research</h2>
-            <p className="resume-note">
-              Independent engineering practice, infrastructure research, and open-source systems built and maintained end to end.
-            </p>
-            <div className="resume-practice-grid">
-              {practiceAndResearch.map((item) => (
-                <div className="resume-practice-card" key={item.title}>
-                  <h3>{item.title}</h3>
-                  <p>{item.detail}</p>
-                  {item.href ? (
-                    <Link className="resume-inline-link" href={item.href}>
-                      Inspect evidence →
-                    </Link>
-                  ) : null}
-                </div>
-              ))}
-            </div>
-          </section>
-
           <section className="resume-section" aria-labelledby="resume-education">
-            <h2 id="resume-education">Education &amp; Credentials</h2>
+            <div className="resume-section-head">
+              <h2 id="resume-education">Education &amp; Credentials</h2>
+            </div>
             <div className="resume-edu-block">
               <div className="resume-edu-title">
                 <strong>{education.formal.degree}</strong> — {education.formal.institution}
               </div>
               <p className="resume-edu-status">{education.formal.status}</p>
-              <p className="resume-note">{education.formal.note}</p>
             </div>
-
-            {education.schooling.length > 0 ? (
-              <div className="resume-cred-grid" style={{ marginBottom: 12 }}>
-                {education.schooling.map((item) => (
-                  <div className="resume-cred" key={item.title}>
-                    <div className="resume-cred-top">
-                      <strong>{item.title}</strong>
-                      <a
-                        href={item.href}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="resume-cred-state"
-                      >
-                        MEMO →
-                      </a>
-                    </div>
-                    <div className="resume-cred-sub">
-                      {item.board} · {item.detail}
-                    </div>
-                  </div>
-                ))}
-              </div>
-            ) : null}
-
             <div className="resume-cred-grid">
               {verifiedCredentials.map((cert) => (
                 <div className="resume-cred" key={cert.id}>
@@ -241,7 +168,7 @@ export default function ResumePage() {
           </section>
 
           <footer className="resume-doc-foot">
-            <span>CN2.DEV · UNIVERSAL ENGINEERING RÃ‰SUMÃ‰</span>
+            <span>CN2.DEV · UNIVERSAL ENGINEERING RÉSUMÉ</span>
             <span>https://cn2.is-a.dev/resume</span>
           </footer>
         </article>
@@ -249,6 +176,3 @@ export default function ResumePage() {
     </div>
   );
 }
-
-
-
