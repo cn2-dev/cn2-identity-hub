@@ -270,17 +270,33 @@ export const UNIVERSAL_RESUME = {
     {
       id: "open-verse",
       name: "OPEN-VERSE",
-      status: "ACTIVE DEVELOPMENT Â· v0.2.8",
+      status: "ACTIVE DEVELOPMENT · v2.0.6",
       statusTone: "active",
       description:
         "Cross-platform autonomous AI coding assistant (Desktop, Mobile, Web) integrating upstream open-source agent engines with a unified Tauri/Next.js product shell, telemetry dashboard, and signed release pipelines.",
       technologies: ["Python", "TypeScript", "Tauri", "Next.js", "Android APK", "GitHub Actions"],
       contribution:
         "Product integration, cross-platform packaging, telemetry dashboard, and automated release/QA verification; upstream engines (cline, hermes-agent, openclaw, opencode) attributed in NOTICE.md.",
-      evidence: "11 tagged releases (v0.2.0â€“v0.2.8), live portal, and automated artifact/visual QA scripts.",
+      evidence: "11 tagged releases (v0.2.0–v2.0.6), live portal, and automated artifact/visual QA scripts.",
       links: [
         { label: "OVERVIEW", href: "/work/open-verse" },
         { label: "LIVE SITE", href: "https://open-verse.go-live.me/", external: true },
+      ],
+    },
+    {
+      id: "settleiq",
+      name: "SettleIQ",
+      status: "RELEASED v1.0 · 303 TESTS PASSING",
+      statusTone: "verified",
+      description:
+        "Deterministic payment settlement reconciliation engine with SHA-256 input traceability and SOP v1 governance, matching charges, fees, and payouts with zero-float exact money safety and audit-ready record traceability.",
+      technologies: ["Python 3.12", "FastAPI", "React 18", "TypeScript", "PostgreSQL 16", "Docker", "SHA-256"],
+      contribution:
+        "Sole architect and developer; built the reconciliation engine, SHA-256 input traceability layer, SOP v1 governance, React/TypeScript frontend, Docker setup, and CI test suite.",
+      evidence: "303 automated tests passing in CI. v1.0 release. SOP v1 documented. Zero-float exact money arithmetic.",
+      links: [
+        { label: "OVERVIEW", href: "/work/settleiq" },
+        { label: "GITHUB", href: "https://github.com/cn2-dev/settleiq", external: true },
       ],
     },
     {
