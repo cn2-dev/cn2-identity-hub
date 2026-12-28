@@ -1,4 +1,4 @@
-import type { FlagshipProject, ArchLayer, ProjectMetric, EvidenceItem, ExperimentRecord, InteractiveModule, ResultClass } from "./types";
+import type { FlagshipProject, EvidenceItem, ExperimentRecord, InteractiveModule, ResultClass } from "./types";
 
 export const nanoCore: FlagshipProject = {
   id: "nanocore",
@@ -109,10 +109,10 @@ export const nanoCore: FlagshipProject = {
     "No live model tokens/sec or peak RSS benchmarks are claimed — all figures are test-suite or deterministic-core results, not live inference measurements.",
   ],
   evidence: [
-    { label: "GitHub Repository", href: "https://github.com/cn2-dev/nanocore" },
-    { label: "C11 Unit Tests", href: "https://github.com/cn2-dev/nanocore" },
-    { label: "Python SDK Integration Tests", href: "https://github.com/cn2-dev/nanocore" },
-    { label: "Dual-OS CI (ubuntu-latest / windows-latest)", href: "https://github.com/cn2-dev/nanocore" },
+    { label: "GitHub Repository", detail: "Public repository with source, tests, and CI configuration.", href: "https://github.com/cn2-dev/nanocore" },
+    { label: "C11 Unit Tests", detail: "Deterministic C11 unit tests (test_core.exe) verified on Windows (libnanocore.dll).", href: "https://github.com/cn2-dev/nanocore" },
+    { label: "Python SDK Integration Tests", detail: "Python ctypes SDK integration suite: 7 passed, 0 failed.", href: "https://github.com/cn2-dev/nanocore" },
+    { label: "Dual-OS CI (ubuntu-latest / windows-latest)", detail: "GitHub Actions CI green on both operating systems.", href: "https://github.com/cn2-dev/nanocore" },
   ],
   technologies: ["C11", "Python (ctypes)", "Win32 Job Objects", "Linux cgroup v2", "Shared Memory Ring Buffer", "mmap", "SQLite WAL", "HTTP /v1/chat/completions", "GitHub Actions CI"],
   visualMetaphor: "A control plane that breathes: workers hibernate to zero at idle and wake only on request, with memory ceilings enforced at the OS layer.",
