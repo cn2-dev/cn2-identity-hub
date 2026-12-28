@@ -552,8 +552,8 @@ html.dark .resume-doc {
 /* ---------- print / PDF export ---------- */
 
 @page {
-  size: A4;
-  margin: 12mm;
+  size: A4 portrait;
+  margin: 8mm 10mm;
 }
 
 @media print {
@@ -581,22 +581,22 @@ html.dark .resume-doc {
   .resume-doc {
     border: 0 !important;
     box-shadow: none !important;
-    padding: 10px 14px !important;
+    padding: 8px 12px !important;
     background: #fff !important;
     color: #111 !important;
-    font-size: 10px !important;
-    line-height: 1.35 !important;
+    font-size: 8.5pt !important;
+    line-height: 1.25 !important;
   }
 
   .resume-doc-name {
-    font-size: 20px !important;
+    font-size: 16px !important;
     color: #111 !important;
-    margin-bottom: 4px !important;
+    margin-bottom: 2px !important;
   }
 
   .resume-doc-top {
-    padding-bottom: 10px !important;
-    margin-bottom: 10px !important;
+    padding-bottom: 6px !important;
+    margin-bottom: 6px !important;
     border-bottom: 1px solid #bbb !important;
   }
 
@@ -622,12 +622,12 @@ html.dark .resume-doc {
   }
 
   .resume-section {
-    margin-top: 16px !important;
+    margin-top: 10px !important;
   }
 
   .resume-section-head {
-    margin-bottom: 8px !important;
-    padding-bottom: 4px !important;
+    margin-bottom: 6px !important;
+    padding-bottom: 3px !important;
   }
 
   .resume-skill-card,
@@ -640,16 +640,15 @@ html.dark .resume-doc {
     background: #fff !important;
     border-color: #d1d5db !important;
     color: #111 !important;
-    break-inside: avoid !important;
-    padding: 8px 10px !important;
-    margin-bottom: 8px !important;
+    padding: 6px 8px !important;
+    margin-bottom: 6px !important;
   }
 
   .resume-skill-grid,
   .resume-practice-grid,
   .resume-cred-grid {
-    grid-template-columns: 1fr !important;
-    gap: 8px !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 6px !important;
   }
 
   .resume-project-links,
@@ -663,12 +662,12 @@ html.dark .resume-doc {
   }
 
   .resume-doc-foot {
-    margin-top: 16px !important;
-    font-size: 9px !important;
+    margin-top: 10px !important;
+    font-size: 8pt !important;
   }
 
   .resume-about p {
-    font-size: 10.5px !important;
+    font-size: 9pt !important;
     max-width: none !important;
   }
 
@@ -676,17 +675,12 @@ html.dark .resume-doc {
   .resume-project-meta,
   .resume-practice-card p,
   .resume-cred-sub {
-    font-size: 10px !important;
-  }
-
-  /* Prevent awkward page breaks */
-  .resume-doc > section {
-    break-inside: avoid !important;
+    font-size: 9pt !important;
   }
 
   .resume-doc h2 {
     break-after: avoid !important;
-    margin-top: 12px !important;
-    margin-bottom: 4px !important;
+    margin-top: 8px !important;
+    margin-bottom: 3px !important;
   }
 }
